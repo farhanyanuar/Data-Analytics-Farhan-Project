@@ -201,7 +201,17 @@ h1 span {color:var(--blue)}
 }
 .stat strong {font-size:29px;color:var(--cyan);display:block}
 .stat p {font-size:12px;color:var(--muted);margin-top:4px}
+/* STATS CARD HOVER EFFECT */
+.stat {
+  transition: transform .3s ease, border-color .3s ease, box-shadow .3s ease;
+  cursor: pointer;
+}
 
+.stat:hover {
+  transform: translateY(-5px);
+  border-color: var(--blue);
+  box-shadow: 0 10px 25px rgba(0,0,0,.2);
+}
 /* SECTIONS */
 section {padding:65px 0;border-top:1px solid var(--border)}
 .section-head {margin-bottom:30px}
@@ -381,7 +391,7 @@ I’m Muhammad Farhan Yanuar, a Mathematics graduate with a strong analytical fo
 <p>Mathematics Graduate | Aspiring Data Analyst</p>
 <div class="profile-details">
 <div><span>Education</span><span>S.Mat.</span></div>
-<div><span>University</span><span>UNSOED</span></div>
+<div><span>University</span><span>Universitas Jenderal Soedirman</span></div>
 <div><span>Interest</span><span>Data Analytics</span></div>
 <div><span>Location</span><span>Indonesia</span></div>
 </div>
@@ -390,20 +400,21 @@ I’m Muhammad Farhan Yanuar, a Mathematics graduate with a strong analytical fo
 </div>
 
 <div class="stats">
-<div class="stat">
-<strong>500+</strong>
-<p>Students taught</p>
-</div>
-<div class="stat">
-<strong>2025</strong>
-<p>Data publication contribution</p>
-</div>
-<div class="stat">
-<strong>S.Mat.</strong>
-<p>Mathematics graduate</p>
-</div>
-</div>
+  <div class="stat">
+    <strong>S.Mat.</strong>
+    <p>Mathematics Graduate</p>
+  </div>
 
+  <div class="stat">
+    <strong>2025</strong>
+    <p>Data Publication Contributor</p>
+  </div>
+
+  <div class="stat">
+    <strong>Data Enthusiast</strong>
+    <p>Analysis & Visualization</p>
+  </div>
+</div>
 <section id="about">
 <div class="section-head">
 <small>01 / PROFILE</small>
