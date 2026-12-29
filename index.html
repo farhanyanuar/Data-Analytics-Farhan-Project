@@ -46,8 +46,22 @@ nav {
 .logo {font-size:21px;font-weight:800;letter-spacing:1px}
 .logo span {color:var(--blue)}
 .nav-links {display:flex;gap:27px}
-.nav-links a {font-size:13px;color:var(--muted)}
-.nav-links a:hover {color:var(--cyan)}
+.nav-links a {
+  font-size:13px;
+  color:var(--muted);
+  padding:8px 13px;
+  border-radius:8px;
+  transition:all .3s ease;
+  display:inline-block;
+}
+
+.nav-links a:hover {
+  color:var(--cyan);
+  background:var(--panel);
+  border:1px solid var(--border);
+  transform:translateY(-3px);
+  box-shadow:0 5px 15px rgba(0,0,0,.2);
+}
 
 /* HERO */
 .hero {padding:75px 0 55px}
