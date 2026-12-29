@@ -247,6 +247,99 @@ section {padding:65px 0;border-top:1px solid var(--border)}
 }
 .panel p {font-size:14px;color:var(--muted)}
 .panel h3 {font-size:17px;margin-bottom:12px}
+  /* ABOUT ME ENHANCEMENT */
+
+.about-main {
+  padding:30px;
+  background:linear-gradient(145deg,#192943,#131e32);
+}
+
+.about-label {
+  color:var(--cyan);
+  font-size:10px;
+  font-weight:800;
+  letter-spacing:2px;
+}
+
+.about-main h3 {
+  font-size:25px;
+  line-height:1.4;
+  margin:17px 0;
+}
+
+.about-main h3 span {
+  color:var(--cyan);
+  display:block;
+}
+
+.about-main p {
+  line-height:1.9;
+  margin-bottom:15px;
+}
+
+.about-tags {
+  display:flex;
+  flex-wrap:wrap;
+  gap:9px;
+  margin-top:23px;
+}
+
+.about-tags span {
+  background:var(--panel2);
+  border:1px solid var(--border);
+  color:#b9d5ed;
+  padding:7px 11px;
+  border-radius:6px;
+  font-size:10px;
+}
+
+.about-focus {
+  padding:30px;
+}
+
+.about-focus h3 {
+  font-size:21px;
+  margin:14px 0 20px;
+}
+
+.competency {
+  display:flex;
+  align-items:flex-start;
+  gap:14px;
+  padding:15px 0;
+  border-bottom:1px solid var(--border);
+  transition:.3s;
+}
+
+.competency:last-child {
+  border-bottom:none;
+}
+
+.competency:hover {
+  transform:translateX(5px);
+}
+
+.competency-icon {
+  color:var(--cyan);
+  background:var(--panel2);
+  border-radius:8px;
+  min-width:38px;
+  height:38px;
+  display:flex;
+  align-items:center;
+  justify-content:center;
+  font-size:19px;
+}
+
+.competency h4 {
+  font-size:13px;
+  margin-bottom:4px;
+}
+
+.competency p {
+  font-size:11px;
+  line-height:1.6;
+}
 .focus-item {
   padding:12px 0;
   border-bottom:1px solid var(--border);
@@ -424,10 +517,10 @@ I’m Muhammad Farhan Yanuar, a Mathematics graduate with a strong analytical fo
     <p>Data Publication Contributor</p>
   </div>
 
-  <div class="stat">
-    <strong>Data Enthusiast</strong>
-    <p>Analysis & Visualization</p>
-  </div>
+ <div class="stat">
+  <strong>Power BI</strong>
+  <p>Dashboard Development</p>
+</div>
 </div>
 <section id="about">
 <div class="section-head">
@@ -437,36 +530,72 @@ I’m Muhammad Farhan Yanuar, a Mathematics graduate with a strong analytical fo
 </div>
 
 <div class="about-grid">
-<div class="panel">
-<h3>My Background</h3>
-<p>
-I graduated in Mathematics from Universitas Jenderal Soedirman. My academic background has developed my ability to think analytically, interpret quantitative information, and approach complex problems systematically.
-<br><br>
-Beyond academics, I have experience in teaching, operational coordination, and data visualization. I am interested in applying these experiences to business analytics and data-driven decision-making.
-</p>
-</div>
-<div class="panel">
-<h3>Professional Interests</h3>
-<div class="focus-item"><span>Data Analytics</span><span>01</span></div>
-<div class="focus-item"><span>Business Intelligence</span><span>02</span></div>
-<div class="focus-item"><span>Data Visualization</span><span>03</span></div>
-<div class="focus-item"><span>Operations Analysis</span><span>04</span></div>
-</div>
-</div>
-</section>
 
-<section id="skills">
-<div class="section-head">
-<small>02 / CAPABILITIES</small>
-<h2>Skills & Expertise</h2>
-<p>Areas I have studied, practiced, and continue to develop.</p>
-</div>
+  <div class="panel about-main">
+    <span class="about-label">WHO I AM</span>
 
-<div class="skill-grid">
-<div class="skill-card">
-<div class="symbol">▦</div>
-<h3>Microsoft Excel</h3>
-<p>Spreadsheet management, formulas, data organization, and analysis.</p>
+    <h3>Turning Mathematical Thinking
+      <span>Into Data-Driven Insights.</span>
+    </h3>
+
+    <p>
+      I am a Mathematics graduate from Universitas Jenderal Soedirman
+      with a strong foundation in analytical thinking, quantitative
+      methods, and structured problem-solving.
+    </p>
+
+    <p>
+      I am passionate about exploring data, uncovering meaningful
+      patterns, and transforming complex information into clear
+      visual insights that support better business decisions.
+    </p>
+
+    <div class="about-tags">
+      <span>Analytical Thinking</span>
+      <span>Data Analysis</span>
+      <span>Problem Solving</span>
+      <span>Data Visualization</span>
+    </div>
+  </div>
+
+  <div class="panel about-focus">
+    <span class="about-label">WHAT I BRING</span>
+    <h3>Core Competencies</h3>
+
+    <div class="competency">
+      <span class="competency-icon">▦</span>
+      <div>
+        <h4>Data Analysis</h4>
+        <p>Exploring data to identify patterns and insights.</p>
+      </div>
+    </div>
+
+    <div class="competency">
+      <span class="competency-icon">◫</span>
+      <div>
+        <h4>Data Visualization</h4>
+        <p>Presenting information through meaningful dashboards.</p>
+      </div>
+    </div>
+
+    <div class="competency">
+      <span class="competency-icon">∑</span>
+      <div>
+        <h4>Analytical Thinking</h4>
+        <p>Applying quantitative reasoning to solve problems.</p>
+      </div>
+    </div>
+
+    <div class="competency">
+      <span class="competency-icon">↗</span>
+      <div>
+        <h4>Business Insights</h4>
+        <p>Connecting data findings with business decisions.</p>
+      </div>
+    </div>
+
+  </div>
+
 </div>
 <div class="skill-card">
 <div class="symbol">◫</div>
