@@ -71,6 +71,21 @@ footer{padding:28px;text-align:center;color:var(--muted);font-size:13px}
 .det{margin-top:22px;padding-top:24px;border-top:1px solid var(--line);font-size:12px}
 .det div{display:flex;justify-content:space-between;margin:7px 0}
 .det span:first-child{color:var(--muted)}
+.box,.card,.pcard{transition:transform .3s,border-color .3s,box-shadow .3s}
+.box:hover,.card:hover,.pcard:hover{transform:translateY(-6px);border-color:var(--blue);box-shadow:0 10px 25px rgba(0,0,0,.3)}
+.pillar{display:flex;flex-direction:column;border-top:3px solid var(--blue)}
+.pillar small{color:var(--cyan);font-weight:800;font-size:13px}
+.pillar h3{font-size:22px;margin:8px 0}
+.pillar .tags{flex-wrap:wrap;margin-bottom:18px}
+.pillar .proof{margin-top:auto;padding-top:14px;border-top:1px solid var(--line);font-size:12px}
+.grid.four{grid-template-columns:repeat(4,1fr)}
+.step{display:flex;flex-direction:column;border-top:3px solid var(--blue)}
+.step h3{font-size:17px}
+.step p{margin-bottom:6px}
+.step .tags{margin-top:auto;padding-top:12px;flex-wrap:wrap}
+.tags.brand{margin-top:8px;gap:7px}
+.tags.brand:first-of-type{margin-top:22px}
+.tags.brand span{white-space:nowrap;font-size:11px}
 </style>
 </head>
 <body>
@@ -98,7 +113,7 @@ footer{padding:28px;text-align:center;color:var(--muted);font-size:13px}
 <div class="box pad"><small>WHO I AM</small><h3 class="big">Turning Mathematical Thinking<br><em>Into Data-Driven Insights.</em></h3>
 <p>I am a Mathematics graduate from Universitas Jenderal Soedirman with a strong foundation in analytical thinking, quantitative methods, and structured problem-solving.</p><br>
 <p>I am passionate about exploring data, uncovering meaningful patterns, and transforming complex information into clear visual insights that support better business decisions.</p>
-<div class="tags"><span>Analytical Thinking</span><span>Data Analysis</span><span>Problem Solving</span><span>Data Visualization</span></div></div>
+<div class="tags brand"><span>Power BI</span><span>Excel</span><span>DAX</span><span>Data Visualization</span><span>Dashboard Design</span></div><div class="tags brand"><span>Sales Analysis</span><span>HR Analytics</span><span>Risk Analysis</span><span>KPI Reporting</span><span>Business Insights</span></div></div>
 <div class="box pad"><small>WHAT I BRING</small><h3 class="big">Core Competencies</h3>
 <div class="comp"><i>▦</i><div><h4>Data Analysis</h4><p>Exploring data to identify patterns and insights.</p></div></div>
 <div class="comp"><i>◫</i><div><h4>Data Visualization</h4><p>Presenting information through meaningful dashboards.</p></div></div>
@@ -106,13 +121,11 @@ footer{padding:28px;text-align:center;color:var(--muted);font-size:13px}
 <div class="comp"><i>↗</i><div><h4>Business Insights</h4><p>Connecting data findings with business decisions.</p></div></div>
 </div>
 </div></section>
-<section id="skills"><h2>Skills</h2><div class="grid">
-<div class="box"><h3>Power BI</h3><p>Interactive dashboard development.</p></div>
-<div class="box"><h3>Excel</h3><p>Data cleaning, processing, and analysis.</p></div>
-<div class="box"><h3>Data Visualization</h3><p>Clear visual presentation of information.</p></div>
-<div class="box"><h3>Statistics</h3><p>Statistical interpretation and analysis.</p></div>
-<div class="box"><h3>Mathematical Modeling</h3><p>Quantitative models for operational problems.</p></div>
-<div class="box"><h3>Business Analysis</h3><p>Understanding processes and performance.</p></div>
+<section id="skills"><h2>Data Analyst Skills</h2><div class="grid four">
+<div class="box step"><h3>1. Data Cleaning</h3><p>Preparing messy records so the analysis can be trusted.</p><div class="tags"><span>Excel</span><span>Power Query</span></div></div>
+<div class="box step"><h3>2. Data Analysis</h3><p>Finding patterns, trends, and performance gaps.</p><div class="tags"><span>Excel</span><span>DAX</span><span>Statistics</span></div></div>
+<div class="box step"><h3>3. Data Visualization</h3><p>Building interactive dashboards that are easy to read.</p><div class="tags"><span>Power BI</span></div></div>
+<div class="box step"><h3>4. Business Insights</h3><p>Turning findings into clear recommendations.</p><div class="tags"><span>Reporting</span><span>Problem Solving</span><span>Risk Management</span></div></div>
 </div></section>
 <section id="projects"><h2>Dashboard Projects</h2><div class="grid">
 <article class="card">
