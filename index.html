@@ -6,6 +6,7 @@
 <title>Muhammad Farhan Yanuar | Data Analyst Portfolio</title>
 <meta name="description" content="Muhammad Farhan Yanuar, Mathematics graduate and aspiring Data Analyst.">
 <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;600;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
 <style>
 :root{--bg:#0b1120;--panel:#131e32;--blue:#668cff;--cyan:#61d6e8;--text:#f3f6fc;--muted:#98a7bd;--line:#263650}
 *{box-sizing:border-box;margin:0;padding:0}
@@ -90,6 +91,48 @@ footer{padding:28px;text-align:center;color:var(--muted);font-size:13px}
 .go{display:inline-block;margin-top:10px;color:var(--cyan);font-size:13px;font-weight:600}
 .card{position:relative;cursor:pointer}
 .card .btn::after{content:"";position:absolute;inset:0}
+.timeline{display:grid;gap:18px;margin-left:8px;padding-left:28px;border-left:2px solid var(--line)}
+.tl{position:relative}
+.tl::before{content:"";position:absolute;left:-35px;top:30px;width:12px;height:12px;border-radius:50%;background:var(--blue)}
+.tl small{display:block;color:var(--cyan);font-size:12px;font-weight:600;margin-bottom:4px}
+.tl .org{margin-bottom:6px}
+.tl ul{color:var(--muted);padding-left:18px}
+.tl{transition:background .3s,border-color .3s,transform .3s,box-shadow .3s}
+.tl:hover{background:#1c3158;border-color:var(--cyan);box-shadow:0 0 0 1px var(--cyan),0 10px 28px rgba(97,214,232,.18)}
+.tl:hover::before{background:var(--cyan)}
+.tl:hover ul,.tl:hover p{color:var(--text)}
+.cert:hover,.cert:focus-visible,.cert:active{background:#1c3158;border-color:var(--cyan);box-shadow:0 0 0 1px var(--cyan),0 10px 28px rgba(97,214,232,.18)}
+.cert:hover p{color:var(--text)}
+h2,.sub{margin-bottom:6px}
+.intro{margin-bottom:26px}
+.timeline{position:relative}
+.flow{position:absolute;left:-3px;top:0;width:4px;height:0;border-radius:4px;background:linear-gradient(180deg,var(--blue) 0,var(--cyan) 20px,#d8fbff 30px,var(--cyan) 40px,var(--blue) 60px) 0 0/100% 60px;box-shadow:0 0 12px var(--cyan);transition:height .35s ease-out;animation:flow .8s linear infinite}
+@keyframes flow{to{background-position:0 60px}}
+@media (prefers-reduced-motion:reduce){.flow{animation:none;transition:none}}
+.flowbox{position:relative;padding-top:24px}
+.flowbox::before{content:"";position:absolute;left:0;top:0;width:100%;height:2px;background:var(--line)}
+.flowbox .flow{left:0;top:-1px;width:0;height:4px;transition:width .35s ease-out;background:linear-gradient(90deg,var(--blue) 0,var(--cyan) 20px,#d8fbff 30px,var(--cyan) 40px,var(--blue) 60px) 0 0/60px 100%;animation:flowx .8s linear infinite}
+@keyframes flowx{to{background-position:60px 0}}
+@media (prefers-reduced-motion:reduce){.flowbox .flow{animation:none;transition:none}}
+.segs{margin-bottom:20px}
+.seg{position:relative;height:4px;border-radius:4px;background:var(--line)}
+.seg .flow{left:0;top:0;width:0;height:4px;transition:width .35s ease-out;background:linear-gradient(90deg,var(--blue) 0,var(--cyan) 20px,#d8fbff 30px,var(--cyan) 40px,var(--blue) 60px) 0 0/60px 100%;animation:flowx .8s linear infinite}
+@media (prefers-reduced-motion:reduce){.seg .flow{animation:none;transition:none}}
+.card.on{border-color:var(--cyan);box-shadow:0 0 0 1px var(--cyan),0 10px 28px rgba(97,214,232,.18);transform:translateY(-6px)}
+.cta{padding:56px 56px 24px;border:1px solid var(--line);border-radius:20px;background:radial-gradient(ellipse at top right,#1b2d52,#0f182a 65%)}
+.ctop{display:grid;grid-template-columns:1.1fr .9fr;gap:64px;align-items:center}
+.cta h2{font-size:42px;font-weight:600;line-height:1.15;letter-spacing:-1px;margin-bottom:16px}
+.cta p{font-size:16px;line-height:1.8}
+.cside{padding-left:48px;border-left:1px solid var(--line)}
+.cside span{display:block;font-size:13px;color:var(--muted)}
+.cside .mail{display:inline-block;font-size:21px;margin-top:2px}
+.cside .mail:hover{color:var(--cyan)}
+.cta .btn{background:var(--text);border:1px solid var(--text);border-radius:30px;padding:10px 22px;font-size:13px}
+.cta .btn.ghost{background:none;color:var(--text);border-color:#3d5378}
+.socs{display:flex;gap:28px;margin-top:44px;padding-top:22px;border-top:1px solid var(--line);font-size:13px;color:var(--muted)}
+.soc:hover{color:var(--cyan)}
+.soc{display:inline-flex;align-items:center;gap:8px}
+.soc i{font-size:18px;color:var(--cyan)}
 </style>
 </head>
 <body>
@@ -102,7 +145,7 @@ footer{padding:28px;text-align:center;color:var(--muted);font-size:13px}
 <div><p class="eyebrow">MATHEMATICS GRADUATE · DATA ANALYTICS</p>
 <h1>Turning Data<br>Into <em>Business Value.</em></h1>
 <p class="lead">I’m Muhammad Farhan Yanuar, a Mathematics graduate with a strong analytical foundation and a passion for data analytics. I leverage Excel and Power BI to transform complex data into meaningful insights, uncover business opportunities, and support data driven decisions.</p>
-<a class="btn" href="#projects">Explore Projects ↗</a><a class="btn ghost" href="#contact">Contact Me</a></div>
+<a class="btn" href="https://drive.google.com/file/d/1crPmklaUqKPbQzCgux7YNpKHT83pwlme/view?usp=sharing" target="_blank" rel="noopener">Download CV ↗</a><a class="btn ghost" href="https://drive.google.com/file/d/1JfGDSUNLipsPyT6GBbqDyi4FQEfALZLG/view?usp=sharing" target="_blank" rel="noopener">Download Portfolio ↗</a></div>
 <div class="pcard"><img class="avatar" src="images/foto.jpeg" alt="Muhammad Farhan Yanuar" onerror="this.onerror=null;this.src='WhatsApp Image 2026-12-29 at 21.26.06.jpeg'">
 <h3>Muhammad Farhan Yanuar</h3><p class="role">Mathematics Graduate | Aspiring Data Analyst</p>
 <div class="det"><div><span>Education</span><span>S.Mat.</span></div><div><span>University</span><span>Universitas Jenderal Soedirman</span></div><div><span>Interest</span><span>Data Analytics</span></div><div><span>Location</span><span>Indonesia</span></div></div></div>
@@ -112,7 +155,7 @@ footer{padding:28px;text-align:center;color:var(--muted);font-size:13px}
 <div class="box"><strong>Data Enthusiast</strong><p>Analysis &amp; Visualization</p></div>
 <div class="box"><strong>Power BI</strong><p>Dashboard Development</p></div>
 </section>
-<section id="about"><h2>About Me</h2>
+<section id="about"><h2>About Me</h2><p class="intro">A quick look at who I am and what I bring as an aspiring data analyst.</p>
 <div class="about">
 <div class="box pad"><small>WHO I AM</small><h3 class="big">Turning Mathematical Thinking<br><em>Into Data-Driven Insights.</em></h3>
 <p>I am a Mathematics graduate from Universitas Jenderal Soedirman with a strong foundation in analytical thinking, quantitative methods, and structured problem-solving.</p><br>
@@ -125,13 +168,14 @@ footer{padding:28px;text-align:center;color:var(--muted);font-size:13px}
 <div class="comp"><i>↗</i><div><h4>Business Insights</h4><p>Connecting data findings with business decisions.</p></div></div>
 </div>
 </div></section>
-<section id="skills"><h2>Data Analyst Skills</h2><div class="grid four">
+<section id="skills"><h2>Data Analyst Skills</h2><p class="intro">How I work, from preparing raw data to delivering clear recommendations.</p><div class="grid four">
 <div class="box step"><h3>1. Data Cleaning</h3><p>Preparing messy records so the analysis can be trusted.</p><div class="tags"><span>Excel</span><span>Power Query</span></div></div>
 <div class="box step"><h3>2. Data Analysis</h3><p>Finding patterns, trends, and performance gaps.</p><div class="tags"><span>Excel</span><span>DAX</span><span>Statistics</span></div></div>
 <div class="box step"><h3>3. Data Visualization</h3><p>Building interactive dashboards that are easy to read.</p><div class="tags"><span>Power BI</span></div></div>
 <div class="box step"><h3>4. Business Insights</h3><p>Turning findings into clear recommendations.</p><div class="tags"><span>Reporting</span><span>Problem Solving</span><span>Risk Management</span></div></div>
 </div></section>
-<section id="projects"><h2>Dashboard Projects</h2><div class="grid">
+<section id="projects"><h2>Dashboard Projects</h2><p class="intro">Interactive Power BI dashboards built around sales, people, and credit risk data.</p><div class="split"><div class="grid segs" aria-hidden="true"><span class="seg"><span class="flow"></span></span><span class="seg"><span class="flow"></span></span><span class="seg"><span class="flow"></span></span></div>
+<div class="grid">
 <article class="card">
 <div class="shot"><span>Sales Performance</span><img src="images/restoran.png" alt="Screenshot Sales Performance" onerror="this.remove()"></div>
 <div class="body"><h3>Restaurant Sales Performance</h3><p>Annyeongbhap 2025 sales dashboard: revenue, orders, average order value, cancellation rate, monthly trend, and performance by menu and category.</p>
@@ -147,22 +191,55 @@ footer{padding:28px;text-align:center;color:var(--muted);font-size:13px}
 <div class="body"><h3>Credit Application & Approval Performance</h3><p>Tracks applications, approvals, and rejections by quarter, branch, industry, DSCR category, and risk category.</p>
 <div class="tags"><span>Power BI</span><span>Risk Analysis</span></div>
 <a class="btn" href="porto%20hfi.pbix" download>Download .pbix</a></div></article>
-</div>
-<h3 class="sub">Research and Other Work</h3><div class="grid two">
+</div></div>
+<h3 class="sub">Research and Other Work</h3><p class="intro">Research, publications, and hands-on experience beyond dashboards.</p><div class="grid two">
 <a class="box link" href="https://bit.ly/4DnUP3O" target="_blank" rel="noopener"><h3>Multi-Objective Optimization</h3><p>Research on an online student transportation service using Goal Programming with operational constraints and conflicting objectives.</p><span class="go">Open link ↗</span></a>
 <a class="box link" href="https://bit.ly/4uwbaPV" target="_blank" rel="noopener"><h3>Depok Dalam Angka 2025</h3><p>Contributed data visualizations to this publication to communicate statistical information clearly.</p><span class="go">Open link ↗</span></a>
 <div class="box"><h3>Math Tutor</h3><p>Teaching mathematics and supporting students’ learning through structured problem-solving.</p></div>
 <a class="box link" href="https://bit.ly/4DliD8p" target="_blank" rel="noopener"><h3>Ojek Soedirman</h3><p>Operational management of a campus-based online transportation service.</p><span class="go">Open link ↗</span></a>
 </div></section>
-<section id="experience"><h2>Experience and Education</h2><div class="grid">
-<div class="box"><h3>Universitas Jenderal Soedirman</h3><p>Bachelor of Mathematics (S.Mat.)</p></div>
-<div class="box"><h3>Mathematics Educator</h3><p>Supported the learning of more than 500 students through mathematics teaching.</p></div>
-<a class="box link" href="https://bit.ly/4DliD8p" target="_blank" rel="noopener"><h3>Ojek Soedirman</h3><p>Operational coordination and service management.</p><span class="go">Open link ↗</span></a>
+<section id="experience"><h2>Experience</h2><p class="intro">The education, internship, and organizational roles that shaped how I work.</p><div class="timeline"><span class="flow" aria-hidden="true"></span>
+<div class="box tl"><h3>Bachelor of Mathematics (S.Mat.)</h3><p class="org">Universitas Jenderal Soedirman</p></div>
+<div class="box tl"><small>Januari 2025 – Februari 2025</small><h3>Data Processing Intern (BPS Kota Depok)</h3><ul><li>Membantu proses pengolahan dan pengorganisasian data statistik untuk mendukung kebutuhan publikasi BPS.</li><li>Melakukan pemeriksaan kelengkapan, konsistensi, dan kesesuaian data sebelum digunakan dalam publikasi.</li><li>Berkontribusi dalam proses penyusunan publikasi Kota Depok Dalam Angka 2025.</li><li>Membantu pembuatan dan penyajian visualisasi data statistik dalam bentuk infografis menggunakan Power BI.</li></ul></div>
+<div class="box tl"><small>Januari 2024 – Januari 2025</small><h3>Ketua Umum Himpunan Mahasiswa Matematika (HIMATIKA UNSOED)</h3><ul><li>Memimpin dan mengoordinasikan lebih dari 60 anggota pengurus dalam melaksanakan lebih dari 30 program organisasi sepanjang tahun 2024.</li><li>Membimbing dan mengoordinasikan lebih dari 60 anggota panitia untuk memastikan keberhasilan pelaksanaan lebih dari 30 program kerja.</li><li>Mengoordinasikan dan berkomunikasi dengan para anggota pengurus untuk memastikan kelancaran pelaksanaan program-program organisasi.</li></ul></div>
+<div class="box tl"><small>Februari 2023 – Desember 2023</small><h3>Staff Pengembangan Sumber Daya Mahasiswa BEM KM MIPA</h3><ul><li>Mengelola catatan administratif untuk lebih dari 500 mahasiswa baru FMIPA sebagai bagian dari program pengembangan mahasiswa.</li><li>Berkoordinasi dengan pemangku kepentingan internal maupun eksternal untuk memastikan kelancaran pelaksanaan program kerja.</li><li>Mengelola sistem poin mahasiswa, sebuah sistem yang baru diterapkan di FMIPA, untuk memantau partisipasi mahasiswa dalam berbagai kegiatan pengembangan.</li></ul></div>
+<div class="box tl"><small>Februari 2023 – Januari 2024</small><h3>Staff Advokasi Mahasiswa Matematika</h3><p class="org">Himpunan Mahasiswa Matematika Universitas Jenderal Soedirman</p><ul><li>Menjawab 100+ aspirasi dari mahasiswa matematika.</li></ul></div>
 </div></section>
-<section id="contact"><h2>Let’s Connect</h2>
-<p>I’m open to professional opportunities and collaborations in data analytics and business intelligence.</p>
-<a class="btn" href="mailto:farhanyanuar01@gmail.com">Email Me</a><a class="btn" href="https://www.linkedin.com/" target="_blank" rel="noopener">LinkedIn</a><a class="btn" href="https://github.com/farhanyanuar" target="_blank" rel="noopener">GitHub</a><a class="btn" href="https://wa.me/6281316893161" target="_blank" rel="noopener">WhatsApp</a><a class="btn" href="https://www.instagram.com/frhnynuar/" target="_blank" rel="noopener">Instagram</a></section>
+<section id="certificate"><h2>Certificate</h2><p class="intro">Training and credentials that support my growth in data analytics.</p><div class="grid">
+<a class="box link cert" href="https://drive.google.com/file/d/1HDCdQbY1rDpoelw_vDdTw8tJTyXv30ol/view?usp=sharing" target="_blank" rel="noopener"><h3>Data Analyst – Batch 3</h3><p>Kelas.Santai · 2023</p><span class="go">View certificate ↗</span></a>
+<a class="box link cert" href="https://drive.google.com/file/d/1fMWrNdrqD5XW5PL_C25CbadXcBnH3g1d/view?usp=sharing" target="_blank" rel="noopener"><h3>Data Analyst – Batch 4</h3><p>Kelas.Santai · 2024</p><span class="go">View certificate ↗</span></a>
+<a class="box link cert" href="https://drive.google.com/file/d/1w0iPzxKhORsyDGmLtJa9QTOsDnOgbIhP/view?usp=sharing" target="_blank" rel="noopener"><h3>Data Processing Internship Certificate</h3><p>BPS Kota Depok · 2025</p><span class="go">View certificate ↗</span></a>
+<a class="box link cert" href="https://drive.google.com/file/d/1IXWQ7lm69dUWHXZzje13cdOsERKUXciS/view?usp=sharing" target="_blank" rel="noopener"><h3>Microsoft Office Specialist</h3><p>Karirnex · 2026</p><span class="go">View certificate ↗</span></a>
+<a class="box link cert" href="https://drive.google.com/file/d/1VIESSsSlwhC2ipZUNxuItj0yXaPeIpzh/view?usp=sharing" target="_blank" rel="noopener"><h3>Intro to Data Analytics</h3><p>RevoU · 2026</p><span class="go">View certificate ↗</span></a>
+</div></section>
+<section id="contact"><div class="cta">
+<div class="ctop">
+<div><h2>Open to Data Analyst Roles</h2>
+<p>A Mathematics graduate who turns raw data into clear dashboards and practical recommendations, ready to bring that to your team.</p></div>
+<div class="cside"><span>Email</span><a class="mail" href="mailto:farhanyanuar01@gmail.com">farhanyanuar01@gmail.com</a>
+<div><a class="btn" href="mailto:farhanyanuar01@gmail.com"><i class="fa-solid fa-envelope" aria-hidden="true"></i> Email Me ↗</a><a class="btn ghost" href="https://drive.google.com/file/d/1crPmklaUqKPbQzCgux7YNpKHT83pwlme/view?usp=sharing" target="_blank" rel="noopener">Download CV ↗</a></div></div>
+</div>
+<div class="socs"><a class="soc" href="https://www.linkedin.com/" target="_blank" rel="noopener"><i class="fa-brands fa-linkedin" aria-hidden="true"></i>LinkedIn</a><a class="soc" href="https://github.com/farhanyanuar" target="_blank" rel="noopener"><i class="fa-brands fa-github" aria-hidden="true"></i>GitHub</a><a class="soc" href="https://wa.me/6281316893161" target="_blank" rel="noopener"><i class="fa-brands fa-whatsapp" aria-hidden="true"></i>WhatsApp</a><a class="soc" href="https://www.instagram.com/frhnynuar/" target="_blank" rel="noopener"><i class="fa-brands fa-instagram" aria-hidden="true"></i>Instagram</a></div>
+</div></section>
 </main>
 <footer>© 2026 Muhammad Farhan Yanuar</footer>
+<script>
+document.querySelectorAll('.timeline').forEach(function(t){
+var f=t.querySelector('.flow');
+var x=t.classList.contains('flowbox'),d=x?'width':'height';
+function move(e){var r=t.getBoundingClientRect();f.style[d]=Math.max(0,Math.min(r[d],x?e.clientX-r.left:e.clientY-r.top))+'px'}
+t.addEventListener('pointermove',move);
+t.addEventListener('pointerdown',move);
+t.addEventListener('pointerleave',function(e){if(e.pointerType==='mouse')f.style[d]='0px'});
+});
+(function(){
+var b=document.querySelector('.split'),g=b.querySelectorAll('.seg');
+var c=b.querySelectorAll('.card');
+function set(x){g.forEach(function(e,i){var r=e.getBoundingClientRect();var on=x>=r.left&&x<=r.right;e.firstChild.style.width=on?'100%':'0px';c[i].classList.toggle('on',on);})}
+b.addEventListener('pointermove',function(e){set(e.clientX)});
+b.addEventListener('pointerdown',function(e){set(e.clientX)});
+b.addEventListener('pointerleave',function(e){if(e.pointerType==='mouse')set(-1e4)});
+})();
+</script>
 </body>
 </html>
