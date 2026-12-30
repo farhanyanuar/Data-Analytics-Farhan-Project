@@ -1,767 +1,151 @@
-
 <!DOCTYPE html>
 <html lang="en">
 <head>
 <meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="viewport" content="width=1200">
 <title>Muhammad Farhan Yanuar | Data Analyst Portfolio</title>
-<meta name="description" content="Muhammad Farhan Yanuar - Mathematics Graduate and aspiring Data Analyst.">
-
-<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
-
-  /* FIX STATS LAYOUT */
-.stats {
-  display: grid;
-  grid-template-columns: repeat(3, minmax(0, 1fr));
-  gap: 18px;
-  width: 100%;
-}
-
-.stats .stat {
-  width: 100%;
-  min-width: 0;
-  grid-column: auto !important;
-  box-sizing: border-box;
-}
-
-.stats .stat:nth-child(3) strong {
-  font-size: 21px;
-}
-
-/* RESPONSIVE */
-@media (max-width: 700px) {
-  .stats {
-    grid-template-columns: 1fr;
-  }
-}
+<meta name="description" content="Muhammad Farhan Yanuar, Mathematics graduate and aspiring Data Analyst.">
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;600;800&display=swap" rel="stylesheet">
 <style>
-:root {
-  --bg:#0b1120;
-  --panel:#131e32;
-  --panel2:#192740;
-  --blue:#668cff;
-  --cyan:#61d6e8;
-  --white:#f3f6fc;
-  --muted:#98a7bd;
-  --border:#263650;
-}
-* {box-sizing:border-box;margin:0;padding:0}
-html {scroll-behavior:smooth}
-body {
-  background:var(--bg);
-  color:var(--white);
-  font-family:'DM Sans',sans-serif;
-  line-height:1.6;
-}
-a {text-decoration:none;color:inherit}
-.container {width:90%;max-width:1150px;margin:auto}
-
-/* NAVIGATION */
-header {
-  border-bottom:1px solid var(--border);
-  background:#0b1120;
-  position:sticky;top:0;z-index:10;
-}
-nav {
-  min-height:75px;
-  display:flex;
-  align-items:center;
-  justify-content:space-between;
-}
-.logo {font-size:21px;font-weight:800;letter-spacing:1px}
-.logo span {color:var(--blue)}
-.nav-links {display:flex;gap:27px}
-.nav-links a {
-  font-size:13px;
-  color:var(--muted);
-  padding:8px 13px;
-  border-radius:8px;
-  transition:all .3s ease;
-  display:inline-block;
-}
-
-.nav-links a:hover {
-  color:var(--cyan);
-  background:var(--panel);
-  border:1px solid var(--border);
-  transform:translateY(-3px);
-  box-shadow:0 5px 15px rgba(0,0,0,.2);
-}
-
-/* HERO */
-.hero {padding:75px 0 55px}
-.status {
-  display:inline-flex;
-  align-items:center;
-  gap:9px;
-  color:#a5e5ca;
-  background:#142d2b;
-  border:1px solid #245448;
-  border-radius:30px;
-  padding:7px 13px;
-  font-size:11px;
-  margin-bottom:25px;
-}
-.dot {width:7px;height:7px;border-radius:50%;background:#52d49a}
-.hero-grid {
-  display:grid;
-  grid-template-columns:1.5fr .8fr;
-  gap:35px;
-  align-items:center;
-}
-.eyebrow {
-  color:var(--cyan);
-  font-size:12px;
-  font-weight:700;
-  letter-spacing:2px;
-}
-h1 {
-  font-size:clamp(38px,6vw,66px);
-  line-height:1.12;
-  letter-spacing:-2px;
-  margin:15px 0 20px;
-}
-h1 span {color:var(--blue)}
-.hero-text {color:var(--muted);max-width:650px;font-size:15px}
-.actions {display:flex;gap:12px;flex-wrap:wrap;margin-top:27px}
-.btn {
-  padding:11px 19px;
-  border-radius:7px;
-  font-size:13px;
-  font-weight:600;
-  display:inline-block;
-  transition:.2s;
-}
-.btn-blue {background:var(--blue);color:white}
-.btn-outline {border:1px solid var(--border);color:var(--white)}
-.btn:hover {transform:translateY(-3px);opacity:.9}
-
-.profile-card {
-  background:linear-gradient(145deg,#1a2c4b,#121d31);
-  border:1px solid #304565;
-  border-radius:14px;
-  padding:25px;
-  text-align:center;
-}
-.avatar {
-  width:95px;
-  height:75px;
-  margin:0 auto 16px;
-  border-radius:18px;
-  overflow:hidden;
-  background:#263c65;
-}
-
-.avatar img {
-  width:100%;
-  height:100%;
-  object-fit:cover;
-  display:block;
-}
-
-.profile-card {
-  background: linear-gradient(145deg,#1a2c4b,#121d31);
-  border: 1px solid #304565;
-  border-radius: 16px;
-  padding: 28px;
-  text-align: center;
-  transition: .3s;
-  box-shadow: 0 15px 40px rgba(0,0,0,.2);
-}
-
-.profile-card:hover {
-  transform: translateY(-5px);
-  border-color: var(--blue);
-}
-
-.avatar {
-  width: 120px;
-  height: 120px;
-  margin: 0 auto 18px;
-  border-radius: 50%;
-  overflow: hidden;
-  background: #263c65;
-  border: 3px solid var(--blue);
-  box-shadow: 0 0 20px rgba(102,140,255,.2);
-}
-
-.avatar img {
-  width: 100%;
-  height: 100%;
-  object-fit: cover;
-  display: block;
-}
-
-.profile-card h3 {
-  font-size: 18px;
-}
-
-.profile-card p {
-  color: var(--muted);
-  font-size: 12px;
-  margin-top: 5px;
-}
-
-.profile-details {
-  margin-top: 20px;
-  padding-top: 17px;
-  border-top: 1px solid var(--border);
-  text-align: left;
-  font-size: 12px;
-}
-
-.profile-details div {
-  display: flex;
-  justify-content: space-between;
-  gap: 10px;
-  margin: 9px 0;
-}
-
-.profile-details span:first-child {
-  color: var(--muted);
-}
-
-.profile-details span:last-child {
-  text-align: right;
-}
-
-/* STATS */
-.stats {
-  display: grid;
-  grid-template-columns: repeat(3, minmax(0, 1fr));
-  gap: 18px;
-  margin-top: 30px;
-}
-.stat {
-  padding:22px;
-  background:var(--panel);
-  border:1px solid var(--border);
-  border-radius:10px;
-}
-.stat strong {font-size:29px;color:var(--cyan);display:block}
-.stat p {font-size:12px;color:var(--muted);margin-top:4px
-        .stat:nth-child(3) strong 
-  font-size: 21px;
-}
-/* STATS CARD HOVER EFFECT */
-.stat {
-  transition: transform .3s ease, border-color .3s ease, box-shadow .3s ease;
-  cursor: pointer;
-}
-
-.stat:hover {
-  transform: translateY(-5px);
-  border-color: var(--blue);
-  box-shadow: 0 10px 25px rgba(0,0,0,.2);
-}
-/* SECTIONS */
-section {padding:65px 0;border-top:1px solid var(--border)}
-.section-head {margin-bottom:30px}
-.section-head small {color:var(--cyan);letter-spacing:2px;font-size:11px;font-weight:700}
-.section-head h2 {font-size:30px;margin-top:7px}
-.section-head p {color:var(--muted);font-size:13px;margin-top:6px}
-
-/* ABOUT */
-.about-grid {
-  display:grid;
-  grid-template-columns:1.2fr .8fr;
-  gap:20px;
-}
-.panel {
-  background:var(--panel);
-  border:1px solid var(--border);
-  border-radius:11px;
-  padding:25px;
-}
-.panel p {font-size:14px;color:var(--muted)}
-.panel h3 {font-size:17px;margin-bottom:12px}
-  /* ABOUT ME ENHANCEMENT */
-
-.about-main {
-  padding:30px;
-  background:linear-gradient(145deg,#192943,#131e32);
-}
-
-.about-label {
-  color:var(--cyan);
-  font-size:10px;
-  font-weight:800;
-  letter-spacing:2px;
-}
-
-.about-main h3 {
-  font-size:25px;
-  line-height:1.4;
-  margin:17px 0;
-}
-
-.about-main h3 span {
-  color:var(--cyan);
-  display:block;
-}
-
-.about-main p {
-  line-height:1.9;
-  margin-bottom:15px;
-}
-
-.about-tags {
-  display:flex;
-  flex-wrap:wrap;
-  gap:9px;
-  margin-top:23px;
-}
-
-.about-tags span {
-  background:var(--panel2);
-  border:1px solid var(--border);
-  color:#b9d5ed;
-  padding:7px 11px;
-  border-radius:6px;
-  font-size:10px;
-}
-
-.about-focus {
-  padding:30px;
-}
-
-.about-focus h3 {
-  font-size:21px;
-  margin:14px 0 20px;
-}
-
-.competency {
-  display:flex;
-  align-items:flex-start;
-  gap:14px;
-  padding:15px 0;
-  border-bottom:1px solid var(--border);
-  transition:.3s;
-}
-
-.competency:last-child {
-  border-bottom:none;
-}
-
-.competency:hover {
-  transform:translateX(5px);
-}
-
-.competency-icon {
-  color:var(--cyan);
-  background:var(--panel2);
-  border-radius:8px;
-  min-width:38px;
-  height:38px;
-  display:flex;
-  align-items:center;
-  justify-content:center;
-  font-size:19px;
-}
-
-.competency h4 {
-  font-size:13px;
-  margin-bottom:4px;
-}
-
-.competency p {
-  font-size:11px;
-  line-height:1.6;
-}
-.focus-item {
-  padding:12px 0;
-  border-bottom:1px solid var(--border);
-  display:flex;justify-content:space-between;gap:12px;
-  font-size:13px;
-}
-.focus-item:last-child {border:0}
-.focus-item span:last-child {color:var(--cyan)}
-
-/* SKILLS */
-.skill-grid {
-  display:grid;
-  grid-template-columns:repeat(3,1fr);
-  gap:14px;
-}
-.skill-card {
-  background:var(--panel);
-  border:1px solid var(--border);
-  border-radius:10px;
-  padding:20px;
-}
-.skill-card .symbol {font-size:22px;color:var(--cyan)}
-.skill-card h3 {font-size:15px;margin:10px 0 5px}
-.skill-card p {font-size:12px;color:var(--muted)}
-
-/* PROJECTS */
-.project-grid {
-  display:grid;
-  grid-template-columns:repeat(2,1fr);
-  gap:17px;
-}
-.project {
-  background:var(--panel);
-  border:1px solid var(--border);
-  border-radius:11px;
-  overflow:hidden;
-  transition:.25s;
-}
-.project:hover {border-color:var(--blue);transform:translateY(-4px)}
-.project-top {
-  height:105px;
-  background:linear-gradient(120deg,#1c3760,#263c70,#164d61);
-  display:flex;
-  align-items:center;
-  justify-content:center;
-  font-size:32px;
-}
-.project-body {padding:21px}
-.project-body small {color:var(--cyan);font-size:10px;letter-spacing:1px}
-.project-body h3 {font-size:18px;margin:8px 0}
-.project-body p {font-size:12px;color:var(--muted)}
-.tags {display:flex;gap:7px;flex-wrap:wrap;margin-top:15px}
-.tag {
-  background:var(--panel2);
-  color:#b6c7e2;
-  border-radius:4px;
-  padding:5px 9px;
-  font-size:10px;
-}
-
-/* EXPERIENCE */
-.timeline {border-left:2px solid #304565;margin-left:8px;padding-left:25px}
-.timeline-item {position:relative;margin-bottom:30px}
-.timeline-item:before {
-  content:"";
-  position:absolute;left:-32px;top:7px;
-  width:10px;height:10px;border-radius:50%;
-  background:var(--blue);
-}
-.timeline-item small {color:var(--cyan);font-size:11px}
-.timeline-item h3 {font-size:17px;margin:5px 0}
-.timeline-item p {font-size:13px;color:var(--muted)}
-
-/* CONTACT */
-.contact {
-  background:linear-gradient(120deg,#17294a,#14253b);
-  border:1px solid #304565;
-  border-radius:13px;
-  padding:35px;
-}
-.contact h2 {font-size:28px;margin-bottom:10px}
-.contact p {font-size:13px;color:var(--muted);margin-bottom:22px}
-
-footer {
-  padding:28px 0;
-  text-align:center;
-  border-top:1px solid var(--border);
-  color:var(--muted);
-  font-size:11px;
-}
-
-@media(max-width:700px) {
-  .container {width:90%}
-  nav {min-height:65px}
-  .nav-links {gap:12px}
-  .nav-links a {font-size:10px}
-  .hero {padding-top:48px}
-  .hero-grid,.about-grid {grid-template-columns:1fr}
-
-  .about-main h3 {
-    font-size:21px;
-  }
-
-  .profile-card {max-width:400px}
-@media(max-width:370px) {
-  .nav-links {gap:7px}
-  .nav-links a {font-size:9px}
-}
+:root{--bg:#0b1120;--panel:#131e32;--blue:#668cff;--cyan:#61d6e8;--text:#f3f6fc;--muted:#98a7bd;--line:#263650}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%;text-size-adjust:100%}
+body{min-width:1200px;background:var(--bg);color:var(--text);font:15px/1.6 'DM Sans',sans-serif}
+a{color:inherit;text-decoration:none}
+.wrap{width:1100px;margin:auto}
+header{position:sticky;top:0;z-index:5;background:var(--bg);border-bottom:1px solid var(--line)}
+nav{height:72px;display:flex;justify-content:space-between;align-items:center}
+nav b{font-size:20px}
+nav div{display:flex;gap:30px;color:var(--muted)}
+nav div a:hover{color:var(--cyan)}
+section{padding:64px 0;border-bottom:1px solid var(--line);scroll-margin-top:72px}
+h1{font-size:64px;line-height:1.1;margin-bottom:20px}
+h2{font-size:30px;margin-bottom:24px}
+h3{font-size:18px;line-height:1.35;margin-bottom:8px}
+p{color:var(--muted)}
+.hero{display:grid;grid-template-columns:1fr 340px;gap:60px;align-items:center}
+.box,.card{background:var(--panel);border:1px solid var(--line);border-radius:12px}
+.box{padding:24px}
+.profile{text-align:center}
+.avatar{width:140px;height:140px;border-radius:50%;object-fit:cover;border:3px solid var(--blue)}
+.btn{display:inline-block;background:var(--blue);color:#0b1120;font-weight:600;padding:11px 20px;border-radius:7px;margin:22px 8px 0 0}
+.btn:hover,a:focus-visible{outline:2px solid var(--cyan);outline-offset:2px}
+.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
+.two{grid-template-columns:repeat(2,1fr)}
+.card{display:flex;flex-direction:column;overflow:hidden}
+.shot{position:relative;height:200px;display:grid;place-items:center;background:#1c3760;font-size:22px;font-weight:800}
+.shot img{position:absolute;width:100%;height:100%;object-fit:cover}
+.body{padding:22px;display:flex;flex-direction:column;flex:1}
+.tags{display:flex;gap:8px;margin-top:16px}
+.tags span{font-size:12px;background:#192740;padding:4px 9px;border-radius:5px}
+.body .btn{margin:auto 0 0;text-align:center}
+.body .tags{margin-bottom:18px}
+.sub{margin:40px 0 18px;font-size:22px}
+footer{padding:28px;text-align:center;color:var(--muted);font-size:13px}
+.hero{border-bottom:0;padding-bottom:40px}
+.stats{padding:0 0 64px}
+.stats strong{display:block;font-size:29px;color:var(--cyan)}
+.about{display:grid;grid-template-columns:1.2fr .8fr;gap:20px}
+.pad{padding:30px}
+.pad small{color:var(--cyan);font-size:11px;font-weight:800;letter-spacing:2px}
+.big{font-size:22px;margin:14px 0 18px}
+.big em{color:var(--cyan);font-style:normal}
+.comp{display:flex;gap:14px;padding:15px 0;border-bottom:1px solid var(--line)}
+.comp:last-child{border:0}
+.comp i{flex:0 0 38px;height:38px;display:grid;place-items:center;border-radius:8px;background:#192740;color:var(--cyan);font-style:normal;font-size:19px}
+.comp h4{font-size:13px}
+.comp p{font-size:11px}
+.hero0{padding:47px 0 40px;border:0}
+.status{display:inline-flex;align-items:center;gap:9px;font-size:11px;color:#a5e5ca;background:#142d2b;border:1px solid #245448;border-radius:30px;padding:7px 13px;margin-bottom:20px}
+.status:before{content:"";width:7px;height:7px;border-radius:50%;background:#52d49a}
+.hgrid{display:grid;grid-template-columns:1fr 388px;gap:76px;align-items:center}
+.eyebrow{color:var(--cyan);font-size:12px;font-weight:800;letter-spacing:2px;margin-bottom:15px}
+.hero0 h1{font-size:66px;letter-spacing:-2px}
+.hero0 h1 em{font-style:normal;color:var(--blue)}
+.lead{font-size:15px}
+.hero0 .btn{font-size:13px;margin-top:27px;margin-right:12px}
+.hero0 .btn.ghost{background:none;color:var(--text);border:1px solid var(--line)}
+.pcard{background:linear-gradient(145deg,#1a2c4b,#121d31);border:1px solid var(--blue);border-radius:16px;padding:28px;text-align:center}
+.pcard .avatar{width:120px;height:120px;margin-bottom:12px}
+.role{font-size:12px}
+.det{margin-top:22px;padding-top:24px;border-top:1px solid var(--line);font-size:12px}
+.det div{display:flex;justify-content:space-between;margin:7px 0}
+.det span:first-child{color:var(--muted)}
 </style>
 </head>
-
 <body>
-
-<header>
-<div class="container">
-<nav>
-<a href="#" class="logo">Muhammad Farhan Yanuar<span>.</span></a>
-<div class="nav-links">
-<a href="#about">About</a>
-<a href="#skills">Skills</a>
-<a href="#projects">Projects</a>
-<a href="#contact">Contact</a>
-</div>
-</nav>
-</div>
-</header>
-
-<main>
-<div class="container">
-
-<div class="hero">
-<div class="status"><span class="dot"></span> OPEN TO PROFESSIONAL OPPORTUNITIES</div>
-
-<div class="hero-grid">
-<div>
-<p class="eyebrow">MATHEMATICS GRADUATE · DATA ANALYTICS</p>
-<h1>Turning Data<br>Into <span>Business Value.</span></h1>
-<p class="hero-text">
-I’m Muhammad Farhan Yanuar, a Mathematics graduate with a strong analytical foundation and a passion for data analytics. I leverage Excel and Power BI to transform complex data into meaningful insights, uncover business opportunities, and support data driven decisions.
-</p>
-<div class="actions">
-<a href="#projects" class="btn btn-blue">Explore Projects ↗</a>
-<a href="#contact" class="btn btn-outline">Contact Me</a>
-</div>
-</div>
-
-<div class="profile-card">
-<div class="avatar">
-  <img src="WhatsApp Image 2026-12-29 at 21.26.06.jpeg" alt="Muhammad Farhan Yanuar">
-</div>
-<h3>Muhammad Farhan Yanuar</h3>
-<p>Mathematics Graduate | Aspiring Data Analyst</p>
-<div class="profile-details">
-<div><span>Education</span><span>S.Mat.</span></div>
-<div><span>University</span><span>Universitas Jenderal Soedirman</span></div>
-<div><span>Interest</span><span>Data Analytics</span></div>
-<div><span>Location</span><span>Indonesia</span></div>
-</div>
-</div>
-</div>
-</div>
-
-<div class="stats">
-  <div class="stat">
-    <strong>S.Mat.</strong>
-    <p>Mathematics Graduate</p>
-  </div>
-
-  <div class="stat">
-  <strong>Data Enthusiast</strong>
-    <p>Analysis & Visualization</p>
-  </div>
-  </div>
-
- <div class="stat">
-  <strong>Power BI</strong>
-  <p>Dashboard Development</p>
-</div>
-</div>
-<section id="about">
-<div class="section-head">
-<small>01 / PROFILE</small>
-<h2>About Me</h2>
-<p>Mathematical thinking. Practical problem-solving.</p>
-</div>
-
-<div class="about-grid">
-
-  <div class="panel about-main">
-    <span class="about-label">WHO I AM</span>
-
-    <h3>Turning Mathematical Thinking
-      <span>Into Data-Driven Insights.</span>
-    </h3>
-
-    <p>
-      I am a Mathematics graduate from Universitas Jenderal Soedirman
-      with a strong foundation in analytical thinking, quantitative
-      methods, and structured problem-solving.
-    </p>
-
-    <p>
-      I am passionate about exploring data, uncovering meaningful
-      patterns, and transforming complex information into clear
-      visual insights that support better business decisions.
-    </p>
-
-    <div class="about-tags">
-      <span>Analytical Thinking</span>
-      <span>Data Analysis</span>
-      <span>Problem Solving</span>
-      <span>Data Visualization</span>
-    </div>
-  </div>
-
-  <div class="panel about-focus">
-    <span class="about-label">WHAT I BRING</span>
-    <h3>Core Competencies</h3>
-
-    <div class="competency">
-      <span class="competency-icon">▦</span>
-      <div>
-        <h4>Data Analysis</h4>
-        <p>Exploring data to identify patterns and insights.</p>
-      </div>
-    </div>
-
-    <div class="competency">
-      <span class="competency-icon">◫</span>
-      <div>
-        <h4>Data Visualization</h4>
-        <p>Presenting information through meaningful dashboards.</p>
-      </div>
-    </div>
-
-    <div class="competency">
-      <span class="competency-icon">∑</span>
-      <div>
-        <h4>Analytical Thinking</h4>
-        <p>Applying quantitative reasoning to solve problems.</p>
-      </div>
-    </div>
-
-    <div class="competency">
-      <span class="competency-icon">↗</span>
-      <div>
-        <h4>Business Insights</h4>
-        <p>Connecting data findings with business decisions.</p>
-      </div>
-    </div>
-
-  </div>
-
-</div>
-<div class="skill-card">
-<div class="symbol">◫</div>
-<h3>Data Visualization</h3>
-<p>Presenting statistical information through clear visual formats.</p>
-</div>
-<div class="skill-card">
-<div class="symbol">∑</div>
-<h3>Statistics</h3>
-<p>Quantitative thinking, statistical interpretation, and analysis.</p>
-</div>
-<div class="skill-card">
-<div class="symbol">⌘</div>
-<h3>Mathematical Modeling</h3>
-<p>Formulating quantitative models for operational problems.</p>
-</div>
-<div class="skill-card">
-<div class="symbol">◈</div>
-<h3>Business Analysis</h3>
-<p>Understanding business processes, performance, and operations.</p>
-</div>
-<div class="skill-card">
-<div class="symbol">↗</div>
-<h3>Problem Solving</h3>
-<p>Structured reasoning and evidence-based decision-making.</p>
-</div>
-</div>
+<header><nav class="wrap"><b>Muhammad Farhan Yanuar</b>
+<div><a href="#about">About</a><a href="#skills">Skills</a><a href="#projects">Projects</a><a href="#experience">Experience</a><a href="#contact">Contact</a></div></nav></header>
+<main class="wrap">
+<section class="hero0">
+<div class="status">OPEN TO PROFESSIONAL OPPORTUNITIES</div>
+<div class="hgrid">
+<div><p class="eyebrow">MATHEMATICS GRADUATE · DATA ANALYTICS</p>
+<h1>Turning Data<br>Into <em>Business Value.</em></h1>
+<p class="lead">I’m Muhammad Farhan Yanuar, a Mathematics graduate with a strong analytical foundation and a passion for data analytics. I leverage Excel and Power BI to transform complex data into meaningful insights, uncover business opportunities, and support data driven decisions.</p>
+<a class="btn" href="#projects">Explore Projects ↗</a><a class="btn ghost" href="#contact">Contact Me</a></div>
+<div class="pcard"><img class="avatar" src="images/foto.jpeg" alt="Muhammad Farhan Yanuar" onerror="this.onerror=null;this.src='WhatsApp Image 2026-12-29 at 21.26.06.jpeg'">
+<h3>Muhammad Farhan Yanuar</h3><p class="role">Mathematics Graduate | Aspiring Data Analyst</p>
+<div class="det"><div><span>Education</span><span>S.Mat.</span></div><div><span>University</span><span>Universitas Jenderal Soedirman</span></div><div><span>Interest</span><span>Data Analytics</span></div><div><span>Location</span><span>Indonesia</span></div></div></div>
+</div></section>
+<section class="stats grid">
+<div class="box"><strong>S.Mat.</strong><p>Mathematics Graduate</p></div>
+<div class="box"><strong>Data Enthusiast</strong><p>Analysis &amp; Visualization</p></div>
+<div class="box"><strong>Power BI</strong><p>Dashboard Development</p></div>
 </section>
-
-<section id="projects">
-<div class="section-head">
-<small>03 / PORTFOLIO</small>
-<h2>Selected Projects</h2>
-<p>Research, practical analysis, and data-related work.</p>
+<section id="about"><h2>About Me</h2>
+<div class="about">
+<div class="box pad"><small>WHO I AM</small><h3 class="big">Turning Mathematical Thinking<br><em>Into Data-Driven Insights.</em></h3>
+<p>I am a Mathematics graduate from Universitas Jenderal Soedirman with a strong foundation in analytical thinking, quantitative methods, and structured problem-solving.</p><br>
+<p>I am passionate about exploring data, uncovering meaningful patterns, and transforming complex information into clear visual insights that support better business decisions.</p>
+<div class="tags"><span>Analytical Thinking</span><span>Data Analysis</span><span>Problem Solving</span><span>Data Visualization</span></div></div>
+<div class="box pad"><small>WHAT I BRING</small><h3 class="big">Core Competencies</h3>
+<div class="comp"><i>▦</i><div><h4>Data Analysis</h4><p>Exploring data to identify patterns and insights.</p></div></div>
+<div class="comp"><i>◫</i><div><h4>Data Visualization</h4><p>Presenting information through meaningful dashboards.</p></div></div>
+<div class="comp"><i>∑</i><div><h4>Analytical Thinking</h4><p>Applying quantitative reasoning to solve problems.</p></div></div>
+<div class="comp"><i>↗</i><div><h4>Business Insights</h4><p>Connecting data findings with business decisions.</p></div></div>
 </div>
-
-<div class="project-grid">
-
-<div class="project">
-<div class="project-top">▥</div>
-<div class="project-body">
-<small>RESEARCH · MATHEMATICS</small>
-<h3>Multi-Objective Optimization</h3>
-<p>Research on optimizing an online student transportation service using Goal Programming, considering operational constraints and conflicting objectives.</p>
-<div class="tags">
-<span class="tag">Goal Programming</span>
-<span class="tag">Optimization</span>
-<span class="tag">MODM</span>
+</div></section>
+<section id="skills"><h2>Skills</h2><div class="grid">
+<div class="box"><h3>Power BI</h3><p>Interactive dashboard development.</p></div>
+<div class="box"><h3>Excel</h3><p>Data cleaning, processing, and analysis.</p></div>
+<div class="box"><h3>Data Visualization</h3><p>Clear visual presentation of information.</p></div>
+<div class="box"><h3>Statistics</h3><p>Statistical interpretation and analysis.</p></div>
+<div class="box"><h3>Mathematical Modeling</h3><p>Quantitative models for operational problems.</p></div>
+<div class="box"><h3>Business Analysis</h3><p>Understanding processes and performance.</p></div>
+</div></section>
+<section id="projects"><h2>Dashboard Projects</h2><div class="grid">
+<article class="card">
+<div class="shot"><span>Sales</span><img src="images/restoran.png" alt="Screenshot Restaurant Sales Performance" onerror="this.remove()"></div>
+<div class="body"><h3>Restaurant Sales Performance</h3><p>Annyeongbhap 2025 sales dashboard: revenue, orders, average order value, cancellation rate, monthly trend, and performance by menu and category.</p>
+<div class="tags"><span>Power BI</span><span>Sales Analysis</span></div>
+<a class="btn" href="projects/dashboard-restoran-korea.pbix" download>Download .pbix</a></div></article>
+<article class="card">
+<div class="shot"><span>Human Resources</span><img src="images/hr.png" alt="Screenshot Employee Performance Dashboard" onerror="this.remove()"></div>
+<div class="body"><h3>Employee Performance Dashboard</h3><p>HR analytics for 2024–2025: department ranking, goal achievement, training completion, performance distribution, trends, and recommendations.</p>
+<div class="tags"><span>Power BI</span><span>HR Analytics</span></div>
+<a class="btn" href="projects/dashboard-hr.pbix" download>Download .pbix</a></div></article>
+<article class="card">
+<div class="shot"><span>Risk Analysis</span><img src="images/kredit.png" alt="Screenshot Credit Application & Approval Performance" onerror="this.remove()"></div>
+<div class="body"><h3>Credit Application & Approval Performance</h3><p>Tracks applications, approvals, and rejections by quarter, branch, industry, DSCR category, and risk category.</p>
+<div class="tags"><span>Power BI</span><span>Risk Analysis</span></div>
+<a class="btn" href="projects/dashboard-kredit.pbix" download>Download .pbix</a></div></article>
 </div>
-</div>
-</div>
-
-<div class="project">
-<div class="project-top">◫</div>
-<div class="project-body">
-<small>DATA VISUALIZATION · PUBLICATION</small>
-<h3>Depok Dalam Angka 2025</h3>
-<p>Contributed to data visualization published in Depok Dalam Angka 2025, helping communicate statistical information clearly.</p>
-<div class="tags">
-<span class="tag">Statistics</span>
-<span class="tag">Visualization</span>
-<span class="tag">BPS</span>
-</div>
-</div>
-</div>
-
-<div class="project">
-<div class="project-top">▤</div>
-<div class="project-body">
-<small>PERSONAL PROJECT · IN DEVELOPMENT</small>
-<h3>Es Podeng Sales Analysis</h3>
-<p>A developing analytics project to organize sales and cost records, explore business performance, and identify opportunities for improvement.</p>
-<div class="tags">
-<span class="tag">Excel</span>
-<span class="tag">Sales Analysis</span>
-<span class="tag">Business</span>
-</div>
-</div>
-</div>
-
-<div class="project">
-<div class="project-top">⌁</div>
-<div class="project-body">
-<small>OPERATIONS · SERVICE MANAGEMENT</small>
-<h3>Ojek Soedirman</h3>
-<p>Operational management experience in a campus-based online transportation service, involving service coordination and operational activities.</p>
-<div class="tags">
-<span class="tag">Operations</span>
-<span class="tag">Management</span>
-<span class="tag">Coordination</span>
-</div>
-</div>
-</div>
-
-</div>
-</section>
-
-<section id="experience">
-<div class="section-head">
-<small>04 / JOURNEY</small>
-<h2>Experience & Education</h2>
-<p>My academic and professional journey.</p>
-</div>
-
-<div class="timeline">
-<div class="timeline-item">
-<small>EDUCATION</small>
-<h3>Universitas Jenderal Soedirman</h3>
-<p>Bachelor of Mathematics — S.Mat.</p>
-</div>
-<div class="timeline-item">
-<small>TEACHING EXPERIENCE</small>
-<h3>Mathematics Educator</h3>
-<p>Supported the learning process of more than 500 students through mathematics teaching and structured problem-solving.</p>
-</div>
-<div class="timeline-item">
-<small>OPERATIONAL MANAGEMENT</small>
-<h3>Ojek Soedirman</h3>
-<p>Contributed to operational coordination and service management in a campus-based online transportation service.</p>
-</div>
-</div>
-</section>
-
-<section id="contact">
-<div class="contact">
-<p class="eyebrow">LET'S CONNECT</p>
-<h2>Have a project or opportunity in mind?</h2>
-<p>I'm open to professional opportunities, collaborations, and conversations about data analytics and business intelligence.</p>
-<a href="mailto:farhanyanuar01@gmail.com" class="btn btn-blue">Email Me ↗</a>
-<a href="https://www.linkedin.com/" target="_blank" rel="noopener" class="btn btn-outline">LinkedIn ↗</a>
-</div>
-</section>
-
-</div>
+<h3 class="sub">Research and Other Work</h3><div class="grid two">
+<div class="box"><h3>Multi-Objective Optimization</h3><p>Research on an online student transportation service using Goal Programming with operational constraints and conflicting objectives.</p></div>
+<div class="box"><h3>Depok Dalam Angka 2025</h3><p>Contributed data visualizations to this publication to communicate statistical information clearly.</p></div>
+<div class="box"><h3>Math Tutor</h3><p>Teaching mathematics and supporting students’ learning through structured problem-solving.</p></div>
+<div class="box"><h3>Ojek Soedirman</h3><p>Operational management of a campus-based online transportation service.</p></div>
+</div></section>
+<section id="experience"><h2>Experience and Education</h2><div class="grid">
+<div class="box"><h3>Universitas Jenderal Soedirman</h3><p>Bachelor of Mathematics (S.Mat.)</p></div>
+<div class="box"><h3>Mathematics Educator</h3><p>Supported the learning of more than 500 students through mathematics teaching.</p></div>
+<div class="box"><h3>Ojek Soedirman</h3><p>Operational coordination and service management.</p></div>
+</div></section>
+<section id="contact"><h2>Let’s Connect</h2>
+<p>I’m open to professional opportunities and collaborations in data analytics and business intelligence.</p>
+<a class="btn" href="mailto:farhanyanuar01@gmail.com">Email Me</a><a class="btn" href="https://www.linkedin.com/" target="_blank" rel="noopener">LinkedIn</a><a class="btn" href="https://github.com/farhanyanuar" target="_blank" rel="noopener">GitHub</a><a class="btn" href="https://wa.me/6281316893161" target="_blank" rel="noopener">WhatsApp</a><a class="btn" href="https://www.instagram.com/frhnynuar/" target="_blank" rel="noopener">Instagram</a></section>
 </main>
-
-<footer>
-<div class="container">
-© 2026 Farhan Yanuar · Personal Portfolio
-</div>
-</footer>
-
+<footer>© 2026 Muhammad Farhan Yanuar</footer>
 </body>
 </html>
