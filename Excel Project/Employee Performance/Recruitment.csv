@@ -1,0 +1,501 @@
+﻿Application_ID,Candidate_ID,Applied_Date,Department,Position_Level,Source,Current_Stage,Time_to_Hire_Days,Expected_Salary_IDR
+R00001,C00001,2025-10-27,Customer Support,Junior,Job Portal,Rejected,,10000000
+R00002,C00002,2025-05-19,Sales,Lead,Referral,Interview,,4000000
+R00003,C00003,2025-11-26,Sales,Lead,LinkedIn,Rejected,,5000000
+R00004,C00004,2025-02-05,Sales,Mid,LinkedIn,Offer,,4500000
+R00005,C00005,2025-10-13,Human Resources,Junior,LinkedIn,Hired,45,6000000
+R00006,C00006,2025-08-18,Sales,Senior,Career Site,Hired,53,11000000
+R00007,C00007,2025-02-15,Technology,Mid,Career Site,Applied,,8500000
+R00008,C00008,2025-08-29,Operations,Mid,LinkedIn,Assessment,,5000000
+R00009,C00009,2025-09-09,Finance,Mid,Career Site,Rejected,,7500000
+R00010,C00010,2025-06-01,Operations,Senior,LinkedIn,Hired,23,9500000
+R00011,C00011,2025-05-18,Technology,Senior,LinkedIn,Interview,,5500000
+R00012,C00012,2025-09-04,Finance,Junior,LinkedIn,Rejected,,3000000
+R00013,C00013,2025-11-02,Human Resources,Senior,Career Site,Offer,,12000000
+R00014,C00014,2025-01-27,Finance,Mid,Job Portal,Applied,,4500000
+R00015,C00015,2025-08-13,Human Resources,Junior,Job Portal,Hired,57,6000000
+R00016,C00016,2025-04-12,Technology,Senior,Referral,Assessment,,6000000
+R00017,C00017,2025-08-16,Operations,Senior,Referral,Assessment,,9000000
+R00018,C00018,2025-01-09,Human Resources,Mid,Referral,Screening,,6000000
+R00019,C00019,2025-07-11,Human Resources,Senior,Career Site,Rejected,,4000000
+R00020,C00020,2025-04-11,Sales,Mid,LinkedIn,Interview,,4000000
+R00021,C00021,2025-02-04,Sales,Mid,Career Site,Screening,,4500000
+R00022,C00022,2025-11-07,Technology,Mid,Job Portal,Screening,,9500000
+R00023,C00023,2025-06-29,Customer Support,Senior,LinkedIn,Hired,30,10500000
+R00024,C00024,2025-02-22,Customer Support,Mid,Referral,Rejected,,5500000
+R00025,C00025,2025-04-15,Customer Support,Mid,LinkedIn,Rejected,,10000000
+R00026,C00026,2025-04-08,Human Resources,Junior,Campus Hiring,Rejected,,6500000
+R00027,C00027,2025-05-11,Operations,Junior,Job Portal,Hired,66,7000000
+R00028,C00028,2025-04-11,Human Resources,Lead,LinkedIn,Hired,17,4000000
+R00029,C00029,2025-06-02,Customer Support,Junior,LinkedIn,Applied,,11500000
+R00030,C00030,2025-03-24,Operations,Junior,LinkedIn,Hired,54,9500000
+R00031,C00031,2025-02-04,Human Resources,Junior,LinkedIn,Hired,28,7500000
+R00032,C00032,2025-03-15,Finance,Junior,LinkedIn,Rejected,,12000000
+R00033,C00033,2025-10-24,Customer Support,Mid,LinkedIn,Assessment,,11500000
+R00034,C00034,2025-11-07,Human Resources,Mid,Campus Hiring,Assessment,,5000000
+R00035,C00035,2025-09-26,Customer Support,Lead,LinkedIn,Screening,,4000000
+R00036,C00036,2025-02-17,Technology,Mid,LinkedIn,Assessment,,4500000
+R00037,C00037,2025-01-28,Customer Support,Senior,LinkedIn,Interview,,5000000
+R00038,C00038,2025-03-11,Technology,Junior,Referral,Hired,21,5000000
+R00039,C00039,2025-07-05,Sales,Junior,Job Portal,Screening,,6000000
+R00040,C00040,2025-10-14,Customer Support,Junior,LinkedIn,Hired,72,5000000
+R00041,C00041,2025-02-15,Human Resources,Senior,Campus Hiring,Applied,,9000000
+R00042,C00042,2025-03-25,Customer Support,Manager,Referral,Assessment,,7500000
+R00043,C00043,2025-06-28,Finance,Junior,LinkedIn,Applied,,8000000
+R00044,C00044,2025-09-07,Customer Support,Junior,Campus Hiring,Hired,66,4000000
+R00045,C00045,2025-07-21,Human Resources,Senior,Referral,Assessment,,6500000
+R00046,C00046,2025-07-16,Finance,Senior,LinkedIn,Hired,35,6500000
+R00047,C00047,2025-11-17,Technology,Junior,Career Site,Rejected,,10000000
+R00048,C00048,2025-02-02,Technology,Lead,LinkedIn,Screening,,5000000
+R00049,C00049,2025-06-12,Finance,Mid,Campus Hiring,Hired,50,6000000
+R00050,C00050,2025-10-02,Finance,Mid,LinkedIn,Rejected,,3500000
+R00051,C00051,2025-08-05,Human Resources,Senior,Job Portal,Rejected,,6000000
+R00052,C00052,2025-05-15,Customer Support,Senior,LinkedIn,Applied,,6000000
+R00053,C00053,2025-08-19,Technology,Mid,Career Site,Interview,,2500000
+R00054,C00054,2025-07-10,Sales,Lead,Referral,Assessment,,2500000
+R00055,C00055,2025-09-14,Human Resources,Lead,LinkedIn,Assessment,,10500000
+R00056,C00056,2025-10-28,Customer Support,Manager,Campus Hiring,Screening,,10000000
+R00057,C00057,2025-09-10,Sales,Lead,Job Portal,Interview,,3000000
+R00058,C00058,2025-10-09,Customer Support,Lead,LinkedIn,Screening,,2500000
+R00059,C00059,2025-04-20,Finance,Mid,Career Site,Hired,72,4000000
+R00060,C00060,2025-01-12,Operations,Senior,Referral,Applied,,10500000
+R00061,C00061,2025-03-21,Human Resources,Lead,LinkedIn,Offer,,9500000
+R00062,C00062,2025-09-17,Sales,Junior,Referral,Screening,,9500000
+R00063,C00063,2025-07-19,Finance,Mid,Referral,Applied,,8000000
+R00064,C00064,2025-06-16,Finance,Mid,Campus Hiring,Rejected,,10500000
+R00065,C00065,2025-10-22,Finance,Lead,Referral,Screening,,8500000
+R00066,C00066,2025-03-08,Customer Support,Mid,LinkedIn,Rejected,,5000000
+R00067,C00067,2025-11-10,Customer Support,Mid,Referral,Interview,,11500000
+R00068,C00068,2025-06-16,Finance,Mid,Referral,Screening,,6500000
+R00069,C00069,2025-05-16,Finance,Senior,Career Site,Rejected,,7000000
+R00070,C00070,2025-06-10,Finance,Senior,Career Site,Offer,,4000000
+R00071,C00071,2025-01-12,Human Resources,Junior,Career Site,Offer,,10000000
+R00072,C00072,2025-01-01,Human Resources,Manager,Campus Hiring,Rejected,,6500000
+R00073,C00073,2025-09-19,Human Resources,Manager,LinkedIn,Rejected,,3000000
+R00074,C00074,2025-02-05,Finance,Junior,Career Site,Hired,74,8000000
+R00075,C00075,2025-07-14,Operations,Lead,LinkedIn,Rejected,,5000000
+R00076,C00076,2025-04-28,Finance,Lead,Referral,Rejected,,7000000
+R00077,C00077,2025-08-19,Technology,Senior,Referral,Offer,,2500000
+R00078,C00078,2025-05-30,Human Resources,Mid,Referral,Applied,,4000000
+R00079,C00079,2025-01-05,Operations,Junior,Campus Hiring,Interview,,12000000
+R00080,C00080,2025-08-01,Customer Support,Mid,Career Site,Interview,,10000000
+R00081,C00081,2025-09-24,Operations,Senior,Job Portal,Rejected,,5000000
+R00082,C00082,2025-05-22,Human Resources,Junior,Job Portal,Interview,,6500000
+R00083,C00083,2025-09-04,Human Resources,Senior,LinkedIn,Offer,,9000000
+R00084,C00084,2025-04-10,Sales,Junior,LinkedIn,Screening,,4000000
+R00085,C00085,2025-08-24,Sales,Senior,LinkedIn,Rejected,,11000000
+R00086,C00086,2025-01-14,Customer Support,Junior,Job Portal,Offer,,6000000
+R00087,C00087,2025-09-18,Technology,Lead,Career Site,Rejected,,7500000
+R00088,C00088,2025-04-26,Technology,Junior,Job Portal,Assessment,,4500000
+R00089,C00089,2025-04-02,Sales,Mid,LinkedIn,Applied,,3000000
+R00090,C00090,2025-06-24,Customer Support,Lead,Referral,Interview,,9000000
+R00091,C00091,2025-03-30,Technology,Lead,Campus Hiring,Applied,,5500000
+R00092,C00092,2025-02-20,Operations,Junior,Career Site,Applied,,3500000
+R00093,C00093,2025-03-27,Sales,Junior,Referral,Assessment,,3500000
+R00094,C00094,2025-05-07,Customer Support,Senior,LinkedIn,Rejected,,8000000
+R00095,C00095,2025-06-17,Customer Support,Senior,LinkedIn,Offer,,9500000
+R00096,C00096,2025-01-13,Customer Support,Senior,Campus Hiring,Rejected,,4500000
+R00097,C00097,2025-09-07,Finance,Mid,Job Portal,Interview,,6000000
+R00098,C00098,2025-08-04,Operations,Manager,Referral,Offer,,4000000
+R00099,C00099,2025-09-23,Sales,Lead,Career Site,Assessment,,4000000
+R00100,C00100,2025-09-23,Operations,Senior,LinkedIn,Rejected,,8000000
+R00101,C00101,2025-06-07,Operations,Mid,Career Site,Applied,,7000000
+R00102,C00102,2025-05-27,Finance,Mid,LinkedIn,Applied,,11000000
+R00103,C00103,2025-10-22,Technology,Manager,Career Site,Applied,,4500000
+R00104,C00104,2025-04-11,Finance,Manager,LinkedIn,Interview,,12000000
+R00105,C00105,2025-05-15,Customer Support,Junior,Job Portal,Screening,,12000000
+R00106,C00106,2025-05-06,Human Resources,Junior,Campus Hiring,Assessment,,10000000
+R00107,C00107,2025-11-09,Finance,Junior,Job Portal,Offer,,11500000
+R00108,C00108,2025-10-10,Operations,Junior,Job Portal,Offer,,2500000
+R00109,C00109,2025-05-01,Sales,Mid,LinkedIn,Rejected,,3000000
+R00110,C00110,2025-04-02,Human Resources,Senior,Job Portal,Hired,63,8000000
+R00111,C00111,2025-05-26,Customer Support,Lead,LinkedIn,Rejected,,11500000
+R00112,C00112,2025-05-27,Customer Support,Mid,LinkedIn,Rejected,,5000000
+R00113,C00113,2025-01-17,Operations,Junior,Job Portal,Assessment,,8000000
+R00114,C00114,2025-05-19,Sales,Lead,Campus Hiring,Screening,,11000000
+R00115,C00115,2025-02-18,Technology,Mid,Referral,Interview,,9500000
+R00116,C00116,2025-01-17,Finance,Manager,Career Site,Assessment,,3000000
+R00117,C00117,2025-03-21,Finance,Junior,Campus Hiring,Rejected,,4500000
+R00118,C00118,2025-08-13,Finance,Mid,Referral,Interview,,7500000
+R00119,C00119,2025-08-12,Finance,Mid,Job Portal,Applied,,8500000
+R00120,C00120,2025-03-11,Sales,Mid,Career Site,Rejected,,5000000
+R00121,C00121,2025-05-30,Human Resources,Mid,LinkedIn,Interview,,2500000
+R00122,C00122,2025-10-29,Technology,Junior,LinkedIn,Rejected,,9000000
+R00123,C00123,2025-05-06,Human Resources,Mid,LinkedIn,Rejected,,12000000
+R00124,C00124,2025-10-06,Sales,Mid,Referral,Interview,,6500000
+R00125,C00125,2025-10-08,Finance,Mid,Job Portal,Interview,,5000000
+R00126,C00126,2025-01-12,Technology,Lead,Career Site,Hired,61,9000000
+R00127,C00127,2025-05-10,Human Resources,Junior,Job Portal,Rejected,,8000000
+R00128,C00128,2025-07-24,Technology,Junior,Career Site,Screening,,4000000
+R00129,C00129,2025-06-10,Finance,Mid,Job Portal,Rejected,,7500000
+R00130,C00130,2025-10-10,Customer Support,Junior,Career Site,Interview,,2500000
+R00131,C00131,2025-01-11,Sales,Junior,Career Site,Rejected,,9000000
+R00132,C00132,2025-11-24,Operations,Lead,Career Site,Assessment,,8000000
+R00133,C00133,2025-01-04,Finance,Senior,LinkedIn,Rejected,,12000000
+R00134,C00134,2025-03-18,Technology,Lead,Career Site,Hired,37,11500000
+R00135,C00135,2025-06-08,Operations,Lead,Job Portal,Interview,,2500000
+R00136,C00136,2025-07-13,Human Resources,Junior,Job Portal,Rejected,,11000000
+R00137,C00137,2025-09-16,Operations,Mid,LinkedIn,Rejected,,11500000
+R00138,C00138,2025-10-18,Sales,Junior,Job Portal,Assessment,,7500000
+R00139,C00139,2025-02-01,Human Resources,Mid,Referral,Rejected,,10000000
+R00140,C00140,2025-01-12,Sales,Mid,Referral,Applied,,6500000
+R00141,C00141,2025-02-18,Human Resources,Mid,Career Site,Rejected,,8000000
+R00142,C00142,2025-09-29,Human Resources,Mid,Career Site,Applied,,6500000
+R00143,C00143,2025-09-16,Human Resources,Lead,LinkedIn,Interview,,9500000
+R00144,C00144,2025-05-29,Finance,Lead,Referral,Screening,,9000000
+R00145,C00145,2025-04-30,Operations,Junior,Referral,Hired,36,11000000
+R00146,C00146,2025-09-18,Technology,Junior,LinkedIn,Rejected,,10000000
+R00147,C00147,2025-08-17,Customer Support,Junior,Career Site,Assessment,,3000000
+R00148,C00148,2025-10-02,Sales,Senior,Job Portal,Interview,,5000000
+R00149,C00149,2025-01-11,Technology,Mid,Referral,Assessment,,6500000
+R00150,C00150,2025-02-16,Sales,Senior,LinkedIn,Assessment,,7000000
+R00151,C00151,2025-10-22,Sales,Manager,Career Site,Assessment,,8000000
+R00152,C00152,2025-02-01,Operations,Junior,Campus Hiring,Interview,,6000000
+R00153,C00153,2025-02-14,Operations,Mid,Job Portal,Screening,,9500000
+R00154,C00154,2025-07-04,Operations,Junior,Job Portal,Hired,25,9000000
+R00155,C00155,2025-01-09,Technology,Mid,Referral,Rejected,,5000000
+R00156,C00156,2025-01-10,Technology,Junior,Job Portal,Assessment,,7000000
+R00157,C00157,2025-02-13,Human Resources,Junior,LinkedIn,Rejected,,8000000
+R00158,C00158,2025-10-18,Technology,Mid,Referral,Assessment,,9500000
+R00159,C00159,2025-08-30,Sales,Senior,Referral,Assessment,,10500000
+R00160,C00160,2025-04-20,Human Resources,Junior,LinkedIn,Rejected,,8500000
+R00161,C00161,2025-07-30,Operations,Mid,Job Portal,Rejected,,3000000
+R00162,C00162,2025-02-25,Sales,Junior,Referral,Hired,64,9500000
+R00163,C00163,2025-07-23,Customer Support,Senior,LinkedIn,Rejected,,11500000
+R00164,C00164,2025-05-27,Operations,Junior,LinkedIn,Offer,,9000000
+R00165,C00165,2025-04-07,Technology,Manager,Career Site,Applied,,5000000
+R00166,C00166,2025-07-21,Operations,Senior,LinkedIn,Applied,,4500000
+R00167,C00167,2025-11-23,Finance,Senior,Job Portal,Rejected,,5000000
+R00168,C00168,2025-06-10,Operations,Senior,Career Site,Offer,,3500000
+R00169,C00169,2025-10-07,Operations,Junior,LinkedIn,Screening,,6000000
+R00170,C00170,2025-03-05,Sales,Mid,LinkedIn,Offer,,11500000
+R00171,C00171,2025-04-05,Finance,Mid,Career Site,Rejected,,4000000
+R00172,C00172,2025-10-13,Sales,Manager,Campus Hiring,Rejected,,4000000
+R00173,C00173,2025-02-16,Technology,Mid,Job Portal,Assessment,,5500000
+R00174,C00174,2025-07-15,Operations,Junior,Job Portal,Applied,,2500000
+R00175,C00175,2025-07-02,Operations,Mid,Referral,Assessment,,3000000
+R00176,C00176,2025-09-21,Customer Support,Junior,Job Portal,Interview,,11500000
+R00177,C00177,2025-07-18,Finance,Senior,Job Portal,Applied,,11000000
+R00178,C00178,2025-09-20,Customer Support,Junior,LinkedIn,Assessment,,10000000
+R00179,C00179,2025-10-30,Finance,Lead,Career Site,Applied,,7000000
+R00180,C00180,2025-09-07,Sales,Junior,Career Site,Screening,,5000000
+R00181,C00181,2025-01-01,Finance,Senior,Career Site,Applied,,7000000
+R00182,C00182,2025-05-31,Finance,Mid,Referral,Offer,,11000000
+R00183,C00183,2025-06-13,Customer Support,Junior,LinkedIn,Screening,,9500000
+R00184,C00184,2025-06-07,Human Resources,Mid,Job Portal,Offer,,9500000
+R00185,C00185,2025-08-12,Technology,Senior,Career Site,Hired,31,5000000
+R00186,C00186,2025-01-21,Operations,Mid,Referral,Screening,,8000000
+R00187,C00187,2025-05-31,Human Resources,Mid,Referral,Offer,,2500000
+R00188,C00188,2025-11-02,Sales,Senior,Job Portal,Assessment,,4000000
+R00189,C00189,2025-03-13,Customer Support,Lead,Referral,Interview,,4000000
+R00190,C00190,2025-01-11,Technology,Senior,Referral,Applied,,11000000
+R00191,C00191,2025-05-30,Operations,Lead,LinkedIn,Offer,,11500000
+R00192,C00192,2025-10-20,Human Resources,Mid,Referral,Hired,13,6000000
+R00193,C00193,2025-02-02,Human Resources,Mid,LinkedIn,Interview,,5500000
+R00194,C00194,2025-07-16,Operations,Junior,Career Site,Offer,,7000000
+R00195,C00195,2025-11-26,Technology,Junior,Referral,Screening,,3500000
+R00196,C00196,2025-11-05,Customer Support,Junior,LinkedIn,Applied,,3500000
+R00197,C00197,2025-04-10,Operations,Senior,Career Site,Hired,60,10000000
+R00198,C00198,2025-11-09,Finance,Junior,LinkedIn,Rejected,,8500000
+R00199,C00199,2025-05-20,Technology,Senior,Job Portal,Hired,44,6000000
+R00200,C00200,2025-08-10,Sales,Manager,Career Site,Rejected,,7000000
+R00201,C00201,2025-03-14,Customer Support,Junior,Campus Hiring,Screening,,3500000
+R00202,C00202,2025-11-23,Sales,Manager,LinkedIn,Rejected,,2500000
+R00203,C00203,2025-04-14,Human Resources,Mid,LinkedIn,Hired,59,6500000
+R00204,C00204,2025-09-20,Sales,Lead,LinkedIn,Screening,,12000000
+R00205,C00205,2025-05-18,Human Resources,Mid,LinkedIn,Interview,,9000000
+R00206,C00206,2025-09-28,Operations,Junior,Career Site,Hired,30,6500000
+R00207,C00207,2025-04-03,Sales,Junior,Job Portal,Screening,,10000000
+R00208,C00208,2025-01-30,Finance,Junior,Referral,Offer,,5500000
+R00209,C00209,2025-02-07,Sales,Mid,LinkedIn,Rejected,,10500000
+R00210,C00210,2025-01-11,Customer Support,Senior,Campus Hiring,Assessment,,7000000
+R00211,C00211,2025-06-16,Sales,Junior,Referral,Interview,,7500000
+R00212,C00212,2025-07-30,Customer Support,Mid,Campus Hiring,Interview,,10500000
+R00213,C00213,2025-02-18,Finance,Mid,Campus Hiring,Applied,,6500000
+R00214,C00214,2025-04-20,Technology,Junior,Job Portal,Rejected,,5000000
+R00215,C00215,2025-05-30,Customer Support,Junior,Referral,Applied,,11500000
+R00216,C00216,2025-11-11,Technology,Mid,Career Site,Interview,,7000000
+R00217,C00217,2025-10-20,Customer Support,Mid,LinkedIn,Screening,,5500000
+R00218,C00218,2025-05-28,Technology,Mid,LinkedIn,Screening,,3000000
+R00219,C00219,2025-06-27,Operations,Lead,Job Portal,Screening,,7000000
+R00220,C00220,2025-09-15,Operations,Mid,LinkedIn,Interview,,4500000
+R00221,C00221,2025-03-09,Operations,Mid,Job Portal,Hired,69,5000000
+R00222,C00222,2025-10-19,Technology,Junior,Career Site,Offer,,11500000
+R00223,C00223,2025-04-13,Sales,Mid,Career Site,Interview,,2500000
+R00224,C00224,2025-10-27,Operations,Mid,Referral,Rejected,,11500000
+R00225,C00225,2025-02-21,Human Resources,Junior,LinkedIn,Screening,,6500000
+R00226,C00226,2025-03-23,Technology,Mid,Campus Hiring,Screening,,11000000
+R00227,C00227,2025-11-10,Sales,Junior,Referral,Interview,,2500000
+R00228,C00228,2025-07-02,Operations,Junior,Career Site,Assessment,,12000000
+R00229,C00229,2025-08-11,Customer Support,Lead,Referral,Rejected,,3000000
+R00230,C00230,2025-10-05,Human Resources,Junior,Career Site,Hired,67,3000000
+R00231,C00231,2025-07-18,Operations,Lead,Campus Hiring,Rejected,,4500000
+R00232,C00232,2025-08-03,Customer Support,Junior,Job Portal,Interview,,7000000
+R00233,C00233,2025-09-03,Human Resources,Mid,Referral,Assessment,,10000000
+R00234,C00234,2025-04-03,Customer Support,Manager,Job Portal,Hired,31,10000000
+R00235,C00235,2025-10-26,Human Resources,Mid,Referral,Screening,,11500000
+R00236,C00236,2025-09-02,Sales,Junior,Job Portal,Interview,,11000000
+R00237,C00237,2025-07-27,Customer Support,Mid,Job Portal,Assessment,,7000000
+R00238,C00238,2025-06-08,Human Resources,Mid,LinkedIn,Rejected,,2500000
+R00239,C00239,2025-11-07,Finance,Mid,Referral,Rejected,,5500000
+R00240,C00240,2025-10-23,Operations,Mid,LinkedIn,Screening,,5000000
+R00241,C00241,2025-09-13,Finance,Lead,Referral,Assessment,,12000000
+R00242,C00242,2025-10-15,Human Resources,Mid,LinkedIn,Rejected,,3500000
+R00243,C00243,2025-08-10,Sales,Mid,Career Site,Hired,42,10000000
+R00244,C00244,2025-08-05,Human Resources,Lead,Job Portal,Screening,,10500000
+R00245,C00245,2025-10-23,Technology,Senior,Job Portal,Assessment,,10000000
+R00246,C00246,2025-05-13,Sales,Senior,LinkedIn,Assessment,,10500000
+R00247,C00247,2025-08-08,Operations,Junior,Job Portal,Rejected,,2500000
+R00248,C00248,2025-07-21,Customer Support,Lead,Campus Hiring,Assessment,,5000000
+R00249,C00249,2025-01-10,Human Resources,Junior,Job Portal,Applied,,8000000
+R00250,C00250,2025-01-14,Customer Support,Senior,Job Portal,Screening,,3000000
+R00251,C00251,2025-09-13,Finance,Senior,Campus Hiring,Interview,,6500000
+R00252,C00252,2025-01-28,Operations,Junior,Career Site,Screening,,10000000
+R00253,C00253,2025-01-23,Technology,Senior,Career Site,Applied,,4500000
+R00254,C00254,2025-04-09,Finance,Senior,Career Site,Assessment,,2500000
+R00255,C00255,2025-03-09,Finance,Senior,LinkedIn,Applied,,8500000
+R00256,C00256,2025-07-04,Customer Support,Mid,Campus Hiring,Offer,,8500000
+R00257,C00257,2025-06-26,Technology,Lead,LinkedIn,Rejected,,6500000
+R00258,C00258,2025-08-10,Customer Support,Junior,Campus Hiring,Interview,,8000000
+R00259,C00259,2025-01-15,Human Resources,Junior,Career Site,Rejected,,6500000
+R00260,C00260,2025-08-04,Operations,Junior,Referral,Rejected,,8500000
+R00261,C00261,2025-11-18,Technology,Senior,Campus Hiring,Interview,,3500000
+R00262,C00262,2025-05-18,Sales,Mid,LinkedIn,Offer,,10000000
+R00263,C00263,2025-07-10,Operations,Manager,LinkedIn,Rejected,,5000000
+R00264,C00264,2025-01-26,Technology,Senior,Referral,Rejected,,4500000
+R00265,C00265,2025-05-02,Technology,Mid,Career Site,Rejected,,7500000
+R00266,C00266,2025-04-22,Sales,Mid,LinkedIn,Applied,,6000000
+R00267,C00267,2025-09-07,Technology,Manager,LinkedIn,Rejected,,9000000
+R00268,C00268,2025-01-18,Customer Support,Junior,Referral,Screening,,3000000
+R00269,C00269,2025-01-05,Finance,Lead,LinkedIn,Assessment,,8000000
+R00270,C00270,2025-03-05,Finance,Mid,Job Portal,Applied,,5000000
+R00271,C00271,2025-05-15,Customer Support,Senior,Job Portal,Hired,11,9000000
+R00272,C00272,2025-01-27,Sales,Senior,Campus Hiring,Assessment,,12000000
+R00273,C00273,2025-04-26,Human Resources,Junior,Campus Hiring,Interview,,4500000
+R00274,C00274,2025-04-30,Finance,Mid,LinkedIn,Interview,,12000000
+R00275,C00275,2025-05-19,Sales,Mid,Job Portal,Offer,,11000000
+R00276,C00276,2025-01-21,Sales,Senior,LinkedIn,Interview,,7000000
+R00277,C00277,2025-10-06,Technology,Mid,Career Site,Assessment,,11500000
+R00278,C00278,2025-02-05,Customer Support,Mid,Career Site,Rejected,,2500000
+R00279,C00279,2025-10-31,Finance,Mid,Career Site,Assessment,,9500000
+R00280,C00280,2025-05-26,Customer Support,Senior,Job Portal,Rejected,,2500000
+R00281,C00281,2025-08-17,Technology,Mid,Career Site,Rejected,,7500000
+R00282,C00282,2025-04-29,Sales,Junior,LinkedIn,Screening,,6500000
+R00283,C00283,2025-07-11,Sales,Senior,Campus Hiring,Assessment,,4500000
+R00284,C00284,2025-01-12,Human Resources,Mid,Job Portal,Rejected,,9000000
+R00285,C00285,2025-06-23,Operations,Senior,Job Portal,Assessment,,4500000
+R00286,C00286,2025-09-25,Technology,Junior,Campus Hiring,Assessment,,5000000
+R00287,C00287,2025-08-23,Customer Support,Mid,Career Site,Hired,25,8500000
+R00288,C00288,2025-07-18,Technology,Manager,Career Site,Offer,,11000000
+R00289,C00289,2025-09-01,Finance,Mid,Career Site,Interview,,5500000
+R00290,C00290,2025-03-21,Finance,Senior,LinkedIn,Rejected,,2500000
+R00291,C00291,2025-03-24,Finance,Mid,LinkedIn,Screening,,9000000
+R00292,C00292,2025-04-10,Finance,Junior,Job Portal,Rejected,,6500000
+R00293,C00293,2025-07-09,Technology,Lead,Referral,Applied,,10500000
+R00294,C00294,2025-11-17,Customer Support,Manager,LinkedIn,Rejected,,6000000
+R00295,C00295,2025-09-08,Human Resources,Lead,LinkedIn,Screening,,10000000
+R00296,C00296,2025-04-04,Human Resources,Senior,Career Site,Screening,,6500000
+R00297,C00297,2025-09-15,Sales,Mid,Job Portal,Assessment,,8500000
+R00298,C00298,2025-08-07,Operations,Senior,Job Portal,Rejected,,8500000
+R00299,C00299,2025-11-12,Finance,Mid,Career Site,Hired,57,8500000
+R00300,C00300,2025-02-14,Human Resources,Mid,Career Site,Interview,,3000000
+R00301,C00301,2025-09-28,Finance,Mid,Job Portal,Interview,,3500000
+R00302,C00302,2025-02-12,Customer Support,Manager,Job Portal,Rejected,,7500000
+R00303,C00303,2025-09-20,Technology,Junior,LinkedIn,Interview,,11000000
+R00304,C00304,2025-11-25,Finance,Junior,Job Portal,Applied,,12000000
+R00305,C00305,2025-09-19,Sales,Junior,Job Portal,Screening,,4000000
+R00306,C00306,2025-04-13,Sales,Senior,LinkedIn,Rejected,,10000000
+R00307,C00307,2025-10-10,Finance,Mid,LinkedIn,Interview,,11000000
+R00308,C00308,2025-03-06,Finance,Senior,Career Site,Rejected,,3000000
+R00309,C00309,2025-11-21,Sales,Mid,LinkedIn,Assessment,,9000000
+R00310,C00310,2025-01-30,Finance,Mid,Job Portal,Screening,,10000000
+R00311,C00311,2025-08-09,Customer Support,Junior,Referral,Rejected,,3500000
+R00312,C00312,2025-11-03,Technology,Lead,Career Site,Screening,,7000000
+R00313,C00313,2025-07-20,Finance,Mid,Referral,Rejected,,6500000
+R00314,C00314,2025-08-17,Technology,Senior,LinkedIn,Applied,,8500000
+R00315,C00315,2025-07-16,Sales,Junior,Career Site,Rejected,,2500000
+R00316,C00316,2025-05-28,Finance,Mid,Career Site,Applied,,3500000
+R00317,C00317,2025-10-17,Technology,Mid,Campus Hiring,Assessment,,2500000
+R00318,C00318,2025-03-14,Operations,Junior,Referral,Rejected,,6500000
+R00319,C00319,2025-04-04,Human Resources,Lead,LinkedIn,Rejected,,3000000
+R00320,C00320,2025-02-23,Human Resources,Senior,Career Site,Rejected,,10500000
+R00321,C00321,2025-04-28,Sales,Junior,Job Portal,Assessment,,11000000
+R00322,C00322,2025-09-15,Operations,Mid,Career Site,Interview,,11000000
+R00323,C00323,2025-03-20,Sales,Junior,LinkedIn,Rejected,,4000000
+R00324,C00324,2025-06-03,Sales,Lead,LinkedIn,Rejected,,2500000
+R00325,C00325,2025-05-24,Finance,Junior,LinkedIn,Screening,,8000000
+R00326,C00326,2025-07-04,Finance,Junior,LinkedIn,Assessment,,5000000
+R00327,C00327,2025-08-02,Sales,Mid,LinkedIn,Screening,,3000000
+R00328,C00328,2025-09-01,Sales,Senior,Campus Hiring,Interview,,6000000
+R00329,C00329,2025-10-18,Finance,Mid,Career Site,Assessment,,9000000
+R00330,C00330,2025-10-14,Human Resources,Lead,LinkedIn,Rejected,,3500000
+R00331,C00331,2025-01-30,Technology,Mid,Referral,Offer,,11500000
+R00332,C00332,2025-08-20,Operations,Mid,Referral,Hired,35,4500000
+R00333,C00333,2025-06-08,Customer Support,Junior,Career Site,Screening,,10500000
+R00334,C00334,2025-10-30,Technology,Lead,LinkedIn,Assessment,,9000000
+R00335,C00335,2025-09-17,Human Resources,Mid,LinkedIn,Interview,,3000000
+R00336,C00336,2025-01-28,Customer Support,Junior,Career Site,Interview,,10500000
+R00337,C00337,2025-10-13,Customer Support,Junior,LinkedIn,Interview,,9500000
+R00338,C00338,2025-09-04,Human Resources,Lead,Referral,Hired,24,3000000
+R00339,C00339,2025-08-15,Sales,Senior,LinkedIn,Rejected,,6000000
+R00340,C00340,2025-10-11,Sales,Mid,LinkedIn,Interview,,6000000
+R00341,C00341,2025-02-07,Human Resources,Junior,Job Portal,Assessment,,8500000
+R00342,C00342,2025-01-09,Finance,Junior,Referral,Rejected,,12000000
+R00343,C00343,2025-06-05,Finance,Mid,LinkedIn,Screening,,5500000
+R00344,C00344,2025-02-18,Operations,Junior,Campus Hiring,Applied,,7500000
+R00345,C00345,2025-01-04,Technology,Junior,Career Site,Interview,,10000000
+R00346,C00346,2025-04-25,Sales,Senior,Job Portal,Assessment,,5500000
+R00347,C00347,2025-06-09,Finance,Junior,Job Portal,Rejected,,10000000
+R00348,C00348,2025-04-03,Customer Support,Junior,Campus Hiring,Rejected,,7500000
+R00349,C00349,2025-11-18,Sales,Junior,Job Portal,Screening,,4500000
+R00350,C00350,2025-10-22,Human Resources,Senior,Career Site,Hired,70,10000000
+R00351,C00351,2025-11-24,Customer Support,Junior,LinkedIn,Assessment,,2500000
+R00352,C00352,2025-05-12,Human Resources,Junior,LinkedIn,Interview,,5000000
+R00353,C00353,2025-09-18,Customer Support,Senior,Campus Hiring,Assessment,,11000000
+R00354,C00354,2025-01-20,Sales,Lead,LinkedIn,Rejected,,7000000
+R00355,C00355,2025-06-27,Operations,Manager,Job Portal,Screening,,7500000
+R00356,C00356,2025-02-04,Sales,Junior,Referral,Assessment,,4000000
+R00357,C00357,2025-02-23,Operations,Junior,Job Portal,Interview,,8000000
+R00358,C00358,2025-07-04,Sales,Lead,Campus Hiring,Rejected,,10500000
+R00359,C00359,2025-10-26,Technology,Mid,Job Portal,Rejected,,8000000
+R00360,C00360,2025-08-11,Sales,Manager,Career Site,Assessment,,3500000
+R00361,C00361,2025-02-20,Human Resources,Senior,Job Portal,Hired,49,8500000
+R00362,C00362,2025-05-27,Operations,Junior,Career Site,Interview,,11000000
+R00363,C00363,2025-03-11,Customer Support,Mid,Job Portal,Rejected,,3500000
+R00364,C00364,2025-05-10,Sales,Junior,LinkedIn,Screening,,4000000
+R00365,C00365,2025-01-16,Technology,Junior,Referral,Offer,,8000000
+R00366,C00366,2025-02-23,Sales,Mid,Career Site,Offer,,5500000
+R00367,C00367,2025-07-11,Human Resources,Mid,Campus Hiring,Offer,,6000000
+R00368,C00368,2025-11-12,Customer Support,Junior,Career Site,Rejected,,4000000
+R00369,C00369,2025-08-26,Human Resources,Junior,LinkedIn,Assessment,,11500000
+R00370,C00370,2025-05-19,Operations,Mid,Job Portal,Hired,14,7000000
+R00371,C00371,2025-08-05,Technology,Lead,Career Site,Screening,,11000000
+R00372,C00372,2025-04-15,Sales,Junior,Campus Hiring,Rejected,,5000000
+R00373,C00373,2025-04-30,Sales,Mid,Referral,Applied,,10000000
+R00374,C00374,2025-04-23,Operations,Mid,LinkedIn,Assessment,,4500000
+R00375,C00375,2025-09-12,Sales,Lead,LinkedIn,Interview,,5000000
+R00376,C00376,2025-08-18,Customer Support,Senior,Career Site,Interview,,7500000
+R00377,C00377,2025-02-01,Operations,Junior,LinkedIn,Interview,,6000000
+R00378,C00378,2025-10-29,Finance,Senior,Career Site,Applied,,8000000
+R00379,C00379,2025-06-02,Finance,Senior,LinkedIn,Hired,10,5000000
+R00380,C00380,2025-07-10,Technology,Senior,Campus Hiring,Offer,,11000000
+R00381,C00381,2025-06-07,Finance,Mid,LinkedIn,Rejected,,2500000
+R00382,C00382,2025-07-01,Finance,Junior,LinkedIn,Screening,,4500000
+R00383,C00383,2025-11-21,Operations,Mid,Referral,Hired,74,9500000
+R00384,C00384,2025-03-24,Technology,Mid,Campus Hiring,Hired,15,6000000
+R00385,C00385,2025-10-27,Technology,Junior,Career Site,Rejected,,11000000
+R00386,C00386,2025-09-24,Sales,Lead,Referral,Assessment,,10000000
+R00387,C00387,2025-08-20,Finance,Mid,Career Site,Offer,,9500000
+R00388,C00388,2025-01-12,Operations,Junior,LinkedIn,Applied,,5500000
+R00389,C00389,2025-05-17,Human Resources,Mid,LinkedIn,Interview,,3000000
+R00390,C00390,2025-07-20,Finance,Mid,Campus Hiring,Interview,,3000000
+R00391,C00391,2025-08-29,Customer Support,Mid,Job Portal,Assessment,,11500000
+R00392,C00392,2025-04-21,Technology,Mid,Job Portal,Rejected,,3500000
+R00393,C00393,2025-07-15,Technology,Mid,Job Portal,Screening,,6000000
+R00394,C00394,2025-10-03,Customer Support,Lead,Career Site,Rejected,,4000000
+R00395,C00395,2025-04-15,Human Resources,Lead,LinkedIn,Interview,,11500000
+R00396,C00396,2025-05-29,Finance,Junior,LinkedIn,Rejected,,3000000
+R00397,C00397,2025-09-02,Finance,Junior,Referral,Offer,,4000000
+R00398,C00398,2025-02-25,Sales,Mid,LinkedIn,Interview,,11000000
+R00399,C00399,2025-02-18,Customer Support,Mid,Career Site,Assessment,,8500000
+R00400,C00400,2025-05-25,Technology,Mid,Career Site,Screening,,3500000
+R00401,C00401,2025-11-13,Customer Support,Lead,LinkedIn,Hired,32,4000000
+R00402,C00402,2025-07-23,Technology,Mid,LinkedIn,Rejected,,6000000
+R00403,C00403,2025-08-24,Operations,Junior,LinkedIn,Interview,,7500000
+R00404,C00404,2025-07-28,Customer Support,Mid,Career Site,Assessment,,7500000
+R00405,C00405,2025-02-15,Finance,Junior,Job Portal,Offer,,6500000
+R00406,C00406,2025-11-26,Customer Support,Mid,LinkedIn,Rejected,,11500000
+R00407,C00407,2025-08-15,Human Resources,Mid,LinkedIn,Rejected,,8500000
+R00408,C00408,2025-11-19,Technology,Mid,Campus Hiring,Interview,,9500000
+R00409,C00409,2025-08-30,Finance,Junior,LinkedIn,Screening,,5500000
+R00410,C00410,2025-01-07,Technology,Mid,Referral,Rejected,,9500000
+R00411,C00411,2025-07-05,Operations,Mid,LinkedIn,Offer,,9000000
+R00412,C00412,2025-03-08,Customer Support,Junior,LinkedIn,Interview,,2500000
+R00413,C00413,2025-11-08,Sales,Mid,Job Portal,Rejected,,7500000
+R00414,C00414,2025-07-18,Operations,Junior,LinkedIn,Rejected,,7500000
+R00415,C00415,2025-06-06,Human Resources,Mid,Job Portal,Applied,,8000000
+R00416,C00416,2025-02-02,Finance,Lead,LinkedIn,Hired,67,11500000
+R00417,C00417,2025-09-06,Technology,Mid,Campus Hiring,Interview,,4500000
+R00418,C00418,2025-09-24,Operations,Mid,Job Portal,Screening,,9000000
+R00419,C00419,2025-02-03,Human Resources,Lead,Campus Hiring,Assessment,,7000000
+R00420,C00420,2025-04-14,Customer Support,Senior,LinkedIn,Offer,,12000000
+R00421,C00421,2025-05-23,Human Resources,Mid,Job Portal,Hired,30,5000000
+R00422,C00422,2025-09-12,Technology,Mid,Career Site,Hired,68,8000000
+R00423,C00423,2025-02-20,Finance,Mid,Campus Hiring,Rejected,,4000000
+R00424,C00424,2025-05-01,Sales,Senior,LinkedIn,Applied,,4000000
+R00425,C00425,2025-10-28,Customer Support,Junior,Job Portal,Applied,,5000000
+R00426,C00426,2025-08-14,Sales,Lead,LinkedIn,Rejected,,12000000
+R00427,C00427,2025-09-02,Technology,Mid,LinkedIn,Rejected,,3000000
+R00428,C00428,2025-02-14,Operations,Lead,Career Site,Hired,33,4500000
+R00429,C00429,2025-07-21,Finance,Mid,Campus Hiring,Rejected,,6000000
+R00430,C00430,2025-08-23,Human Resources,Mid,Career Site,Rejected,,11000000
+R00431,C00431,2025-08-24,Human Resources,Junior,Job Portal,Offer,,9500000
+R00432,C00432,2025-01-17,Sales,Mid,Job Portal,Rejected,,4000000
+R00433,C00433,2025-02-08,Human Resources,Mid,Career Site,Applied,,6000000
+R00434,C00434,2025-09-04,Human Resources,Senior,LinkedIn,Rejected,,8500000
+R00435,C00435,2025-03-09,Operations,Senior,Career Site,Applied,,7000000
+R00436,C00436,2025-04-24,Customer Support,Mid,Referral,Screening,,11500000
+R00437,C00437,2025-01-02,Operations,Senior,LinkedIn,Rejected,,5000000
+R00438,C00438,2025-07-07,Finance,Lead,LinkedIn,Interview,,9500000
+R00439,C00439,2025-08-14,Finance,Mid,Job Portal,Hired,37,10000000
+R00440,C00440,2025-10-11,Finance,Senior,LinkedIn,Applied,,7500000
+R00441,C00441,2025-05-24,Sales,Junior,Career Site,Applied,,8500000
+R00442,C00442,2025-06-02,Human Resources,Lead,LinkedIn,Rejected,,6500000
+R00443,C00443,2025-06-30,Customer Support,Senior,LinkedIn,Rejected,,11000000
+R00444,C00444,2025-03-04,Human Resources,Senior,Career Site,Rejected,,8500000
+R00445,C00445,2025-08-01,Technology,Manager,LinkedIn,Offer,,4500000
+R00446,C00446,2025-06-15,Technology,Senior,Campus Hiring,Screening,,11000000
+R00447,C00447,2025-03-23,Sales,Mid,LinkedIn,Interview,,5500000
+R00448,C00448,2025-06-17,Sales,Lead,Career Site,Assessment,,10500000
+R00449,C00449,2025-04-18,Customer Support,Senior,LinkedIn,Interview,,4000000
+R00450,C00450,2025-01-19,Operations,Junior,LinkedIn,Assessment,,3500000
+R00451,C00451,2025-11-04,Human Resources,Mid,Job Portal,Rejected,,10000000
+R00452,C00452,2025-02-16,Human Resources,Junior,Job Portal,Rejected,,5500000
+R00453,C00453,2025-05-14,Operations,Mid,Job Portal,Screening,,2500000
+R00454,C00454,2025-04-01,Operations,Senior,Job Portal,Interview,,10000000
+R00455,C00455,2025-11-13,Sales,Mid,Career Site,Rejected,,9500000
+R00456,C00456,2025-07-29,Customer Support,Mid,Referral,Hired,20,2500000
+R00457,C00457,2025-09-08,Customer Support,Junior,Campus Hiring,Hired,48,11500000
+R00458,C00458,2025-11-15,Operations,Mid,Career Site,Interview,,8500000
+R00459,C00459,2025-11-05,Human Resources,Junior,LinkedIn,Interview,,8000000
+R00460,C00460,2025-04-22,Finance,Lead,Career Site,Rejected,,12000000
+R00461,C00461,2025-01-06,Finance,Mid,Campus Hiring,Offer,,4500000
+R00462,C00462,2025-08-19,Operations,Junior,LinkedIn,Offer,,2500000
+R00463,C00463,2025-07-13,Operations,Junior,Career Site,Offer,,11000000
+R00464,C00464,2025-03-03,Sales,Mid,LinkedIn,Rejected,,9000000
+R00465,C00465,2025-08-11,Finance,Junior,LinkedIn,Applied,,8500000
+R00466,C00466,2025-08-07,Sales,Senior,Career Site,Hired,14,5500000
+R00467,C00467,2025-08-25,Sales,Senior,Campus Hiring,Assessment,,8000000
+R00468,C00468,2025-01-04,Sales,Junior,Campus Hiring,Interview,,9000000
+R00469,C00469,2025-05-18,Technology,Senior,Referral,Interview,,7000000
+R00470,C00470,2025-03-16,Finance,Senior,LinkedIn,Rejected,,8000000
+R00471,C00471,2025-09-03,Finance,Junior,Referral,Interview,,9500000
+R00472,C00472,2025-07-10,Finance,Junior,LinkedIn,Assessment,,10500000
+R00473,C00473,2025-09-18,Finance,Mid,Career Site,Assessment,,3000000
+R00474,C00474,2025-09-28,Sales,Mid,LinkedIn,Assessment,,6500000
+R00475,C00475,2025-08-04,Operations,Mid,Campus Hiring,Rejected,,9000000
+R00476,C00476,2025-03-12,Sales,Senior,Career Site,Interview,,9500000
+R00477,C00477,2025-02-02,Sales,Senior,LinkedIn,Rejected,,11000000
+R00478,C00478,2025-05-26,Customer Support,Junior,Job Portal,Screening,,6500000
+R00479,C00479,2025-02-19,Technology,Senior,Referral,Rejected,,9500000
+R00480,C00480,2025-11-21,Sales,Junior,Career Site,Rejected,,11000000
+R00481,C00481,2025-09-07,Human Resources,Senior,Referral,Applied,,3500000
+R00482,C00482,2025-06-04,Operations,Junior,Career Site,Applied,,6500000
+R00483,C00483,2025-07-19,Customer Support,Senior,Referral,Rejected,,7500000
+R00484,C00484,2025-09-24,Finance,Mid,Referral,Assessment,,11500000
+R00485,C00485,2025-07-19,Technology,Mid,Referral,Screening,,6000000
+R00486,C00486,2025-08-10,Finance,Senior,Job Portal,Assessment,,3500000
+R00487,C00487,2025-10-23,Sales,Mid,Job Portal,Rejected,,3000000
+R00488,C00488,2025-02-28,Operations,Mid,Job Portal,Assessment,,3000000
+R00489,C00489,2025-01-23,Human Resources,Mid,Campus Hiring,Screening,,10500000
+R00490,C00490,2025-02-14,Sales,Mid,Referral,Assessment,,6000000
+R00491,C00491,2025-05-12,Sales,Mid,Referral,Interview,,10500000
+R00492,C00492,2025-06-19,Human Resources,Junior,LinkedIn,Applied,,4500000
+R00493,C00493,2025-06-10,Sales,Lead,Job Portal,Rejected,,10500000
+R00494,C00494,2025-06-15,Human Resources,Junior,Career Site,Screening,,7500000
+R00495,C00495,2025-11-24,Operations,Junior,Campus Hiring,Applied,,6500000
+R00496,C00496,2025-09-05,Finance,Mid,Referral,Rejected,,4500000
+R00497,C00497,2025-10-10,Finance,Junior,LinkedIn,Offer,,5500000
+R00498,C00498,2025-04-01,Technology,Manager,LinkedIn,Offer,,6500000
+R00499,C00499,2025-11-18,Sales,Mid,Referral,Hired,51,2500000
+R00500,C00500,2025-10-17,Technology,Mid,Job Portal,Rejected,,3000000

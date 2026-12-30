@@ -1,0 +1,1044 @@
+﻿Training_Record_ID,Employee_ID,Course_ID,Course_Name,Training_Category,Training_Hours,Training_Date,Completion_Status,Assessment_Score
+T00001,E0001,TR006,Risk & Compliance,Compliance,5,2024-04-25,Completed,46.3
+T00002,E0002,TR001,Advanced Excel,Technical,8,2024-05-27,Completed,78.2
+T00003,E0003,TR001,Advanced Excel,Technical,8,2024-02-21,Completed,46.1
+T00004,E0003,TR006,Risk & Compliance,Compliance,5,2024-09-04,Completed,85
+T00005,E0004,TR003,Leadership Essentials,Leadership,10,2025-12-09,Completed,98.7
+T00006,E0004,TR002,Power BI Fundamentals,Technical,12,2024-08-19,Completed,60.9
+T00007,E0004,TR002,Power BI Fundamentals,Technical,12,2025-06-16,Completed,52.3
+T00008,E0004,TR002,Power BI Fundamentals,Technical,12,2025-09-10,Completed,61.1
+T00009,E0005,TR006,Risk & Compliance,Compliance,5,2025-03-01,Failed,
+T00010,E0005,TR001,Advanced Excel,Technical,8,2024-03-21,Completed,77.2
+T00011,E0005,TR006,Risk & Compliance,Compliance,5,2024-09-11,In Progress,
+T00012,E0005,TR006,Risk & Compliance,Compliance,5,2024-06-14,Completed,68.8
+T00013,E0006,TR005,Data Storytelling,Technical,8,2025-07-10,Completed,78
+T00014,E0006,TR001,Advanced Excel,Technical,8,2024-02-21,Completed,52.7
+T00015,E0006,TR005,Data Storytelling,Technical,8,2024-01-07,Completed,96.3
+T00016,E0007,TR004,Communication Skills,Soft Skill,6,2025-08-02,Completed,69.3
+T00017,E0007,TR001,Advanced Excel,Technical,8,2024-10-22,Completed,54
+T00018,E0007,TR001,Advanced Excel,Technical,8,2024-06-19,Completed,48.4
+T00019,E0007,TR001,Advanced Excel,Technical,8,2024-07-11,Completed,58
+T00020,E0008,TR002,Power BI Fundamentals,Technical,12,2025-11-28,Cancelled,
+T00021,E0008,TR002,Power BI Fundamentals,Technical,12,2024-12-26,Completed,69.3
+T00022,E0008,TR005,Data Storytelling,Technical,8,2025-02-21,Completed,84.4
+T00023,E0008,TR005,Data Storytelling,Technical,8,2025-10-13,Completed,53.5
+T00024,E0009,TR001,Advanced Excel,Technical,8,2024-08-20,Completed,78.7
+T00025,E0009,TR005,Data Storytelling,Technical,8,2024-09-18,Failed,
+T00026,E0009,TR002,Power BI Fundamentals,Technical,12,2025-04-02,Completed,96.2
+T00027,E0010,TR006,Risk & Compliance,Compliance,5,2025-07-18,Completed,84.3
+T00028,E0010,TR006,Risk & Compliance,Compliance,5,2024-08-30,Completed,58
+T00029,E0011,TR006,Risk & Compliance,Compliance,5,2025-01-21,Completed,84.7
+T00030,E0011,TR005,Data Storytelling,Technical,8,2024-09-06,Completed,51.3
+T00031,E0012,TR004,Communication Skills,Soft Skill,6,2025-03-22,Completed,86.1
+T00032,E0013,TR002,Power BI Fundamentals,Technical,12,2024-04-29,In Progress,
+T00033,E0013,TR004,Communication Skills,Soft Skill,6,2025-04-21,Completed,66.4
+T00034,E0013,TR005,Data Storytelling,Technical,8,2024-06-22,Completed,52.2
+T00035,E0014,TR003,Leadership Essentials,Leadership,10,2024-03-19,Completed,78.9
+T00036,E0014,TR007,Customer Experience,Business,6,2024-03-19,Completed,55.5
+T00037,E0014,TR007,Customer Experience,Business,6,2024-01-07,Completed,71.5
+T00038,E0014,TR001,Advanced Excel,Technical,8,2025-05-27,Completed,71.1
+T00039,E0015,TR007,Customer Experience,Business,6,2024-06-05,Completed,85.1
+T00040,E0015,TR007,Customer Experience,Business,6,2024-07-08,Completed,57.9
+T00041,E0015,TR002,Power BI Fundamentals,Technical,12,2025-10-02,Completed,62.7
+T00042,E0016,TR006,Risk & Compliance,Compliance,5,2024-11-02,Cancelled,
+T00043,E0016,TR004,Communication Skills,Soft Skill,6,2025-07-03,Completed,72.6
+T00044,E0017,TR003,Leadership Essentials,Leadership,10,2024-02-11,Completed,75.8
+T00045,E0017,TR003,Leadership Essentials,Leadership,10,2024-04-05,Completed,49.2
+T00046,E0017,TR002,Power BI Fundamentals,Technical,12,2024-07-23,In Progress,
+T00047,E0018,TR002,Power BI Fundamentals,Technical,12,2025-10-16,Completed,53.9
+T00048,E0018,TR007,Customer Experience,Business,6,2024-09-08,Completed,66.2
+T00049,E0018,TR003,Leadership Essentials,Leadership,10,2025-10-03,Completed,84.5
+T00050,E0018,TR001,Advanced Excel,Technical,8,2024-01-29,Failed,
+T00051,E0019,TR001,Advanced Excel,Technical,8,2025-06-25,Completed,68.2
+T00052,E0019,TR004,Communication Skills,Soft Skill,6,2024-08-02,Completed,78.2
+T00053,E0019,TR001,Advanced Excel,Technical,8,2024-09-16,Cancelled,
+T00054,E0019,TR003,Leadership Essentials,Leadership,10,2025-10-03,In Progress,
+T00055,E0020,TR007,Customer Experience,Business,6,2025-09-11,Completed,87.6
+T00056,E0020,TR003,Leadership Essentials,Leadership,10,2024-10-04,Completed,71.9
+T00057,E0020,TR005,Data Storytelling,Technical,8,2025-03-08,In Progress,
+T00058,E0020,TR003,Leadership Essentials,Leadership,10,2025-04-22,Completed,57.5
+T00059,E0021,TR007,Customer Experience,Business,6,2024-11-18,Completed,73.7
+T00060,E0021,TR001,Advanced Excel,Technical,8,2024-03-21,Failed,
+T00061,E0021,TR006,Risk & Compliance,Compliance,5,2024-04-09,Completed,54.1
+T00062,E0022,TR004,Communication Skills,Soft Skill,6,2024-01-23,In Progress,
+T00063,E0022,TR005,Data Storytelling,Technical,8,2025-06-02,Completed,98.8
+T00064,E0022,TR001,Advanced Excel,Technical,8,2025-01-16,Completed,81.2
+T00065,E0023,TR004,Communication Skills,Soft Skill,6,2024-06-21,Completed,64.9
+T00066,E0024,TR001,Advanced Excel,Technical,8,2024-10-07,Completed,80.9
+T00067,E0024,TR005,Data Storytelling,Technical,8,2024-11-28,Cancelled,
+T00068,E0024,TR003,Leadership Essentials,Leadership,10,2024-12-07,In Progress,
+T00069,E0024,TR007,Customer Experience,Business,6,2024-11-02,Completed,49.3
+T00070,E0025,TR006,Risk & Compliance,Compliance,5,2024-03-15,In Progress,
+T00071,E0025,TR005,Data Storytelling,Technical,8,2025-08-19,Completed,80.8
+T00072,E0025,TR007,Customer Experience,Business,6,2025-10-22,Completed,81.6
+T00073,E0025,TR003,Leadership Essentials,Leadership,10,2025-01-27,Completed,96.7
+T00074,E0026,TR005,Data Storytelling,Technical,8,2025-03-29,In Progress,
+T00075,E0027,TR002,Power BI Fundamentals,Technical,12,2024-11-13,Completed,96
+T00076,E0027,TR006,Risk & Compliance,Compliance,5,2025-04-18,Completed,90.1
+T00077,E0027,TR001,Advanced Excel,Technical,8,2025-07-11,Completed,99.1
+T00078,E0028,TR001,Advanced Excel,Technical,8,2025-11-25,In Progress,
+T00079,E0028,TR006,Risk & Compliance,Compliance,5,2025-06-30,Completed,74.9
+T00080,E0029,TR002,Power BI Fundamentals,Technical,12,2024-08-31,Completed,70.6
+T00081,E0029,TR007,Customer Experience,Business,6,2025-10-07,Completed,65.1
+T00082,E0029,TR003,Leadership Essentials,Leadership,10,2024-11-18,Completed,65.8
+T00083,E0030,TR001,Advanced Excel,Technical,8,2024-08-15,Completed,57.3
+T00084,E0030,TR007,Customer Experience,Business,6,2024-05-22,Completed,88.3
+T00085,E0031,TR002,Power BI Fundamentals,Technical,12,2025-10-07,Completed,95.6
+T00086,E0031,TR007,Customer Experience,Business,6,2025-04-27,Completed,60.3
+T00087,E0031,TR001,Advanced Excel,Technical,8,2024-09-23,Completed,67.1
+T00088,E0031,TR004,Communication Skills,Soft Skill,6,2024-09-03,Completed,62.1
+T00089,E0032,TR003,Leadership Essentials,Leadership,10,2025-07-24,Completed,98.6
+T00090,E0033,TR004,Communication Skills,Soft Skill,6,2024-05-04,Failed,
+T00091,E0034,TR006,Risk & Compliance,Compliance,5,2024-11-21,Completed,91.5
+T00092,E0035,TR007,Customer Experience,Business,6,2025-02-19,Completed,59
+T00093,E0036,TR003,Leadership Essentials,Leadership,10,2024-07-27,Completed,61.1
+T00094,E0037,TR002,Power BI Fundamentals,Technical,12,2025-10-26,In Progress,
+T00095,E0038,TR003,Leadership Essentials,Leadership,10,2024-12-27,Cancelled,
+T00096,E0039,TR003,Leadership Essentials,Leadership,10,2025-11-06,Failed,
+T00097,E0039,TR002,Power BI Fundamentals,Technical,12,2024-01-07,Completed,61.8
+T00098,E0039,TR006,Risk & Compliance,Compliance,5,2025-01-04,Completed,94.4
+T00099,E0040,TR003,Leadership Essentials,Leadership,10,2024-08-08,Completed,46.2
+T00100,E0040,TR006,Risk & Compliance,Compliance,5,2025-02-15,Failed,
+T00101,E0040,TR006,Risk & Compliance,Compliance,5,2024-04-06,Completed,66.2
+T00102,E0040,TR006,Risk & Compliance,Compliance,5,2025-01-05,Completed,82.4
+T00103,E0041,TR001,Advanced Excel,Technical,8,2025-05-21,Completed,56.2
+T00104,E0041,TR005,Data Storytelling,Technical,8,2024-06-27,Completed,60.1
+T00105,E0041,TR006,Risk & Compliance,Compliance,5,2024-08-26,Completed,81.5
+T00106,E0041,TR002,Power BI Fundamentals,Technical,12,2024-02-10,Completed,52.1
+T00107,E0042,TR005,Data Storytelling,Technical,8,2024-04-02,Completed,98.5
+T00108,E0043,TR006,Risk & Compliance,Compliance,5,2024-05-30,Completed,57.1
+T00109,E0043,TR002,Power BI Fundamentals,Technical,12,2025-03-24,Completed,73.4
+T00110,E0043,TR002,Power BI Fundamentals,Technical,12,2024-07-25,Completed,72.2
+T00111,E0043,TR004,Communication Skills,Soft Skill,6,2025-04-21,In Progress,
+T00112,E0044,TR004,Communication Skills,Soft Skill,6,2025-08-28,Completed,65.4
+T00113,E0044,TR003,Leadership Essentials,Leadership,10,2025-01-21,In Progress,
+T00114,E0044,TR006,Risk & Compliance,Compliance,5,2025-05-30,Completed,74.8
+T00115,E0044,TR006,Risk & Compliance,Compliance,5,2025-06-15,Completed,72.2
+T00116,E0045,TR005,Data Storytelling,Technical,8,2025-10-09,Completed,49
+T00117,E0045,TR002,Power BI Fundamentals,Technical,12,2025-10-11,Completed,72.1
+T00118,E0045,TR006,Risk & Compliance,Compliance,5,2024-09-13,In Progress,
+T00119,E0046,TR003,Leadership Essentials,Leadership,10,2024-12-22,Completed,61.1
+T00120,E0046,TR007,Customer Experience,Business,6,2025-01-02,Completed,75.4
+T00121,E0046,TR007,Customer Experience,Business,6,2025-02-06,Completed,98.5
+T00122,E0047,TR007,Customer Experience,Business,6,2025-11-27,Completed,69.6
+T00123,E0048,TR001,Advanced Excel,Technical,8,2024-08-21,Completed,70.1
+T00124,E0049,TR002,Power BI Fundamentals,Technical,12,2024-11-27,In Progress,
+T00125,E0049,TR007,Customer Experience,Business,6,2024-11-12,Completed,68.6
+T00126,E0050,TR001,Advanced Excel,Technical,8,2025-09-16,Completed,47.5
+T00127,E0050,TR007,Customer Experience,Business,6,2024-10-22,Completed,66.9
+T00128,E0050,TR003,Leadership Essentials,Leadership,10,2024-01-24,In Progress,
+T00129,E0050,TR004,Communication Skills,Soft Skill,6,2024-07-04,Completed,57.7
+T00130,E0051,TR003,Leadership Essentials,Leadership,10,2024-10-27,Cancelled,
+T00131,E0051,TR001,Advanced Excel,Technical,8,2024-06-25,Completed,86.4
+T00132,E0051,TR002,Power BI Fundamentals,Technical,12,2025-05-06,Completed,77.2
+T00133,E0051,TR005,Data Storytelling,Technical,8,2025-04-29,Completed,78.3
+T00134,E0052,TR006,Risk & Compliance,Compliance,5,2024-03-16,Completed,91.9
+T00135,E0052,TR003,Leadership Essentials,Leadership,10,2024-04-25,Completed,46.7
+T00136,E0052,TR002,Power BI Fundamentals,Technical,12,2024-05-11,Completed,46.6
+T00137,E0053,TR006,Risk & Compliance,Compliance,5,2025-03-03,Failed,
+T00138,E0053,TR004,Communication Skills,Soft Skill,6,2025-12-28,Completed,55.5
+T00139,E0053,TR004,Communication Skills,Soft Skill,6,2024-10-24,Completed,96.5
+T00140,E0054,TR006,Risk & Compliance,Compliance,5,2025-05-07,Completed,120
+T00141,E0054,TR004,Communication Skills,Soft Skill,6,2025-10-13,Completed,97.5
+T00142,E0054,TR002,Power BI Fundamentals,Technical,12,2024-03-18,Completed,88.9
+T00143,E0054,TR003,Leadership Essentials,Leadership,10,2025-01-29,Completed,56.8
+T00144,E0055,TR002,Power BI Fundamentals,Technical,12,2025-04-02,Cancelled,
+T00145,E0056,TR002,Power BI Fundamentals,Technical,12,2025-08-15,Failed,
+T00146,E0056,TR006,Risk & Compliance,Compliance,5,2024-10-23,Completed,85.2
+T00147,E0057,TR005,Data Storytelling,Technical,8,2024-05-11,Completed,53.7
+T00148,E0058,TR005,Data Storytelling,Technical,8,2025-02-05,Completed,49.9
+T00149,E0058,TR003,Leadership Essentials,Leadership,10,2024-01-29,Completed,65.2
+T00150,E0058,TR006,Risk & Compliance,Compliance,5,2025-09-08,Completed,64.8
+T00151,E0058,TR005,Data Storytelling,Technical,8,2025-09-07,Completed,98
+T00152,E0059,TR004,Communication Skills,Soft Skill,6,2025-10-17,Completed,73.6
+T00153,E0060,TR005,Data Storytelling,Technical,8,2024-09-02,Completed,65.5
+T00154,E0060,TR004,Communication Skills,Soft Skill,6,2025-06-14,Completed,68.3
+T00155,E0061,TR003,Leadership Essentials,Leadership,10,2025-01-16,Completed,90.6
+T00156,E0062,TR002,Power BI Fundamentals,Technical,12,2024-08-30,Completed,48.4
+T00157,E0062,TR002,Power BI Fundamentals,Technical,12,2025-03-14,Completed,60.6
+T00158,E0063,TR005,Data Storytelling,Technical,8,2025-09-13,In Progress,
+T00159,E0064,TR004,Communication Skills,Soft Skill,6,2024-06-15,Completed,95.6
+T00160,E0064,TR001,Advanced Excel,Technical,8,2025-07-17,In Progress,
+T00161,E0064,TR007,Customer Experience,Business,6,2024-04-05,In Progress,
+T00162,E0065,TR001,Advanced Excel,Technical,8,2025-12-21,Cancelled,
+T00163,E0066,TR007,Customer Experience,Business,6,2025-12-03,Completed,55.2
+T00164,E0066,TR001,Advanced Excel,Technical,8,2024-11-30,Completed,99.6
+T00165,E0067,TR002,Power BI Fundamentals,Technical,12,2024-02-23,Completed,84.3
+T00166,E0068,TR006,Risk & Compliance,Compliance,5,2025-10-16,Completed,91.5
+T00167,E0068,TR002,Power BI Fundamentals,Technical,12,2025-02-11,Completed,73
+T00168,E0068,TR007,Customer Experience,Business,6,2024-11-17,Completed,94.4
+T00169,E0069,TR006,Risk & Compliance,Compliance,5,2024-09-20,Completed,47.3
+T00170,E0069,TR004,Communication Skills,Soft Skill,6,2024-12-07,In Progress,
+T00171,E0069,TR005,Data Storytelling,Technical,8,2024-01-05,Completed,61.8
+T00172,E0069,TR001,Advanced Excel,Technical,8,2024-09-21,Completed,96.7
+T00173,E0070,TR004,Communication Skills,Soft Skill,6,2025-11-27,Cancelled,
+T00174,E0070,TR004,Communication Skills,Soft Skill,6,2024-11-12,Completed,95.2
+T00175,E0070,TR005,Data Storytelling,Technical,8,2024-07-20,Completed,86.1
+T00176,E0071,TR004,Communication Skills,Soft Skill,6,2024-04-03,In Progress,
+T00177,E0072,TR005,Data Storytelling,Technical,8,2024-02-07,Completed,80.9
+T00178,E0072,TR003,Leadership Essentials,Leadership,10,2025-10-09,Completed,71.8
+T00179,E0072,TR005,Data Storytelling,Technical,8,2024-11-02,Completed,59.1
+T00180,E0072,TR007,Customer Experience,Business,6,2025-08-19,Failed,
+T00181,E0073,TR001,Advanced Excel,Technical,8,2024-04-08,Completed,67.5
+T00182,E0073,TR006,Risk & Compliance,Compliance,5,2024-07-04,Completed,85.4
+T00183,E0073,TR006,Risk & Compliance,Compliance,5,2024-04-03,Completed,68.9
+T00184,E0073,TR001,Advanced Excel,Technical,8,2024-06-22,Completed,94.8
+T00185,E0074,TR006,Risk & Compliance,Compliance,5,2025-10-25,Completed,96.8
+T00186,E0074,TR005,Data Storytelling,Technical,8,2024-07-22,Completed,75.3
+T00187,E0074,TR007,Customer Experience,Business,6,2025-04-10,Completed,65.5
+T00188,E0074,TR003,Leadership Essentials,Leadership,10,2025-07-08,Cancelled,
+T00189,E0075,TR007,Customer Experience,Business,6,2025-01-13,Completed,48.9
+T00190,E0075,TR006,Risk & Compliance,Compliance,5,2024-05-04,In Progress,
+T00191,E0075,TR003,Leadership Essentials,Leadership,10,2025-10-07,Completed,87
+T00192,E0076,TR001,Advanced Excel,Technical,8,2024-05-04,Completed,57.5
+T00193,E0077,TR003,Leadership Essentials,Leadership,10,2025-07-27,Completed,92.6
+T00194,E0077,TR004,Communication Skills,Soft Skill,6,2025-07-22,Completed,97.8
+T00195,E0077,TR002,Power BI Fundamentals,Technical,12,2024-10-19,Cancelled,
+T00196,E0078,TR004,Communication Skills,Soft Skill,6,2025-06-12,In Progress,
+T00197,E0078,TR001,Advanced Excel,Technical,8,2025-02-22,Failed,
+T00198,E0078,TR006,Risk & Compliance,Compliance,5,2025-07-02,Completed,61.9
+T00199,E0078,TR006,Risk & Compliance,Compliance,5,2025-04-04,Completed,88.5
+T00200,E0079,TR003,Leadership Essentials,Leadership,10,2025-09-23,Completed,47.7
+T00201,E0079,TR005,Data Storytelling,Technical,8,2025-07-26,Completed,66.8
+T00202,E0080,TR007,Customer Experience,Business,6,2024-08-15,In Progress,
+T00203,E0081,TR002,Power BI Fundamentals,Technical,12,2025-02-17,Completed,71.2
+T00204,E0081,TR005,Data Storytelling,Technical,8,2024-01-20,Completed,57.1
+T00205,E0081,TR001,Advanced Excel,Technical,8,2025-10-11,In Progress,
+T00206,E0082,TR007,Customer Experience,Business,6,2025-01-02,Completed,53.2
+T00207,E0082,TR006,Risk & Compliance,Compliance,5,2024-09-26,Completed,93.3
+T00208,E0082,TR003,Leadership Essentials,Leadership,10,2025-12-14,In Progress,
+T00209,E0083,TR007,Customer Experience,Business,6,2025-07-29,Completed,52.3
+T00210,E0083,TR006,Risk & Compliance,Compliance,5,2025-10-20,Failed,120
+T00211,E0083,TR005,Data Storytelling,Technical,8,2024-06-06,Completed,57
+T00212,E0083,TR005,Data Storytelling,Technical,8,2025-06-16,In Progress,
+T00213,E0084,TR002,Power BI Fundamentals,Technical,12,2024-10-24,Completed,94
+T00214,E0084,TR002,Power BI Fundamentals,Technical,12,2024-10-25,Completed,87.4
+T00215,E0084,TR003,Leadership Essentials,Leadership,10,2025-08-18,Completed,88.8
+T00216,E0085,TR007,Customer Experience,Business,6,2025-01-09,In Progress,
+T00217,E0085,TR002,Power BI Fundamentals,Technical,12,2025-05-22,Completed,50.5
+T00218,E0085,TR005,Data Storytelling,Technical,8,2025-10-25,Failed,
+T00219,E0085,TR007,Customer Experience,Business,6,2024-08-03,Completed,51.4
+T00220,E0086,TR005,Data Storytelling,Technical,8,2024-10-27,Completed,92.7
+T00221,E0086,TR001,Advanced Excel,Technical,8,2025-08-10,Cancelled,
+T00222,E0086,TR005,Data Storytelling,Technical,8,2024-03-27,Completed,52.8
+T00223,E0086,TR003,Leadership Essentials,Leadership,10,2024-01-09,Completed,63.8
+T00224,E0087,TR004,Communication Skills,Soft Skill,6,2024-08-04,Completed,91.9
+T00225,E0087,TR001,Advanced Excel,Technical,8,2024-06-18,Completed,93.1
+T00226,E0087,TR001,Advanced Excel,Technical,8,2024-01-02,Completed,71.3
+T00227,E0087,TR003,Leadership Essentials,Leadership,10,2024-09-27,Completed,74.2
+T00228,E0088,TR007,Customer Experience,Business,6,2025-04-27,Failed,
+T00229,E0088,TR007,Customer Experience,Business,6,2024-01-14,Completed,81
+T00230,E0089,TR003,Leadership Essentials,Leadership,10,2025-07-21,Completed,54.7
+T00231,E0089,TR002,Power BI Fundamentals,Technical,12,2025-02-03,Completed,62.2
+T00232,E0090,TR001,Advanced Excel,Technical,8,2024-04-19,Cancelled,
+T00233,E0090,TR002,Power BI Fundamentals,Technical,12,2024-03-22,Failed,
+T00234,E0091,TR005,Data Storytelling,Technical,8,2025-01-15,Completed,51.9
+T00235,E0091,TR001,Advanced Excel,Technical,8,2024-08-27,Completed,51.6
+T00236,E0092,TR001,Advanced Excel,Technical,8,2025-04-10,Completed,76.2
+T00237,E0092,TR006,Risk & Compliance,Compliance,5,2025-12-04,Completed,62.6
+T00238,E0093,TR004,Communication Skills,Soft Skill,6,2025-12-09,Completed,55.3
+T00239,E0093,TR007,Customer Experience,Business,6,2024-06-17,Completed,70.8
+T00240,E0093,TR001,Advanced Excel,Technical,8,2025-09-30,In Progress,
+T00241,E0093,TR007,Customer Experience,Business,6,2024-05-01,In Progress,
+T00242,E0094,TR005,Data Storytelling,Technical,8,2025-10-21,Failed,
+T00243,E0094,TR007,Customer Experience,Business,6,2024-09-03,complete,77.4
+T00244,E0095,TR002,Power BI Fundamentals,Technical,12,2024-05-03,Completed,55.7
+T00245,E0095,TR002,Power BI Fundamentals,Technical,12,2024-06-07,Completed,92.3
+T00246,E0095,TR006,Risk & Compliance,Compliance,5,2024-05-30,Completed,58.6
+T00247,E0096,TR004,Communication Skills,Soft Skill,6,2024-09-28,Cancelled,
+T00248,E0096,TR005,Data Storytelling,Technical,8,2025-12-29,Completed,62.7
+T00249,E0096,TR002,Power BI Fundamentals,Technical,12,2025-07-15,In Progress,
+T00250,E0096,TR003,Leadership Essentials,Leadership,10,2025-07-08,Completed,78.5
+T00251,E0097,TR005,Data Storytelling,Technical,8,2025-10-07,Cancelled,
+T00252,E0098,TR007,Customer Experience,Business,6,2025-01-27,Completed,70.6
+T00253,E0098,TR005,Data Storytelling,Technical,8,2024-12-20,Completed,80.2
+T00254,E0098,TR004,Communication Skills,Soft Skill,6,2025-04-23,Completed,66.2
+T00255,E0099,TR002,Power BI Fundamentals,Technical,12,2025-05-21,Completed,71.8
+T00256,E0099,TR005,Data Storytelling,Technical,8,2025-12-11,Completed,92
+T00257,E0099,TR007,Customer Experience,Business,6,2025-12-05,Completed,99.6
+T00258,E0099,TR006,Risk & Compliance,Compliance,5,2025-07-17,Completed,93
+T00259,E0100,TR006,Risk & Compliance,Compliance,5,2025-01-29,Completed,51.3
+T00260,E0100,TR002,Power BI Fundamentals,Technical,12,2025-04-19,Failed,
+T00261,E0101,TR006,Risk & Compliance,Compliance,5,2025-07-03,Completed,60.1
+T00262,E0101,TR003,Leadership Essentials,Leadership,10,2024-11-19,Failed,
+T00263,E0102,TR004,Communication Skills,Soft Skill,6,2025-07-03,Completed,71.6
+T00264,E0103,TR006,Risk & Compliance,Compliance,5,2025-04-28,Cancelled,
+T00265,E0103,TR006,Risk & Compliance,Compliance,5,2024-11-05,Completed,82.5
+T00266,E0103,TR003,Leadership Essentials,Leadership,10,2024-06-23,Completed,87.1
+T00267,E0103,TR004,Communication Skills,Soft Skill,6,2024-05-05,Completed,60.8
+T00268,E0104,TR005,Data Storytelling,Technical,8,2024-10-18,In Progress,
+T00269,E0104,TR004,Communication Skills,Soft Skill,6,2024-07-17,Failed,
+T00270,E0105,TR001,Advanced Excel,Technical,8,2025-03-28,In Progress,
+T00271,E0105,TR002,Power BI Fundamentals,Technical,12,2024-06-28,Completed,87.6
+T00272,E0105,TR002,Power BI Fundamentals,Technical,12,2024-11-15,Completed,60.4
+T00273,E0106,TR001,Advanced Excel,Technical,8,2025-11-29,Completed,98.8
+T00274,E0106,TR003,Leadership Essentials,Leadership,10,2025-12-11,Failed,
+T00275,E0106,TR001,Advanced Excel,Technical,8,2024-08-22,In Progress,
+T00276,E0106,TR005,Data Storytelling,Technical,8,2025-08-10,Failed,
+T00277,E0107,TR005,Data Storytelling,Technical,8,2024-02-09,Cancelled,
+T00278,E0108,TR002,Power BI Fundamentals,Technical,12,2025-10-02,Completed,78.5
+T00279,E0108,TR005,Data Storytelling,Technical,8,2024-05-25,Completed,50.9
+T00280,E0108,TR002,Power BI Fundamentals,Technical,12,2025-10-04,Completed,87.2
+T00281,E0108,TR001,Advanced Excel,Technical,8,2025-04-14,Completed,51.4
+T00282,E0109,TR001,Advanced Excel,Technical,8,2025-08-07,Completed,93.2
+T00283,E0109,TR006,Risk & Compliance,Compliance,5,2024-03-11,Completed,90
+T00284,E0109,TR006,Risk & Compliance,Compliance,5,2024-01-27,In Progress,
+T00285,E0110,TR001,Advanced Excel,Technical,8,2025-07-28,Completed,66
+T00286,E0111,TR002,Power BI Fundamentals,Technical,12,2025-05-07,In Progress,
+T00287,E0111,TR001,Advanced Excel,Technical,8,2024-12-11,Completed,46.6
+T00288,E0111,TR001,Advanced Excel,Technical,8,2024-10-19,Cancelled,
+T00289,E0112,TR007,Customer Experience,Business,6,2025-09-15,Completed,46.3
+T00290,E0112,TR003,Leadership Essentials,Leadership,10,2025-07-17,In Progress,
+T00291,E0112,TR001,Advanced Excel,Technical,8,2025-04-04,Completed,97.5
+T00292,E0112,TR005,Data Storytelling,Technical,8,2024-07-09,Completed,95.1
+T00293,E0113,TR002,Power BI Fundamentals,Technical,12,2024-11-17,Failed,
+T00294,E0113,TR003,Leadership Essentials,Leadership,10,2024-08-01,Completed,61
+T00295,E0114,TR006,Risk & Compliance,Compliance,5,2024-12-09,Completed,66.2
+T00296,E0114,TR004,Communication Skills,Soft Skill,6,2025-05-10,Completed,58.7
+T00297,E0115,TR002,Power BI Fundamentals,Technical,12,2024-01-10,Failed,
+T00298,E0116,TR005,Data Storytelling,Technical,8,2025-01-17,Completed,60.3
+T00299,E0117,TR002,Power BI Fundamentals,Technical,12,2025-12-07,In Progress,
+T00300,E0117,TR006,Risk & Compliance,Compliance,5,2024-09-29,Completed,52.3
+T00301,E0117,TR005,Data Storytelling,Technical,8,2024-08-14,Failed,
+T00302,E0118,TR005,Data Storytelling,Technical,8,2024-09-28,Cancelled,
+T00303,E0118,TR004,Communication Skills,Soft Skill,6,2024-05-03,Completed,62.1
+T00304,E0118,TR002,Power BI Fundamentals,Technical,12,2024-06-21,Completed,87.6
+T00305,E0119,TR007,Customer Experience,Business,6,2025-11-24,In Progress,
+T00306,E0120,TR004,Communication Skills,Soft Skill,6,2025-02-10,Completed,48.4
+T00307,E0121,TR007,Customer Experience,Business,6,2025-02-27,Completed,73.6
+T00308,E0121,TR004,Communication Skills,Soft Skill,6,2024-11-10,Completed,86.3
+T00309,E0121,TR002,Power BI Fundamentals,Technical,12,2024-03-26,Completed,82.5
+T00310,E0122,TR001,Advanced Excel,Technical,8,2024-03-11,Completed,74.2
+T00311,E0123,TR001,Advanced Excel,Technical,8,2024-08-01,In Progress,
+T00312,E0123,TR006,Risk & Compliance,Compliance,5,2024-03-29,Cancelled,
+T00313,E0124,TR004,Communication Skills,Soft Skill,6,2025-01-31,Failed,
+T00314,E0124,TR003,Leadership Essentials,Leadership,10,2024-10-27,Completed,97.4
+T00315,E0124,TR004,Communication Skills,Soft Skill,6,2024-06-18,Completed,48.9
+T00316,E0125,TR004,Communication Skills,Soft Skill,6,2025-11-12,Completed,98.2
+T00317,E0125,TR004,Communication Skills,Soft Skill,6,2025-02-05,Completed,77.5
+T00318,E0125,TR007,Customer Experience,Business,6,2025-02-11,Completed,80.4
+T00319,E0125,TR006,Risk & Compliance,Compliance,5,2025-09-01,Completed,49.1
+T00320,E0126,TR001,Advanced Excel,Technical,8,2025-11-09,Cancelled,
+T00321,E0127,TR006,Risk & Compliance,Compliance,5,2024-07-02,Completed,65.6
+T00322,E0127,TR006,Risk & Compliance,Compliance,5,2024-08-18,Completed,86.5
+T00323,E0128,TR006,Risk & Compliance,Compliance,5,2024-11-13,Completed,68.9
+T00324,E0128,TR001,Advanced Excel,Technical,8,2025-08-19,Completed,50.2
+T00325,E0128,TR001,Advanced Excel,Technical,8,2025-10-08,Completed,63.7
+T00326,E0128,TR004,Communication Skills,Soft Skill,6,2025-08-30,In Progress,
+T00327,E0129,TR006,Risk & Compliance,Compliance,5,2024-09-23,Completed,62
+T00328,E0129,TR003,Leadership Essentials,Leadership,10,2024-05-22,Failed,
+T00329,E0129,TR007,Customer Experience,Business,6,2024-07-25,Cancelled,
+T00330,E0129,TR007,Customer Experience,Business,6,2024-09-16,Failed,
+T00331,E0130,TR001,Advanced Excel,Technical,8,2024-04-30,Completed,92.5
+T00332,E0130,TR002,Power BI Fundamentals,Technical,12,2024-06-16,Completed,89.9
+T00333,E0131,TR002,Power BI Fundamentals,Technical,12,2024-02-07,Completed,87.5
+T00334,E0131,TR002,Power BI Fundamentals,Technical,12,2024-11-25,Completed,51.8
+T00335,E0132,TR005,Data Storytelling,Technical,8,2025-01-05,Completed,98.2
+T00336,E0133,TR004,Communication Skills,Soft Skill,6,2025-10-11,Completed,91.6
+T00337,E0133,TR002,Power BI Fundamentals,Technical,12,2024-09-26,Failed,
+T00338,E0133,TR004,Communication Skills,Soft Skill,6,2024-12-30,Completed,47.6
+T00339,E0134,TR002,Power BI Fundamentals,Technical,12,2025-07-12,In Progress,
+T00340,E0134,TR003,Leadership Essentials,Leadership,10,2024-09-15,In Progress,120
+T00341,E0134,TR004,Communication Skills,Soft Skill,6,2024-01-30,Completed,71.4
+T00342,E0134,TR002,Power BI Fundamentals,Technical,12,2025-06-03,Completed,48.5
+T00343,E0135,TR007,Customer Experience,Business,6,2025-10-15,Completed,52
+T00344,E0136,TR001,Advanced Excel,Technical,8,2025-01-06,Completed,50.9
+T00345,E0136,TR004,Communication Skills,Soft Skill,6,2025-04-26,Cancelled,
+T00346,E0137,TR007,Customer Experience,Business,6,2024-04-12,complete,45.9
+T00347,E0137,TR007,Customer Experience,Business,6,2024-05-19,Completed,69.2
+T00348,E0137,TR007,Customer Experience,Business,6,2024-03-04,Completed,87.8
+T00349,E0138,TR005,Data Storytelling,Technical,8,2024-01-07,Completed,89.6
+T00350,E0138,TR001,Advanced Excel,Technical,8,2024-01-02,Failed,
+T00351,E0138,TR001,Advanced Excel,Technical,8,2025-04-21,complete,98.3
+T00352,E0138,TR006,Risk & Compliance,Compliance,5,2025-08-18,Failed,
+T00353,E0139,TR005,Data Storytelling,Technical,8,2024-05-30,Cancelled,
+T00354,E0139,TR007,Customer Experience,Business,6,2024-01-17,Completed,94
+T00355,E0139,TR001,Advanced Excel,Technical,8,2025-03-21,Completed,79.9
+T00356,E0139,TR001,Advanced Excel,Technical,8,2024-04-06,Completed,64.4
+T00357,E0140,TR007,Customer Experience,Business,6,2024-03-08,Failed,
+T00358,E0140,TR007,Customer Experience,Business,6,2025-08-30,In Progress,
+T00359,E0140,TR002,Power BI Fundamentals,Technical,12,2024-03-07,Completed,84.8
+T00360,E0141,TR002,Power BI Fundamentals,Technical,12,2024-07-04,Completed,57.1
+T00361,E0141,TR004,Communication Skills,Soft Skill,6,2025-11-01,In Progress,
+T00362,E0141,TR004,Communication Skills,Soft Skill,6,2025-09-10,complete,68.4
+T00363,E0142,TR004,Communication Skills,Soft Skill,6,2025-04-28,Failed,
+T00364,E0142,TR002,Power BI Fundamentals,Technical,12,2024-10-06,Completed,58.3
+T00365,E0142,TR007,Customer Experience,Business,6,2025-04-22,Completed,86.9
+T00366,E0142,TR004,Communication Skills,Soft Skill,6,2024-08-10,Completed,96.4
+T00367,E0143,TR001,Advanced Excel,Technical,8,2025-10-30,Failed,
+T00368,E0143,TR002,Power BI Fundamentals,Technical,12,2024-11-23,Cancelled,
+T00369,E0144,TR004,Communication Skills,Soft Skill,6,2025-01-01,Completed,54.5
+T00370,E0144,TR001,Advanced Excel,Technical,8,2025-03-16,In Progress,
+T00371,E0145,TR004,Communication Skills,Soft Skill,6,2024-01-19,Cancelled,
+T00372,E0145,TR003,Leadership Essentials,Leadership,10,2025-03-08,Completed,56.8
+T00373,E0145,TR007,Customer Experience,Business,6,2025-07-15,Completed,120
+T00374,E0146,TR007,Customer Experience,Business,6,2024-08-08,Completed,94
+T00375,E0147,TR004,Communication Skills,Soft Skill,6,2025-10-10,Cancelled,
+T00376,E0147,TR003,Leadership Essentials,Leadership,10,2024-01-18,Completed,80.4
+T00377,E0147,TR004,Communication Skills,Soft Skill,6,2024-01-16,Completed,98.5
+T00378,E0147,TR006,Risk & Compliance,Compliance,5,2024-08-20,Failed,
+T00379,E0148,TR006,Risk & Compliance,Compliance,5,2024-12-30,In Progress,
+T00380,E0149,TR007,Customer Experience,Business,6,2025-03-12,In Progress,
+T00381,E0149,TR005,Data Storytelling,Technical,8,2025-07-12,Cancelled,
+T00382,E0150,TR006,Risk & Compliance,Compliance,5,2025-01-08,Completed,71.6
+T00383,E0151,TR006,Risk & Compliance,Compliance,5,2024-02-08,Completed,93.9
+T00384,E0151,TR004,Communication Skills,Soft Skill,6,2024-08-07,Failed,
+T00385,E0152,TR002,Power BI Fundamentals,Technical,12,2025-09-21,Completed,82.1
+T00386,E0152,TR002,Power BI Fundamentals,Technical,12,2025-06-30,Failed,
+T00387,E0153,TR003,Leadership Essentials,Leadership,10,2024-11-03,Failed,
+T00388,E0153,TR002,Power BI Fundamentals,Technical,12,2024-03-20,Completed,73
+T00389,E0153,TR001,Advanced Excel,Technical,8,2025-03-28,Completed,55.9
+T00390,E0153,TR005,Data Storytelling,Technical,8,2024-07-04,Completed,72.7
+T00391,E0154,TR006,Risk & Compliance,Compliance,5,2024-05-05,Completed,94
+T00392,E0154,TR005,Data Storytelling,Technical,8,2024-12-28,Completed,49.3
+T00393,E0154,TR001,Advanced Excel,Technical,8,2024-10-03,Failed,
+T00394,E0154,TR006,Risk & Compliance,Compliance,5,2025-10-27,Completed,83.4
+T00395,E0155,TR003,Leadership Essentials,Leadership,10,2025-10-27,Cancelled,
+T00396,E0155,TR001,Advanced Excel,Technical,8,2025-02-07,Completed,67.6
+T00397,E0155,TR001,Advanced Excel,Technical,8,2024-09-02,Failed,
+T00398,E0156,TR005,Data Storytelling,Technical,8,2024-05-28,Completed,55.3
+T00399,E0156,TR004,Communication Skills,Soft Skill,6,2024-08-25,Cancelled,
+T00400,E0156,TR005,Data Storytelling,Technical,8,2024-06-29,In Progress,
+T00401,E0156,TR007,Customer Experience,Business,6,2024-03-23,Completed,89.4
+T00402,E0157,TR005,Data Storytelling,Technical,8,2024-07-17,Completed,57.8
+T00403,E0157,TR002,Power BI Fundamentals,Technical,12,2025-02-20,Completed,53
+T00404,E0158,TR001,Advanced Excel,Technical,8,2025-06-13,Completed,52
+T00405,E0158,TR005,Data Storytelling,Technical,8,2025-09-10,In Progress,
+T00406,E0158,TR001,Advanced Excel,Technical,8,2025-01-13,Completed,73.8
+T00407,E0159,TR007,Customer Experience,Business,6,2025-09-12,In Progress,
+T00408,E0159,TR002,Power BI Fundamentals,Technical,12,2025-07-09,Failed,
+T00409,E0159,TR001,Advanced Excel,Technical,8,2024-10-27,Completed,80.3
+T00410,E0159,TR005,Data Storytelling,Technical,8,2025-06-12,Completed,58.1
+T00411,E0160,TR001,Advanced Excel,Technical,8,2024-11-30,Completed,74.8
+T00412,E0161,TR006,Risk & Compliance,Compliance,5,2025-07-04,Completed,46
+T00413,E0161,TR007,Customer Experience,Business,6,2024-03-20,Completed,94.2
+T00414,E0161,TR002,Power BI Fundamentals,Technical,12,2024-06-17,Failed,
+T00415,E0161,TR004,Communication Skills,Soft Skill,6,2024-09-19,Completed,61.4
+T00416,E0162,TR001,Advanced Excel,Technical,8,2024-04-26,Completed,65.6
+T00417,E0162,TR005,Data Storytelling,Technical,8,2024-02-20,Completed,97.8
+T00418,E0163,TR002,Power BI Fundamentals,Technical,12,2025-07-27,Completed,58.1
+T00419,E0163,TR005,Data Storytelling,Technical,8,2024-03-30,Failed,
+T00420,E0163,TR005,Data Storytelling,Technical,8,2024-08-08,Failed,
+T00421,E0164,TR001,Advanced Excel,Technical,8,2024-06-27,Completed,94.3
+T00422,E0164,TR005,Data Storytelling,Technical,8,2024-04-26,Failed,
+T00423,E0164,TR001,Advanced Excel,Technical,8,2024-02-02,In Progress,
+T00424,E0164,TR004,Communication Skills,Soft Skill,6,2024-03-14,Completed,74.4
+T00425,E0165,TR006,Risk & Compliance,Compliance,5,2024-09-10,Completed,52.5
+T00426,E0165,TR005,Data Storytelling,Technical,8,2024-10-28,Completed,51.4
+T00427,E0166,TR005,Data Storytelling,Technical,8,2024-08-31,Completed,66.4
+T00428,E0167,TR005,Data Storytelling,Technical,8,2025-06-21,In Progress,
+T00429,E0168,TR003,Leadership Essentials,Leadership,10,2025-11-26,In Progress,
+T00430,E0169,TR003,Leadership Essentials,Leadership,10,2025-06-25,Completed,91.3
+T00431,E0169,TR002,Power BI Fundamentals,Technical,12,2024-02-02,In Progress,
+T00432,E0170,TR006,Risk & Compliance,Compliance,5,2024-09-11,Completed,57.2
+T00433,E0171,TR006,Risk & Compliance,Compliance,5,2025-11-06,Completed,85.3
+T00434,E0171,TR003,Leadership Essentials,Leadership,10,2024-09-06,In Progress,
+T00435,E0171,TR002,Power BI Fundamentals,Technical,12,2024-08-19,Failed,
+T00436,E0172,TR003,Leadership Essentials,Leadership,10,2024-08-29,Failed,
+T00437,E0172,TR004,Communication Skills,Soft Skill,6,2025-04-09,Completed,48.9
+T00438,E0172,TR002,Power BI Fundamentals,Technical,12,2024-08-06,Completed,76.2
+T00439,E0172,TR006,Risk & Compliance,Compliance,5,2025-02-06,Completed,97.1
+T00440,E0173,TR006,Risk & Compliance,Compliance,5,2025-01-13,Completed,46.9
+T00441,E0173,TR003,Leadership Essentials,Leadership,10,2024-02-04,Completed,71.2
+T00442,E0173,TR004,Communication Skills,Soft Skill,6,2025-02-11,Completed,45.3
+T00443,E0173,TR003,Leadership Essentials,Leadership,10,2025-01-18,Completed,87.8
+T00444,E0174,TR007,Customer Experience,Business,6,2024-02-14,Completed,57
+T00445,E0174,TR001,Advanced Excel,Technical,8,2025-04-05,Completed,82.9
+T00446,E0175,TR001,Advanced Excel,Technical,8,2024-07-22,In progress,
+T00447,E0176,TR004,Communication Skills,Soft Skill,6,2024-03-08,Completed,91.6
+T00448,E0176,TR005,Data Storytelling,Technical,8,2025-08-26,Cancelled,
+T00449,E0176,TR005,Data Storytelling,Technical,8,2025-09-19,Cancelled,
+T00450,E0177,TR001,Advanced Excel,Technical,8,2024-09-02,Completed,58
+T00451,E0177,TR001,Advanced Excel,Technical,8,2024-10-06,Completed,69.2
+T00452,E0177,TR005,Data Storytelling,Technical,8,2024-08-13,Failed,
+T00453,E0177,TR002,Power BI Fundamentals,Technical,12,2025-02-09,Completed,120
+T00454,E0178,TR005,Data Storytelling,Technical,8,2024-11-16,Completed,78.9
+T00455,E0178,TR003,Leadership Essentials,Leadership,10,2025-01-06,In Progress,
+T00456,E0179,TR002,Power BI Fundamentals,Technical,12,2024-08-16,Cancelled,
+T00457,E0180,TR003,Leadership Essentials,Leadership,10,2025-06-14,Completed,98.1
+T00458,E0180,TR001,Advanced Excel,Technical,8,2024-08-03,Cancelled,
+T00459,E0181,TR002,Power BI Fundamentals,Technical,12,2024-09-29,Completed,77.6
+T00460,E0181,TR003,Leadership Essentials,Leadership,10,2024-07-08,Completed,83.5
+T00461,E0181,TR003,Leadership Essentials,Leadership,10,2025-10-15,Cancelled,
+T00462,E0181,TR002,Power BI Fundamentals,Technical,12,2024-07-05,Completed,94.9
+T00463,E0182,TR004,Communication Skills,Soft Skill,6,2024-04-27,In Progress,
+T00464,E0182,TR007,Customer Experience,Business,6,2024-01-18,In Progress,
+T00465,E0183,TR005,Data Storytelling,Technical,8,2025-04-02,Completed,57.2
+T00466,E0183,TR006,Risk & Compliance,Compliance,5,2025-04-30,In Progress,
+T00467,E0183,TR003,Leadership Essentials,Leadership,10,2025-07-07,Completed,77
+T00468,E0184,TR005,Data Storytelling,Technical,8,2024-12-08,Failed,
+T00469,E0185,TR007,Customer Experience,Business,6,2025-10-04,Completed,61.8
+T00470,E0186,TR006,Risk & Compliance,Compliance,5,2024-01-28,Completed,86.8
+T00471,E0186,TR005,Data Storytelling,Technical,8,2025-12-14,Completed,75.4
+T00472,E0186,TR001,Advanced Excel,Technical,8,2024-02-01,Completed,54.3
+T00473,E0187,TR006,Risk & Compliance,Compliance,5,2025-08-23,Completed,78.6
+T00474,E0188,TR007,Customer Experience,Business,6,2025-06-27,Completed,68.2
+T00475,E0188,TR005,Data Storytelling,Technical,8,2025-03-14,Completed,96.7
+T00476,E0188,TR003,Leadership Essentials,Leadership,10,2025-01-18,Completed,93.3
+T00477,E0188,TR006,Risk & Compliance,Compliance,5,2024-12-02,Completed,63
+T00478,E0189,TR001,Advanced Excel,Technical,8,2025-05-01,Completed,60.7
+T00479,E0189,TR002,Power BI Fundamentals,Technical,12,2025-05-20,Completed,79.9
+T00480,E0189,TR003,Leadership Essentials,Leadership,10,2025-04-30,Completed,83.1
+T00481,E0190,TR001,Advanced Excel,Technical,8,2025-03-02,Completed,63.1
+T00482,E0191,TR001,Advanced Excel,Technical,8,2025-09-19,Completed,85.8
+T00483,E0191,TR006,Risk & Compliance,Compliance,5,2025-03-18,Completed,90.5
+T00484,E0191,TR005,Data Storytelling,Technical,8,2024-05-23,In Progress,
+T00485,E0192,TR002,Power BI Fundamentals,Technical,12,2024-09-13,In Progress,
+T00486,E0192,TR003,Leadership Essentials,Leadership,10,2025-11-15,Cancelled,
+T00487,E0193,TR003,Leadership Essentials,Leadership,10,2024-08-06,Completed,63.5
+T00488,E0193,TR005,Data Storytelling,Technical,8,2025-11-13,Cancelled,
+T00489,E0194,TR002,Power BI Fundamentals,Technical,12,2025-11-02,Completed,60.1
+T00490,E0194,TR006,Risk & Compliance,Compliance,5,2025-01-31,Completed,76.9
+T00491,E0194,TR003,Leadership Essentials,Leadership,10,2025-12-10,Completed,77.5
+T00492,E0195,TR002,Power BI Fundamentals,Technical,12,2025-06-04,Completed,89.4
+T00493,E0195,TR006,Risk & Compliance,Compliance,5,2025-05-12,Cancelled,
+T00494,E0195,TR006,Risk & Compliance,Compliance,5,2024-09-03,Completed,92.4
+T00495,E0195,TR007,Customer Experience,Business,6,2024-08-21,Completed,52
+T00496,E0196,TR003,Leadership Essentials,Leadership,10,2024-06-20,Completed,65.9
+T00497,E0196,TR005,Data Storytelling,Technical,8,2024-07-12,Completed,53.1
+T00498,E0196,TR004,Communication Skills,Soft Skill,6,2024-11-10,Cancelled,
+T00499,E0197,TR003,Leadership Essentials,Leadership,10,2025-08-28,Completed,79.2
+T00500,E0197,TR007,Customer Experience,Business,6,2024-12-31,Completed,62.9
+T00501,E0198,TR001,Advanced Excel,Technical,8,2024-07-20,Completed,49
+T00502,E0198,TR001,Advanced Excel,Technical,8,2025-02-19,Cancelled,120
+T00503,E0199,TR006,Risk & Compliance,Compliance,5,2024-07-08,Cancelled,
+T00504,E0199,TR004,Communication Skills,Soft Skill,6,2024-12-14,Completed,82.7
+T00505,E0200,TR007,Customer Experience,Business,6,2024-04-20,Completed,95
+T00506,E0201,TR003,Leadership Essentials,Leadership,10,2025-06-06,In Progress,
+T00507,E0202,TR001,Advanced Excel,Technical,8,2025-01-25,Completed,68.3
+T00508,E0202,TR001,Advanced Excel,Technical,8,2025-04-17,Failed,
+T00509,E0203,TR003,Leadership Essentials,Leadership,10,2024-11-01,Completed,85.2
+T00510,E0204,TR007,Customer Experience,Business,6,2024-02-26,Failed,
+T00511,E0205,TR002,Power BI Fundamentals,Technical,12,2024-06-27,In Progress,
+T00512,E0205,TR006,Risk & Compliance,Compliance,5,2024-01-01,Completed,89.8
+T00513,E0206,TR003,Leadership Essentials,Leadership,10,2025-07-23,Completed,73
+T00514,E0206,TR002,Power BI Fundamentals,Technical,12,2024-08-21,Completed,98.5
+T00515,E0206,TR006,Risk & Compliance,Compliance,5,2025-09-17,Completed,97.9
+T00516,E0206,TR004,Communication Skills,Soft Skill,6,2024-12-28,Failed,
+T00517,E0207,TR005,Data Storytelling,Technical,8,2024-06-25,Completed,89.1
+T00518,E0207,TR006,Risk & Compliance,Compliance,5,2025-06-13,Completed,58
+T00519,E0208,TR004,Communication Skills,Soft Skill,6,2024-02-09,Completed,47.8
+T00520,E0209,TR005,Data Storytelling,Technical,8,2024-07-14,Completed,94.5
+T00521,E0209,TR001,Advanced Excel,Technical,8,2024-11-18,Completed,97.1
+T00522,E0210,TR001,Advanced Excel,Technical,8,2025-05-19,Completed,69.7
+T00523,E0210,TR001,Advanced Excel,Technical,8,2024-06-13,In Progress,
+T00524,E0210,TR006,Risk & Compliance,Compliance,5,2025-01-15,Completed,66.4
+T00525,E0211,TR002,Power BI Fundamentals,Technical,12,2025-09-11,Completed,54.6
+T00526,E0212,TR005,Data Storytelling,Technical,8,2024-06-02,Completed,68
+T00527,E0212,TR001,Advanced Excel,Technical,8,2024-01-22,In Progress,
+T00528,E0213,TR007,Customer Experience,Business,6,2025-10-24,Completed,86.6
+T00529,E0213,TR003,Leadership Essentials,Leadership,10,2025-07-04,Completed,77.3
+T00530,E0213,TR005,Data Storytelling,Technical,8,2025-06-14,Completed,61.8
+T00531,E0213,TR005,Data Storytelling,Technical,8,2024-06-28,Completed,88.7
+T00532,E0214,TR002,Power BI Fundamentals,Technical,12,2025-06-15,complete,83
+T00533,E0214,TR004,Communication Skills,Soft Skill,6,2025-05-31,Completed,52.4
+T00534,E0215,TR002,Power BI Fundamentals,Technical,12,2024-05-07,Failed,
+T00535,E0215,TR001,Advanced Excel,Technical,8,2024-07-01,Completed,70.8
+T00536,E0216,TR003,Leadership Essentials,Leadership,10,2025-10-28,Completed,47.9
+T00537,E0216,TR003,Leadership Essentials,Leadership,10,2025-04-22,Completed,62.9
+T00538,E0216,TR007,Customer Experience,Business,6,2024-08-09,In Progress,
+T00539,E0216,TR007,Customer Experience,Business,6,2025-09-24,Completed,79.5
+T00540,E0217,TR001,Advanced Excel,Technical,8,2024-10-01,Cancelled,
+T00541,E0217,TR003,Leadership Essentials,Leadership,10,2024-11-22,Completed,72.3
+T00542,E0217,TR002,Power BI Fundamentals,Technical,12,2024-06-07,Completed,75.4
+T00543,E0218,TR006,Risk & Compliance,Compliance,5,2025-08-31,Completed,50.6
+T00544,E0218,TR002,Power BI Fundamentals,Technical,12,2024-12-07,Failed,
+T00545,E0218,TR006,Risk & Compliance,Compliance,5,2025-11-14,Cancelled,
+T00546,E0219,TR001,Advanced Excel,Technical,8,2025-03-07,Completed,91.9
+T00547,E0219,TR003,Leadership Essentials,Leadership,10,2025-03-26,Completed,58.9
+T00548,E0220,TR007,Customer Experience,Business,6,2025-08-25,Completed,75.5
+T00549,E0220,TR005,Data Storytelling,Technical,8,2024-04-11,Completed,56.5
+T00550,E0221,TR007,Customer Experience,Business,6,2024-10-29,Completed,96.7
+T00551,E0221,TR004,Communication Skills,Soft Skill,6,2024-03-27,Completed,67.9
+T00552,E0222,TR005,Data Storytelling,Technical,8,2025-09-24,Completed,74.8
+T00553,E0222,TR006,Risk & Compliance,Compliance,5,2025-10-13,Completed,49.9
+T00554,E0222,TR002,Power BI Fundamentals,Technical,12,2025-01-28,In Progress,
+T00555,E0223,TR002,Power BI Fundamentals,Technical,12,2024-05-22,In Progress,
+T00556,E0223,TR007,Customer Experience,Business,6,2024-04-28,Completed,56.1
+T00557,E0223,TR002,Power BI Fundamentals,Technical,12,2024-10-04,Completed,87.6
+T00558,E0224,TR007,Customer Experience,Business,6,2024-03-31,Completed,65.7
+T00559,E0224,TR007,Customer Experience,Business,6,2025-12-25,Completed,86.7
+T00560,E0225,TR002,Power BI Fundamentals,Technical,12,2024-08-24,Completed,99.9
+T00561,E0226,TR004,Communication Skills,Soft Skill,6,2024-02-20,Completed,55.8
+T00562,E0226,TR001,Advanced Excel,Technical,8,2025-01-22,Completed,46.6
+T00563,E0226,TR002,Power BI Fundamentals,Technical,12,2025-10-15,Failed,
+T00564,E0226,TR006,Risk & Compliance,Compliance,5,2025-11-08,Completed,74.6
+T00565,E0227,TR003,Leadership Essentials,Leadership,10,2024-04-05,Completed,48.4
+T00566,E0228,TR007,Customer Experience,Business,6,2025-12-19,Completed,68.4
+T00567,E0229,TR004,Communication Skills,Soft Skill,6,2025-05-05,Failed,
+T00568,E0229,TR007,Customer Experience,Business,6,2025-08-21,Completed,95.1
+T00569,E0230,TR006,Risk & Compliance,Compliance,5,2024-12-29,In Progress,
+T00570,E0230,TR007,Customer Experience,Business,6,2025-07-19,Completed,53.3
+T00571,E0231,TR006,Risk & Compliance,Compliance,5,2025-07-04,In Progress,
+T00572,E0231,TR007,Customer Experience,Business,6,2024-08-05,Completed,58.9
+T00573,E0231,TR002,Power BI Fundamentals,Technical,12,2024-11-20,Completed,99.7
+T00574,E0232,TR003,Leadership Essentials,Leadership,10,2025-02-11,Completed,95.4
+T00575,E0233,TR002,Power BI Fundamentals,Technical,12,2024-08-14,Completed,83.9
+T00576,E0233,TR007,Customer Experience,Business,6,2025-01-25,Completed,83.9
+T00577,E0233,TR006,Risk & Compliance,Compliance,5,2024-01-04,Cancelled,
+T00578,E0234,TR001,Advanced Excel,Technical,8,2024-08-13,Completed,66.5
+T00579,E0235,TR004,Communication Skills,Soft Skill,6,2024-05-29,Completed,95.5
+T00580,E0235,TR007,Customer Experience,Business,6,2025-06-25,Completed,80.2
+T00581,E0236,TR001,Advanced Excel,Technical,8,2024-02-14,Completed,71.6
+T00582,E0236,TR007,Customer Experience,Business,6,2025-01-21,Completed,95.4
+T00583,E0236,TR004,Communication Skills,Soft Skill,6,2024-08-24,Completed,89.6
+T00584,E0237,TR002,Power BI Fundamentals,Technical,12,2024-07-28,In Progress,
+T00585,E0237,TR002,Power BI Fundamentals,Technical,12,2024-01-02,Completed,97.1
+T00586,E0238,TR007,Customer Experience,Business,6,2025-04-12,In Progress,
+T00587,E0238,TR004,Communication Skills,Soft Skill,6,2024-07-31,In Progress,
+T00588,E0239,TR003,Leadership Essentials,Leadership,10,2025-02-15,Completed,49.8
+T00589,E0239,TR003,Leadership Essentials,Leadership,10,2024-04-11,Cancelled,
+T00590,E0239,TR007,Customer Experience,Business,6,2024-07-20,Completed,64.7
+T00591,E0239,TR007,Customer Experience,Business,6,2024-12-19,Completed,78.1
+T00592,E0240,TR007,Customer Experience,Business,6,2024-03-07,Completed,47.4
+T00593,E0240,TR002,Power BI Fundamentals,Technical,12,2025-02-14,Completed,80.1
+T00594,E0240,TR002,Power BI Fundamentals,Technical,12,2025-07-17,Failed,
+T00595,E0241,TR001,Advanced Excel,Technical,8,2025-11-04,Completed,45.6
+T00596,E0242,TR006,Risk & Compliance,Compliance,5,2024-02-21,Completed,94.3
+T00597,E0242,TR002,Power BI Fundamentals,Technical,12,2025-10-02,Completed,90.3
+T00598,E0242,TR004,Communication Skills,Soft Skill,6,2025-01-03,In Progress,
+T00599,E0242,TR003,Leadership Essentials,Leadership,10,2024-03-22,Completed,74.9
+T00600,E0243,TR003,Leadership Essentials,Leadership,10,2025-10-17,Completed,58.9
+T00601,E0243,TR007,Customer Experience,Business,6,2025-11-12,Completed,50.7
+T00602,E0243,TR001,Advanced Excel,Technical,8,2024-09-18,Completed,54
+T00603,E0244,TR007,Customer Experience,Business,6,2024-02-10,Completed,48.2
+T00604,E0244,TR003,Leadership Essentials,Leadership,10,2024-04-11,Completed,49.2
+T00605,E0244,TR003,Leadership Essentials,Leadership,10,2024-10-29,Completed,55.5
+T00606,E0244,TR006,Risk & Compliance,Compliance,5,2024-02-16,Completed,50.5
+T00607,E0245,TR005,Data Storytelling,Technical,8,2025-09-10,Cancelled,
+T00608,E0246,TR004,Communication Skills,Soft Skill,6,2025-03-04,Completed,62.9
+T00609,E0246,TR006,Risk & Compliance,Compliance,5,2025-11-15,Completed,47.5
+T00610,E0246,TR007,Customer Experience,Business,6,2024-11-16,Completed,57
+T00611,E0246,TR005,Data Storytelling,Technical,8,2025-02-16,Completed,63.3
+T00612,E0247,TR003,Leadership Essentials,Leadership,10,2025-10-14,Completed,59.6
+T00613,E0248,TR001,Advanced Excel,Technical,8,2025-11-17,Completed,99.5
+T00614,E0249,TR001,Advanced Excel,Technical,8,2024-07-18,Completed,72.1
+T00615,E0250,TR003,Leadership Essentials,Leadership,10,2025-12-15,Completed,67
+T00616,E0251,TR002,Power BI Fundamentals,Technical,12,2025-02-08,Failed,
+T00617,E0252,TR005,Data Storytelling,Technical,8,2025-11-28,Completed,57.3
+T00618,E0252,TR003,Leadership Essentials,Leadership,10,2024-12-01,Failed,
+T00619,E0253,TR001,Advanced Excel,Technical,8,2024-07-13,Completed,91.7
+T00620,E0253,TR001,Advanced Excel,Technical,8,2025-03-03,In Progress,
+T00621,E0254,TR005,Data Storytelling,Technical,8,2024-09-12,Completed,64.9
+T00622,E0254,TR004,Communication Skills,Soft Skill,6,2025-10-16,Completed,86.6
+T00623,E0254,TR003,Leadership Essentials,Leadership,10,2025-01-19,In Progress,
+T00624,E0255,TR006,Risk & Compliance,Compliance,5,2024-04-24,In Progress,
+T00625,E0255,TR007,Customer Experience,Business,6,2024-05-09,Failed,
+T00626,E0256,TR003,Leadership Essentials,Leadership,10,2025-05-09,Completed,63.1
+T00627,E0257,TR004,Communication Skills,Soft Skill,6,2024-01-25,Completed,67
+T00628,E0257,TR005,Data Storytelling,Technical,8,2024-02-10,Completed,67.7
+T00629,E0257,TR005,Data Storytelling,Technical,8,2024-10-14,Completed,96.5
+T00630,E0258,TR001,Advanced Excel,Technical,8,2025-07-12,complete,89.4
+T00631,E0258,TR004,Communication Skills,Soft Skill,6,2025-11-25,Completed,85.2
+T00632,E0258,TR005,Data Storytelling,Technical,8,2024-02-26,Cancelled,
+T00633,E0258,TR002,Power BI Fundamentals,Technical,12,2024-06-14,In Progress,
+T00634,E0259,TR003,Leadership Essentials,Leadership,10,2025-06-29,Completed,85.8
+T00635,E0260,TR001,Advanced Excel,Technical,8,2024-09-08,Completed,96.3
+T00636,E0260,TR006,Risk & Compliance,Compliance,5,2024-11-12,Completed,88.7
+T00637,E0260,TR004,Communication Skills,Soft Skill,6,2025-12-17,Completed,87.3
+T00638,E0261,TR001,Advanced Excel,Technical,8,2025-05-11,Completed,53.2
+T00639,E0261,TR005,Data Storytelling,Technical,8,2025-06-02,Completed,53.9
+T00640,E0261,TR007,Customer Experience,Business,6,2024-10-30,Completed,88.2
+T00641,E0261,TR005,Data Storytelling,Technical,8,2024-05-05,Completed,45.1
+T00642,E0262,TR006,Risk & Compliance,Compliance,5,2025-01-10,Completed,69.2
+T00643,E0262,TR006,Risk & Compliance,Compliance,5,2025-10-20,In Progress,
+T00644,E0263,TR006,Risk & Compliance,Compliance,5,2024-09-07,Completed,84.3
+T00645,E0263,TR006,Risk & Compliance,Compliance,5,2025-06-07,Completed,61.5
+T00646,E0263,TR006,Risk & Compliance,Compliance,5,2024-04-27,Completed,66.4
+T00647,E0263,TR002,Power BI Fundamentals,Technical,12,2024-11-08,Completed,81.2
+T00648,E0264,TR003,Leadership Essentials,Leadership,10,2025-09-08,Completed,46.5
+T00649,E0265,TR004,Communication Skills,Soft Skill,6,2024-12-04,Completed,64.7
+T00650,E0265,TR001,Advanced Excel,Technical,8,2025-03-06,Cancelled,
+T00651,E0265,TR006,Risk & Compliance,Compliance,5,2024-05-31,Completed,53
+T00652,E0265,TR003,Leadership Essentials,Leadership,10,2025-02-24,Completed,86.5
+T00653,E0266,TR005,Data Storytelling,Technical,8,2025-12-08,Completed,94.9
+T00654,E0266,TR003,Leadership Essentials,Leadership,10,2025-10-01,Completed,48
+T00655,E0267,TR006,Risk & Compliance,Compliance,5,2024-10-22,In Progress,
+T00656,E0267,TR007,Customer Experience,Business,6,2025-09-17,In Progress,
+T00657,E0267,TR001,Advanced Excel,Technical,8,2025-07-27,Completed,54.7
+T00658,E0267,TR006,Risk & Compliance,Compliance,5,2025-01-29,Completed,92.4
+T00659,E0268,TR003,Leadership Essentials,Leadership,10,2024-03-26,Completed,54.1
+T00660,E0268,TR005,Data Storytelling,Technical,8,2025-04-21,complete,93.9
+T00661,E0268,TR003,Leadership Essentials,Leadership,10,2024-05-15,Completed,71.1
+T00662,E0269,TR006,Risk & Compliance,Compliance,5,2024-02-17,Failed,
+T00663,E0270,TR004,Communication Skills,Soft Skill,6,2024-04-12,Completed,77.4
+T00664,E0270,TR003,Leadership Essentials,Leadership,10,2024-04-12,Completed,83.3
+T00665,E0271,TR004,Communication Skills,Soft Skill,6,2025-11-19,Completed,66.6
+T00666,E0271,TR006,Risk & Compliance,Compliance,5,2024-07-29,Completed,88
+T00667,E0272,TR003,Leadership Essentials,Leadership,10,2025-03-01,Cancelled,
+T00668,E0273,TR005,Data Storytelling,Technical,8,2024-06-26,Completed,80.4
+T00669,E0273,TR002,Power BI Fundamentals,Technical,12,2024-11-13,Completed,87.4
+T00670,E0273,TR002,Power BI Fundamentals,Technical,12,2025-07-26,Cancelled,
+T00671,E0274,TR004,Communication Skills,Soft Skill,6,2025-03-17,Failed,
+T00672,E0275,TR006,Risk & Compliance,Compliance,5,2024-10-03,Completed,45.9
+T00673,E0276,TR004,Communication Skills,Soft Skill,6,2025-06-13,Completed,45.4
+T00674,E0276,TR006,Risk & Compliance,Compliance,5,2024-07-10,Completed,65.3
+T00675,E0276,TR006,Risk & Compliance,Compliance,5,2024-06-15,In Progress,
+T00676,E0277,TR002,Power BI Fundamentals,Technical,12,2024-02-26,Completed,60
+T00677,E0277,TR005,Data Storytelling,Technical,8,2024-08-11,Completed,56.1
+T00678,E0278,TR005,Data Storytelling,Technical,8,2024-05-21,Completed,91.3
+T00679,E0278,TR003,Leadership Essentials,Leadership,10,2024-03-20,complete,80.4
+T00680,E0279,TR004,Communication Skills,Soft Skill,6,2024-02-09,Completed,67
+T00681,E0279,TR005,Data Storytelling,Technical,8,2024-03-26,In Progress,
+T00682,E0279,TR007,Customer Experience,Business,6,2025-02-18,complete,58.1
+T00683,E0279,TR001,Advanced Excel,Technical,8,2024-09-04,Completed,62.4
+T00684,E0280,TR003,Leadership Essentials,Leadership,10,2024-12-26,Completed,68
+T00685,E0281,TR003,Leadership Essentials,Leadership,10,2025-01-08,In Progress,
+T00686,E0281,TR002,Power BI Fundamentals,Technical,12,2024-06-18,In Progress,
+T00687,E0281,TR004,Communication Skills,Soft Skill,6,2025-02-17,In Progress,
+T00688,E0282,TR007,Customer Experience,Business,6,2025-02-27,Completed,58.1
+T00689,E0282,TR005,Data Storytelling,Technical,8,2025-11-28,Completed,55.2
+T00690,E0283,TR005,Data Storytelling,Technical,8,2025-09-18,Completed,51.8
+T00691,E0283,TR006,Risk & Compliance,Compliance,5,2024-11-08,Completed,99.8
+T00692,E0283,TR003,Leadership Essentials,Leadership,10,2025-01-08,Completed,48.3
+T00693,E0284,TR004,Communication Skills,Soft Skill,6,2025-03-18,Completed,80.9
+T00694,E0284,TR004,Communication Skills,Soft Skill,6,2025-06-22,Completed,97.3
+T00695,E0285,TR004,Communication Skills,Soft Skill,6,2024-06-09,Completed,75.2
+T00696,E0285,TR006,Risk & Compliance,Compliance,5,2025-11-16,Failed,
+T00697,E0285,TR002,Power BI Fundamentals,Technical,12,2024-02-10,Completed,55.6
+T00698,E0285,TR005,Data Storytelling,Technical,8,2024-09-17,Completed,57.6
+T00699,E0286,TR004,Communication Skills,Soft Skill,6,2024-11-02,Completed,70.7
+T00700,E0287,TR007,Customer Experience,Business,6,2025-09-12,Completed,55.9
+T00701,E0287,TR007,Customer Experience,Business,6,2024-01-28,Failed,
+T00702,E0288,TR006,Risk & Compliance,Compliance,5,2025-05-29,Completed,99.3
+T00703,E0288,TR002,Power BI Fundamentals,Technical,12,2024-01-17,In Progress,
+T00704,E0288,TR006,Risk & Compliance,Compliance,5,2025-06-29,Completed,57.9
+T00705,E0289,TR001,Advanced Excel,Technical,8,2024-12-30,Cancelled,
+T00706,E0289,TR003,Leadership Essentials,Leadership,10,2025-03-09,Cancelled,
+T00707,E0289,TR005,Data Storytelling,Technical,8,2024-08-19,Completed,78.3
+T00708,E0289,TR006,Risk & Compliance,Compliance,5,2024-04-28,Completed,95.8
+T00709,E0290,TR006,Risk & Compliance,Compliance,5,2025-11-18,Completed,87.7
+T00710,E0290,TR005,Data Storytelling,Technical,8,2025-02-05,In Progress,
+T00711,E0291,TR003,Leadership Essentials,Leadership,10,2024-02-23,Completed,97.5
+T00712,E0291,TR001,Advanced Excel,Technical,8,2024-10-10,Completed,80.6
+T00713,E0291,TR007,Customer Experience,Business,6,2025-02-20,Completed,52.2
+T00714,E0291,TR007,Customer Experience,Business,6,2024-02-16,Failed,
+T00715,E0292,TR002,Power BI Fundamentals,Technical,12,2025-04-16,In Progress,
+T00716,E0292,TR006,Risk & Compliance,Compliance,5,2025-09-12,Completed,50.3
+T00717,E0292,TR003,Leadership Essentials,Leadership,10,2024-01-07,Completed,98.2
+T00718,E0293,TR002,Power BI Fundamentals,Technical,12,2024-07-20,Completed,45.7
+T00719,E0293,TR007,Customer Experience,Business,6,2024-08-04,Completed,86.4
+T00720,E0293,TR002,Power BI Fundamentals,Technical,12,2024-05-13,In Progress,
+T00721,E0294,TR002,Power BI Fundamentals,Technical,12,2025-01-11,Completed,49.3
+T00722,E0294,TR001,Advanced Excel,Technical,8,2024-05-02,Cancelled,
+T00723,E0295,TR001,Advanced Excel,Technical,8,2025-09-02,In Progress,
+T00724,E0295,TR002,Power BI Fundamentals,Technical,12,2024-02-06,complete,90.6
+T00725,E0296,TR004,Communication Skills,Soft Skill,6,2024-01-05,In Progress,
+T00726,E0296,TR005,Data Storytelling,Technical,8,2025-06-22,Cancelled,
+T00727,E0297,TR007,Customer Experience,Business,6,2024-02-04,Completed,88.1
+T00728,E0297,TR007,Customer Experience,Business,6,2024-11-12,Completed,99.1
+T00729,E0297,TR001,Advanced Excel,Technical,8,2024-03-22,Cancelled,
+T00730,E0297,TR004,Communication Skills,Soft Skill,6,2024-08-11,Completed,99.7
+T00731,E0298,TR004,Communication Skills,Soft Skill,6,2025-10-02,Completed,92.1
+T00732,E0299,TR006,Risk & Compliance,Compliance,5,2024-09-28,Failed,
+T00733,E0299,TR005,Data Storytelling,Technical,8,2024-01-12,Failed,
+T00734,E0299,TR002,Power BI Fundamentals,Technical,12,2024-07-08,Failed,
+T00735,E0299,TR006,Risk & Compliance,Compliance,5,2024-10-19,In Progress,
+T00736,E0300,TR006,Risk & Compliance,Compliance,5,2024-11-18,Completed,47.8
+T00737,E0301,TR004,Communication Skills,Soft Skill,6,2025-07-02,Cancelled,
+T00738,E0301,TR004,Communication Skills,Soft Skill,6,2024-07-27,Completed,73
+T00739,E0301,TR004,Communication Skills,Soft Skill,6,2025-09-09,Completed,68.9
+T00740,E0301,TR002,Power BI Fundamentals,Technical,12,2025-11-11,Cancelled,
+T00741,E0302,TR002,Power BI Fundamentals,Technical,12,2025-04-09,Cancelled,120
+T00742,E0303,TR006,Risk & Compliance,Compliance,5,2024-04-17,Completed,78.7
+T00743,E0303,TR006,Risk & Compliance,Compliance,5,2024-07-28,In Progress,
+T00744,E0303,TR001,Advanced Excel,Technical,8,2025-03-30,Completed,46.4
+T00745,E0304,TR007,Customer Experience,Business,6,2024-06-12,Completed,75.1
+T00746,E0304,TR007,Customer Experience,Business,6,2024-12-31,In Progress,
+T00747,E0304,TR007,Customer Experience,Business,6,2024-08-25,Failed,
+T00748,E0304,TR001,Advanced Excel,Technical,8,2025-06-08,In Progress,
+T00749,E0305,TR007,Customer Experience,Business,6,2025-04-25,Completed,92.7
+T00750,E0305,TR004,Communication Skills,Soft Skill,6,2024-04-25,Completed,91.2
+T00751,E0306,TR002,Power BI Fundamentals,Technical,12,2025-06-11,Completed,78.7
+T00752,E0307,TR002,Power BI Fundamentals,Technical,12,2024-07-26,Cancelled,
+T00753,E0307,TR007,Customer Experience,Business,6,2025-10-24,Completed,53.8
+T00754,E0307,TR006,Risk & Compliance,Compliance,5,2025-09-21,In Progress,
+T00755,E0307,TR005,Data Storytelling,Technical,8,2024-10-05,Completed,56.7
+T00756,E0308,TR004,Communication Skills,Soft Skill,6,2025-04-10,Completed,50.4
+T00757,E0308,TR001,Advanced Excel,Technical,8,2025-03-24,Completed,91.7
+T00758,E0308,TR005,Data Storytelling,Technical,8,2024-12-18,Completed,77.6
+T00759,E0308,TR002,Power BI Fundamentals,Technical,12,2025-10-15,Completed,65.8
+T00760,E0309,TR007,Customer Experience,Business,6,2024-03-20,Completed,54.3
+T00761,E0310,TR001,Advanced Excel,Technical,8,2024-04-30,In Progress,
+T00762,E0310,TR004,Communication Skills,Soft Skill,6,2024-10-22,In Progress,
+T00763,E0310,TR002,Power BI Fundamentals,Technical,12,2025-10-08,Completed,50.1
+T00764,E0311,TR007,Customer Experience,Business,6,2024-02-21,Completed,68.5
+T00765,E0311,TR004,Communication Skills,Soft Skill,6,2025-12-10,Completed,57.1
+T00766,E0311,TR006,Risk & Compliance,Compliance,5,2025-03-26,Completed,48.6
+T00767,E0312,TR005,Data Storytelling,Technical,8,2025-06-11,Failed,
+T00768,E0312,TR005,Data Storytelling,Technical,8,2025-03-12,Completed,48.8
+T00769,E0312,TR005,Data Storytelling,Technical,8,2025-06-16,In Progress,
+T00770,E0312,TR003,Leadership Essentials,Leadership,10,2024-05-12,complete,55.5
+T00771,E0313,TR007,Customer Experience,Business,6,2025-12-25,Completed,70.9
+T00772,E0314,TR004,Communication Skills,Soft Skill,6,2024-11-09,Completed,69.9
+T00773,E0314,TR005,Data Storytelling,Technical,8,2024-12-18,Completed,60.9
+T00774,E0314,TR007,Customer Experience,Business,6,2025-01-10,Completed,95.8
+T00775,E0314,TR006,Risk & Compliance,Compliance,5,2024-09-11,Completed,89
+T00776,E0315,TR005,Data Storytelling,Technical,8,2025-05-16,Completed,73
+T00777,E0316,TR004,Communication Skills,Soft Skill,6,2025-05-31,Completed,56.6
+T00778,E0316,TR007,Customer Experience,Business,6,2025-12-22,Completed,71.2
+T00779,E0316,TR005,Data Storytelling,Technical,8,2024-07-08,Completed,92.5
+T00780,E0316,TR004,Communication Skills,Soft Skill,6,2024-03-29,Completed,68.7
+T00781,E0317,TR002,Power BI Fundamentals,Technical,12,2025-12-08,Completed,93.5
+T00782,E0317,TR006,Risk & Compliance,Compliance,5,2025-02-25,Completed,58.8
+T00783,E0317,TR007,Customer Experience,Business,6,2025-12-10,Completed,79.6
+T00784,E0318,TR004,Communication Skills,Soft Skill,6,2025-02-07,In Progress,
+T00785,E0318,TR004,Communication Skills,Soft Skill,6,2024-09-04,Completed,99.9
+T00786,E0318,TR003,Leadership Essentials,Leadership,10,2024-04-22,Completed,61.6
+T00787,E0319,TR007,Customer Experience,Business,6,2024-11-14,In Progress,
+T00788,E0319,TR002,Power BI Fundamentals,Technical,12,2025-02-16,Completed,52.3
+T00789,E0319,TR007,Customer Experience,Business,6,2024-06-01,Completed,93.9
+T00790,E0320,TR006,Risk & Compliance,Compliance,5,2024-09-01,Completed,88.9
+T00791,E0320,TR003,Leadership Essentials,Leadership,10,2025-03-30,Completed,46.1
+T00792,E0320,TR007,Customer Experience,Business,6,2025-08-22,Completed,97.2
+T00793,E0321,TR007,Customer Experience,Business,6,2024-03-27,Completed,52.6
+T00794,E0322,TR005,Data Storytelling,Technical,8,2024-07-28,Completed,49.8
+T00795,E0322,TR004,Communication Skills,Soft Skill,6,2025-07-01,Cancelled,
+T00796,E0323,TR006,Risk & Compliance,Compliance,5,2025-12-25,Completed,81.9
+T00797,E0324,TR002,Power BI Fundamentals,Technical,12,2025-09-10,Completed,72.8
+T00798,E0324,TR003,Leadership Essentials,Leadership,10,2024-12-21,Completed,47
+T00799,E0324,TR004,Communication Skills,Soft Skill,6,2024-12-29,Failed,
+T00800,E0325,TR001,Advanced Excel,Technical,8,2024-10-14,Completed,77.3
+T00801,E0325,TR006,Risk & Compliance,Compliance,5,2025-07-30,Completed,56.4
+T00802,E0326,TR003,Leadership Essentials,Leadership,10,2025-04-23,In Progress,
+T00803,E0326,TR002,Power BI Fundamentals,Technical,12,2025-12-22,Completed,61.7
+T00804,E0326,TR003,Leadership Essentials,Leadership,10,2024-08-01,Completed,98.4
+T00805,E0327,TR003,Leadership Essentials,Leadership,10,2025-04-24,Completed,57.1
+T00806,E0327,TR003,Leadership Essentials,Leadership,10,2025-01-11,Completed,66
+T00807,E0328,TR005,Data Storytelling,Technical,8,2024-05-01,Completed,73
+T00808,E0328,TR001,Advanced Excel,Technical,8,2024-06-27,Completed,88.3
+T00809,E0328,TR002,Power BI Fundamentals,Technical,12,2025-09-25,In Progress,
+T00810,E0328,TR002,Power BI Fundamentals,Technical,12,2024-03-15,Completed,81.7
+T00811,E0329,TR002,Power BI Fundamentals,Technical,12,2024-06-14,Completed,59.1
+T00812,E0329,TR004,Communication Skills,Soft Skill,6,2025-07-04,Cancelled,
+T00813,E0329,TR006,Risk & Compliance,Compliance,5,2025-11-02,In Progress,
+T00814,E0329,TR002,Power BI Fundamentals,Technical,12,2025-02-20,Completed,72.9
+T00815,E0330,TR006,Risk & Compliance,Compliance,5,2025-05-31,Completed,78.2
+T00816,E0330,TR002,Power BI Fundamentals,Technical,12,2024-01-16,Completed,96.2
+T00817,E0331,TR001,Advanced Excel,Technical,8,2024-11-17,In Progress,
+T00818,E0331,TR004,Communication Skills,Soft Skill,6,2025-03-03,Completed,82.3
+T00819,E0332,TR004,Communication Skills,Soft Skill,6,2025-11-10,Cancelled,
+T00820,E0332,TR003,Leadership Essentials,Leadership,10,2024-12-01,Completed,54.6
+T00821,E0333,TR005,Data Storytelling,Technical,8,2025-11-10,In Progress,
+T00822,E0333,TR004,Communication Skills,Soft Skill,6,2024-03-01,Completed,88.5
+T00823,E0333,TR004,Communication Skills,Soft Skill,6,2025-04-17,Cancelled,
+T00824,E0334,TR001,Advanced Excel,Technical,8,2025-11-28,Completed,70.7
+T00825,E0334,TR002,Power BI Fundamentals,Technical,12,2025-08-24,Failed,
+T00826,E0335,TR007,Customer Experience,Business,6,2024-03-09,Completed,49
+T00827,E0336,TR004,Communication Skills,Soft Skill,6,2024-01-08,Completed,67.8
+T00828,E0336,TR004,Communication Skills,Soft Skill,6,2024-03-28,Cancelled,
+T00829,E0337,TR007,Customer Experience,Business,6,2025-07-28,Completed,80
+T00830,E0338,TR005,Data Storytelling,Technical,8,2025-08-21,Completed,76.1
+T00831,E0338,TR006,Risk & Compliance,Compliance,5,2024-08-10,Completed,79.2
+T00832,E0338,TR001,Advanced Excel,Technical,8,2024-10-11,In Progress,
+T00833,E0339,TR007,Customer Experience,Business,6,2025-03-16,Failed,
+T00834,E0339,TR007,Customer Experience,Business,6,2024-06-12,Cancelled,
+T00835,E0340,TR005,Data Storytelling,Technical,8,2024-12-01,Completed,87
+T00836,E0340,TR004,Communication Skills,Soft Skill,6,2025-04-10,Completed,95
+T00837,E0340,TR004,Communication Skills,Soft Skill,6,2025-04-29,Cancelled,
+T00838,E0341,TR001,Advanced Excel,Technical,8,2025-09-18,Completed,87
+T00839,E0341,TR003,Leadership Essentials,Leadership,10,2024-07-19,Completed,80.2
+T00840,E0341,TR003,Leadership Essentials,Leadership,10,2024-02-21,Completed,99.5
+T00841,E0341,TR007,Customer Experience,Business,6,2024-07-24,Completed,53
+T00842,E0342,TR004,Communication Skills,Soft Skill,6,2025-03-24,Completed,97.8
+T00843,E0342,TR007,Customer Experience,Business,6,2024-07-20,Completed,52.7
+T00844,E0342,TR007,Customer Experience,Business,6,2025-10-22,Cancelled,
+T00845,E0342,TR004,Communication Skills,Soft Skill,6,2024-04-06,Completed,96.3
+T00846,E0343,TR005,Data Storytelling,Technical,8,2024-11-26,In Progress,
+T00847,E0343,TR006,Risk & Compliance,Compliance,5,2024-12-14,In Progress,
+T00848,E0343,TR006,Risk & Compliance,Compliance,5,2024-07-17,Completed,62.7
+T00849,E0343,TR005,Data Storytelling,Technical,8,2025-05-19,Cancelled,
+T00850,E0344,TR007,Customer Experience,Business,6,2025-08-18,Completed,49.2
+T00851,E0344,TR005,Data Storytelling,Technical,8,2025-12-21,Completed,97.4
+T00852,E0344,TR002,Power BI Fundamentals,Technical,12,2024-03-27,Completed,47.5
+T00853,E0345,TR004,Communication Skills,Soft Skill,6,2024-12-25,Completed,65.3
+T00854,E0345,TR002,Power BI Fundamentals,Technical,12,2024-02-18,Completed,64
+T00855,E0345,TR003,Leadership Essentials,Leadership,10,2025-07-28,Completed,69.1
+T00856,E0346,TR004,Communication Skills,Soft Skill,6,2024-06-02,Completed,75.5
+T00857,E0346,TR004,Communication Skills,Soft Skill,6,2024-01-18,Completed,88.5
+T00858,E0347,TR001,Advanced Excel,Technical,8,2025-05-08,Completed,88.8
+T00859,E0347,TR004,Communication Skills,Soft Skill,6,2025-11-10,Completed,58
+T00860,E0347,TR003,Leadership Essentials,Leadership,10,2025-07-29,Completed,65.1
+T00861,E0347,TR006,Risk & Compliance,Compliance,5,2024-05-04,In Progress,
+T00862,E0348,TR006,Risk & Compliance,Compliance,5,2024-05-17,Completed,67.2
+T00863,E0349,TR007,Customer Experience,Business,6,2024-06-19,Completed,65.2
+T00864,E0349,TR004,Communication Skills,Soft Skill,6,2024-07-05,Completed,50.7
+T00865,E0350,TR006,Risk & Compliance,Compliance,5,2025-08-28,Completed,83.8
+T00866,E0350,TR002,Power BI Fundamentals,Technical,12,2024-12-09,Completed,65
+T00867,E0351,TR007,Customer Experience,Business,6,2025-09-02,Cancelled,
+T00868,E0352,TR004,Communication Skills,Soft Skill,6,2025-10-28,Completed,94.4
+T00869,E0352,TR002,Power BI Fundamentals,Technical,12,2025-04-07,Completed,94.8
+T00870,E0352,TR005,Data Storytelling,Technical,8,2024-06-23,Completed,77.9
+T00871,E0353,TR005,Data Storytelling,Technical,8,2024-04-27,Completed,55
+T00872,E0354,TR001,Advanced Excel,Technical,8,2024-07-21,Completed,90.2
+T00873,E0354,TR004,Communication Skills,Soft Skill,6,2024-09-13,Completed,51.7
+T00874,E0355,TR005,Data Storytelling,Technical,8,2025-07-28,Completed,54
+T00875,E0355,TR005,Data Storytelling,Technical,8,2025-02-14,Completed,87.5
+T00876,E0355,TR006,Risk & Compliance,Compliance,5,2025-07-24,Completed,120
+T00877,E0355,TR001,Advanced Excel,Technical,8,2024-05-18,Completed,86.8
+T00878,E0356,TR001,Advanced Excel,Technical,8,2024-04-15,In Progress,
+T00879,E0356,TR006,Risk & Compliance,Compliance,5,2024-05-29,Completed,89.2
+T00880,E0356,TR004,Communication Skills,Soft Skill,6,2024-09-29,Completed,88
+T00881,E0357,TR002,Power BI Fundamentals,Technical,12,2025-04-10,Completed,58.8
+T00882,E0357,TR007,Customer Experience,Business,6,2024-06-25,Completed,99.8
+T00883,E0357,TR004,Communication Skills,Soft Skill,6,2024-10-18,Completed,81
+T00884,E0358,TR002,Power BI Fundamentals,Technical,12,2025-04-29,Cancelled,
+T00885,E0358,TR001,Advanced Excel,Technical,8,2025-06-15,Cancelled,
+T00886,E0358,TR003,Leadership Essentials,Leadership,10,2025-07-31,Completed,65.2
+T00887,E0358,TR004,Communication Skills,Soft Skill,6,2025-07-27,Failed,
+T00888,E0359,TR003,Leadership Essentials,Leadership,10,2025-08-27,Completed,79.7
+T00889,E0359,TR002,Power BI Fundamentals,Technical,12,2024-03-07,Completed,50.3
+T00890,E0359,TR004,Communication Skills,Soft Skill,6,2025-07-15,Completed,81
+T00891,E0359,TR003,Leadership Essentials,Leadership,10,2025-06-29,Completed,80.4
+T00892,E0360,TR003,Leadership Essentials,Leadership,10,2025-12-15,Completed,96.9
+T00893,E0361,TR007,Customer Experience,Business,6,2025-07-21,In Progress,
+T00894,E0361,TR004,Communication Skills,Soft Skill,6,2024-06-02,Completed,67.2
+T00895,E0361,TR003,Leadership Essentials,Leadership,10,2025-05-23,Completed,73.6
+T00896,E0361,TR007,Customer Experience,Business,6,2024-09-21,complete,53.9
+T00897,E0362,TR007,Customer Experience,Business,6,2024-10-15,Completed,70.4
+T00898,E0362,TR004,Communication Skills,Soft Skill,6,2024-11-13,Completed,65.1
+T00899,E0362,TR003,Leadership Essentials,Leadership,10,2025-08-10,Completed,59.1
+T00900,E0362,TR007,Customer Experience,Business,6,2024-04-14,Completed,93.3
+T00901,E0363,TR001,Advanced Excel,Technical,8,2025-11-21,Completed,63.3
+T00902,E0363,TR004,Communication Skills,Soft Skill,6,2024-01-27,In Progress,
+T00903,E0363,TR001,Advanced Excel,Technical,8,2024-06-21,Completed,77.9
+T00904,E0364,TR006,Risk & Compliance,Compliance,5,2025-06-28,Completed,72.1
+T00905,E0364,TR005,Data Storytelling,Technical,8,2024-05-04,Completed,57
+T00906,E0364,TR001,Advanced Excel,Technical,8,2025-06-20,Completed,45.8
+T00907,E0365,TR003,Leadership Essentials,Leadership,10,2024-10-23,Completed,49.3
+T00908,E0365,TR002,Power BI Fundamentals,Technical,12,2024-08-13,In Progress,
+T00909,E0366,TR006,Risk & Compliance,Compliance,5,2025-10-15,Completed,92.9
+T00910,E0367,TR001,Advanced Excel,Technical,8,2024-11-17,Failed,
+T00911,E0367,TR007,Customer Experience,Business,6,2025-01-06,Completed,51.5
+T00912,E0368,TR006,Risk & Compliance,Compliance,5,2025-04-16,In Progress,
+T00913,E0369,TR001,Advanced Excel,Technical,8,2024-09-02,Failed,
+T00914,E0370,TR007,Customer Experience,Business,6,2024-03-13,Cancelled,
+T00915,E0370,TR001,Advanced Excel,Technical,8,2025-11-21,Completed,78.7
+T00916,E0371,TR002,Power BI Fundamentals,Technical,12,2025-07-19,Completed,98.5
+T00917,E0371,TR002,Power BI Fundamentals,Technical,12,2025-03-07,Failed,
+T00918,E0371,TR007,Customer Experience,Business,6,2025-07-08,Completed,48
+T00919,E0371,TR001,Advanced Excel,Technical,8,2025-07-23,In Progress,
+T00920,E0372,TR005,Data Storytelling,Technical,8,2024-09-21,Completed,92.9
+T00921,E0373,TR002,Power BI Fundamentals,Technical,12,2025-09-08,Completed,93.6
+T00922,E0373,TR002,Power BI Fundamentals,Technical,12,2025-12-10,Completed,63.8
+T00923,E0373,TR002,Power BI Fundamentals,Technical,12,2024-06-07,Completed,58.4
+T00924,E0373,TR004,Communication Skills,Soft Skill,6,2025-06-13,Completed,75.4
+T00925,E0374,TR006,Risk & Compliance,Compliance,5,2024-04-09,Completed,71.6
+T00926,E0374,TR001,Advanced Excel,Technical,8,2024-06-25,Completed,58.9
+T00927,E0374,TR005,Data Storytelling,Technical,8,2025-12-23,Completed,79.8
+T00928,E0374,TR002,Power BI Fundamentals,Technical,12,2025-07-28,Failed,
+T00929,E0375,TR004,Communication Skills,Soft Skill,6,2024-06-01,Completed,49.8
+T00930,E0375,TR006,Risk & Compliance,Compliance,5,2025-01-25,Completed,78.5
+T00931,E0376,TR003,Leadership Essentials,Leadership,10,2024-03-06,Completed,70.9
+T00932,E0377,TR007,Customer Experience,Business,6,2025-06-27,Completed,81.4
+T00933,E0378,TR003,Leadership Essentials,Leadership,10,2024-02-09,Failed,
+T00934,E0379,TR002,Power BI Fundamentals,Technical,12,2024-06-30,Completed,68.1
+T00935,E0379,TR005,Data Storytelling,Technical,8,2025-11-20,Cancelled,
+T00936,E0379,TR005,Data Storytelling,Technical,8,2024-06-09,Completed,54.9
+T00937,E0379,TR006,Risk & Compliance,Compliance,5,2025-07-10,Completed,91.2
+T00938,E0380,TR006,Risk & Compliance,Compliance,5,2024-11-29,Completed,70.1
+T00939,E0380,TR001,Advanced Excel,Technical,8,2024-04-13,In Progress,
+T00940,E0380,TR007,Customer Experience,Business,6,2025-07-20,Completed,120
+T00941,E0381,TR007,Customer Experience,Business,6,2025-04-13,Completed,85.1
+T00942,E0381,TR002,Power BI Fundamentals,Technical,12,2024-09-14,Failed,
+T00943,E0382,TR003,Leadership Essentials,Leadership,10,2025-12-27,Completed,99.6
+T00944,E0383,TR001,Advanced Excel,Technical,8,2024-03-13,In Progress,
+T00945,E0384,TR005,Data Storytelling,Technical,8,2025-11-15,Completed,57.1
+T00946,E0385,TR001,Advanced Excel,Technical,8,2024-08-04,Completed,51.6
+T00947,E0385,TR003,Leadership Essentials,Leadership,10,2024-02-07,Completed,99.5
+T00948,E0386,TR005,Data Storytelling,Technical,8,2025-07-01,Failed,
+T00949,E0386,TR006,Risk & Compliance,Compliance,5,2025-04-15,Failed,
+T00950,E0386,TR004,Communication Skills,Soft Skill,6,2025-07-11,Cancelled,
+T00951,E0387,TR004,Communication Skills,Soft Skill,6,2024-03-21,Completed,64.6
+T00952,E0388,TR006,Risk & Compliance,Compliance,5,2024-05-14,Completed,58.8
+T00953,E0388,TR002,Power BI Fundamentals,Technical,12,2024-10-06,Completed,80.2
+T00954,E0388,TR001,Advanced Excel,Technical,8,2024-01-15,Completed,61
+T00955,E0388,TR005,Data Storytelling,Technical,8,2025-08-25,Completed,55.5
+T00956,E0389,TR006,Risk & Compliance,Compliance,5,2024-04-15,In Progress,
+T00957,E0389,TR007,Customer Experience,Business,6,2024-02-25,Cancelled,
+T00958,E0390,TR006,Risk & Compliance,Compliance,5,2025-04-01,In Progress,
+T00959,E0390,TR002,Power BI Fundamentals,Technical,12,2025-04-30,Completed,75.6
+T00960,E0390,TR001,Advanced Excel,Technical,8,2024-07-30,Completed,58.5
+T00961,E0390,TR006,Risk & Compliance,Compliance,5,2025-03-12,Cancelled,
+T00962,E0391,TR007,Customer Experience,Business,6,2025-07-30,Completed,62
+T00963,E0391,TR003,Leadership Essentials,Leadership,10,2024-09-19,Completed,69.1
+T00964,E0391,TR007,Customer Experience,Business,6,2025-01-16,Failed,
+T00965,E0392,TR006,Risk & Compliance,Compliance,5,2024-03-24,Completed,57
+T00966,E0393,TR005,Data Storytelling,Technical,8,2025-12-23,Completed,52
+T00967,E0393,TR007,Customer Experience,Business,6,2025-03-04,Completed,81.5
+T00968,E0394,TR001,Advanced Excel,Technical,8,2025-09-21,Completed,72.4
+T00969,E0394,TR007,Customer Experience,Business,6,2024-05-31,Completed,55.6
+T00970,E0395,TR005,Data Storytelling,Technical,8,2024-04-15,Completed,93.1
+T00971,E0395,TR007,Customer Experience,Business,6,2024-10-15,Completed,54
+T00972,E0395,TR001,Advanced Excel,Technical,8,2024-01-21,Completed,96.6
+T00973,E0395,TR003,Leadership Essentials,Leadership,10,2024-06-16,Completed,64.5
+T00974,E0396,TR005,Data Storytelling,Technical,8,2024-06-22,In Progress,
+T00975,E0397,TR004,Communication Skills,Soft Skill,6,2025-05-15,Completed,77.5
+T00976,E0397,TR006,Risk & Compliance,Compliance,5,2024-09-03,In Progress,
+T00977,E0397,TR003,Leadership Essentials,Leadership,10,2024-04-16,Completed,92.9
+T00978,E0397,TR001,Advanced Excel,Technical,8,2024-02-15,Cancelled,
+T00979,E0398,TR005,Data Storytelling,Technical,8,2024-02-29,Completed,66
+T00980,E0398,TR006,Risk & Compliance,Compliance,5,2025-05-11,Completed,59.1
+T00981,E0398,TR003,Leadership Essentials,Leadership,10,2024-08-05,Cancelled,
+T00982,E0399,TR001,Advanced Excel,Technical,8,2024-06-18,Completed,91.4
+T00983,E0399,TR007,Customer Experience,Business,6,2024-09-02,In Progress,
+T00984,E0399,TR004,Communication Skills,Soft Skill,6,2024-07-09,In Progress,
+T00985,E0399,TR007,Customer Experience,Business,6,2025-08-15,Completed,96.3
+T00986,E0400,TR004,Communication Skills,Soft Skill,6,2025-12-19,Completed,53.7
+T00987,E0400,TR001,Advanced Excel,Technical,8,2025-05-31,Completed,91
+T00988,E0400,TR004,Communication Skills,Soft Skill,6,2024-01-12,Completed,67.4
+T00989,E0400,TR003,Leadership Essentials,Leadership,10,2024-10-06,Failed,
+T00990,E0401,TR006,Risk & Compliance,Compliance,5,2025-03-22,Completed,75.3
+T00991,E0401,TR007,Customer Experience,Business,6,2024-06-29,Completed,72
+T00992,E0401,TR004,Communication Skills,Soft Skill,6,2024-09-12,Completed,83.2
+T00993,E0402,TR006,Risk & Compliance,Compliance,5,2024-03-31,Completed,87.8
+T00994,E0402,TR002,Power BI Fundamentals,Technical,12,2025-03-27,Completed,64.7
+T00995,E0402,TR004,Communication Skills,Soft Skill,6,2024-02-29,complete,96.9
+T00996,E0402,TR002,Power BI Fundamentals,Technical,12,2025-09-24,Completed,75.7
+T00997,E0403,TR006,Risk & Compliance,Compliance,5,2025-04-22,Completed,97.7
+T00998,E0404,TR005,Data Storytelling,Technical,8,2025-01-21,Completed,47.1
+T00999,E0404,TR006,Risk & Compliance,Compliance,5,2024-09-14,Completed,62.8
+T01000,E0404,TR003,Leadership Essentials,Leadership,10,2025-02-16,Completed,64.1
+T01001,E0405,TR005,Data Storytelling,Technical,8,2025-07-05,Completed,60.8
+T01002,E0405,TR007,Customer Experience,Business,6,2025-07-21,Completed,51.7
+T01003,E0405,TR005,Data Storytelling,Technical,8,2024-04-25,In Progress,
+T01004,E0405,TR007,Customer Experience,Business,6,2024-11-02,Completed,86.7
+T01005,E0406,TR004,Communication Skills,Soft Skill,6,2025-04-02,Completed,81
+T01006,E0406,TR004,Communication Skills,Soft Skill,6,2025-10-30,Failed,
+T01007,E0407,TR004,Communication Skills,Soft Skill,6,2025-01-15,Completed,87.7
+T01008,E0408,TR007,Customer Experience,Business,6,2025-09-26,In Progress,
+T01009,E0408,TR006,Risk & Compliance,Compliance,5,2024-11-14,In Progress,
+T01010,E0408,TR005,Data Storytelling,Technical,8,2025-12-04,Completed,96.4
+T01011,E0409,TR003,Leadership Essentials,Leadership,10,2025-02-01,Completed,88.6
+T01012,E0409,TR003,Leadership Essentials,Leadership,10,2025-07-04,Completed,79.4
+T01013,E0409,TR007,Customer Experience,Business,6,2024-11-24,Failed,
+T01014,E0409,TR002,Power BI Fundamentals,Technical,12,2024-12-13,Completed,50.3
+T01015,E0410,TR007,Customer Experience,Business,6,2025-02-22,Failed,
+T01016,E0410,TR001,Advanced Excel,Technical,8,2025-08-12,Cancelled,
+T01017,E0410,TR003,Leadership Essentials,Leadership,10,2024-01-04,In Progress,
+T01018,E0411,TR004,Communication Skills,Soft Skill,6,2024-01-09,Completed,49.6
+T01019,E0411,TR002,Power BI Fundamentals,Technical,12,2025-11-30,In Progress,
+T01020,E0411,TR007,Customer Experience,Business,6,2024-05-04,Completed,80.7
+T01021,E0412,TR004,Communication Skills,Soft Skill,6,2024-09-15,In progress,
+T01022,E0412,TR005,Data Storytelling,Technical,8,2024-03-02,Completed,88.6
+T01023,E0413,TR005,Data Storytelling,Technical,8,2024-05-02,In Progress,
+T01024,E0413,TR006,Risk & Compliance,Compliance,5,2025-05-16,Completed,92.6
+T01025,E0414,TR004,Communication Skills,Soft Skill,6,2025-11-15,Failed,
+T01026,E0415,TR003,Leadership Essentials,Leadership,10,2024-12-25,Completed,69.9
+T01027,E0415,TR001,Advanced Excel,Technical,8,2024-10-17,Completed,56
+T01028,E0415,TR004,Communication Skills,Soft Skill,6,2025-03-02,Completed,120
+T01029,E0415,TR007,Customer Experience,Business,6,2024-07-10,Completed,77
+T01030,E0416,TR003,Leadership Essentials,Leadership,10,2025-04-24,In Progress,
+T01031,E0416,TR002,Power BI Fundamentals,Technical,12,2025-01-25,Cancelled,
+T01032,E0416,TR004,Communication Skills,Soft Skill,6,2024-07-06,Completed,86.1
+T01033,E0417,TR002,Power BI Fundamentals,Technical,12,2025-10-10,Completed,89.1
+T01034,E0417,TR003,Leadership Essentials,Leadership,10,2024-12-01,Cancelled,
+T01035,E0418,TR007,Customer Experience,Business,6,2024-08-17,Completed,62
+T01036,E0418,TR003,Leadership Essentials,Leadership,10,2025-07-25,Completed,78.3
+T01037,E0418,TR003,Leadership Essentials,Leadership,10,2024-05-20,In Progress,
+T01038,E0418,TR003,Leadership Essentials,Leadership,10,2024-09-20,Failed,
+T01039,E0419,TR005,Data Storytelling,Technical,8,2024-04-08,Completed,90.4
+T01040,E0419,TR006,Risk & Compliance,Compliance,5,2024-09-19,Cancelled,
+T01041,E0419,TR003,Leadership Essentials,Leadership,10,2025-11-14,Completed,60.7
+T01042,E0420,TR005,Data Storytelling,Technical,8,2025-07-16,In Progress,
+T01043,E0420,TR001,Advanced Excel,Technical,8,2024-01-20,Completed,74.8
