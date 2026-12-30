@@ -1,0 +1,421 @@
+﻿Employee_ID,Employee_Name,Gender,Age,Department,Job_Level,Location,Employment_Type,Education,Hire_Date,Monthly_Salary_IDR,Manager_ID,Work_Mode
+E0001,Employee 001,Female,34,Sales,Manager,Bandung,Permanent,Bachelor,2023-06-27,24144995,M024,Hybrid
+E0002,Employee 002,Female,40,Operations,Senior,Surabaya,Permanent,High School,2022-04-30,16761836,M025,Onsite
+E0003,Employee 003,Male,25,Human Resources,Junior,Bandung,Permanent,Master,2019-07-09,5731129,M003,Hybrid
+E0004,Employee 004,Male,22,Technology,Mid,Bogor,Permanent,High School,2022-07-21,11230044,M002,Hybrid
+E0005,Employee 005,Male,27,Finance,Junior,Surabaya,Permanent,Bachelor,2025-03-03,6414662,M004,Onsite
+E0006,Employee 006,Male,30,Customer Support,Senior,Surabaya,Permanent,Bachelor,2019-06-11,13836236,M016,Hybrid
+E0007,Employee 007,Female,31,Finance,Senior,Yogyakarta,Permanent,Master,2020-05-07,12590528,M024,Onsite
+E0008,Employee 008,Female,33,Sales,Junior,Bandung,Permanent,High School,2023-03-03,7133100,M028,Hybrid
+E0009,Employee 009,Male,29,Human Resources,Mid,Bandung,Permanent,Bachelor,2023-10-18,10289191,M014,Hybrid
+E0010,Employee 010,Female,28,Technology,Junior,Bogor,Permanent,High School,2020-02-02,6648384,M032,Hybrid
+E0011,Employee 011,Male,29,Sales,Mid,Yogyakarta,Permanent,Bachelor,2023-08-06,10587207,M022,Hybrid
+E0012,Employee 012,Male,33,Human Resources,Mid,Surabaya,Contract,Bachelor,2021-03-06,10747209,M028,Onsite
+E0013,Employee 013,Female,22,Customer Support,Mid,Yogyakarta,Permanent,Diploma,2020-12-10,9773234,M024,Remote
+E0014,Employee 014,Male,24,Sales,Mid,Surabaya,Permanent,Bachelor,2022-02-10,8290766,M003,Onsite
+E0015,Employee 015,Male,31,Sales,Junior,Jakarta,Permanent,Bachelor,2023-05-09,5600190,M026,Remote
+E0016,Employee 016,Female,45,Operations,Senior,Yogyakarta,Permanent,Bachelor,2019-07-22,13711306,M011,Hybrid
+E0017,Employee 017,Female,42,Technology,Junior,Surabaya,Permanent,Bachelor,2023-11-30,6869281,M019,Onsite
+E0018,Employee 018,Male,31,Operations,Manager,Jakarta,Permanent,Bachelor,2024-05-13,23648576,M023,Hybrid
+E0019,Employee 019,Female,21,Technology,Junior,Yogyakarta,Contract,Diploma,2022-08-20,7721329,M035,Hybrid
+E0020,Employee 020,Male,31,Customer Support,Lead,Surabaya,Permanent,Diploma,2024-10-02,20213215,M020,Hybrid
+E0021,Employee 021,Female,30,Sales,Manager,Surabaya,Permanent,Bachelor,2021-08-14,22283862,M020,Onsite
+E0022,Employee 022,Male,21,Technology,Senior,Bandung,Permanent,Diploma,2020-10-01,14684712,M030,Remote
+E0023,Employee 023,Female,38,Sales,Lead,Jakarta,Permanent,Bachelor,2021-03-08,19364151,M019,Hybrid
+E0024,Employee 024,Male,34,Technology,Junior,Yogyakarta,Contract,Bachelor,2022-05-28,6594123,M024,Onsite
+E0025,Employee 025,Male,25,Human Resources,Senior,Bogor,Permanent,Master,2022-03-30,13452917,M003,Hybrid
+E0026,Employee 026,Female,27,Operations,Senior,Bogor,Contract,Bachelor,2023-08-14,12586411,M033,Onsite
+E0027,Employee 027,Female,26,Technology,Mid,Surabaya,Permanent,Bachelor,2024-01-16,10958015,M020,Hybrid
+E0028,Employee 028,Female,21,Technology,Senior,Surabaya,Permanent,Bachelor,2021-08-29,16244424,M022,Onsite
+E0029,Employee 029,Male,31,Operations,Manager,Bandung,Permanent,Bachelor,2025-06-10,20713724,M005,Hybrid
+E0030,Employee 030,Male,31,Customer Support,Junior,Surabaya,Permanent,Master,2019-02-16,7116390,M030,Onsite
+E0031,Employee 031,Female,25,Sales,Mid,Jakarta,Permanent,High School,2019-04-27,8343902,M001,Onsite
+E0032,Employee 032,Female,36,Operations,Junior,Yogyakarta,Permanent,Bachelor,2020-05-02,7651246,M022,Hybrid
+E0033,Employee 033,Male,26,Operations,Mid,Surabaya,Permanent,High School,2021-10-05,9110449,M026,Hybrid
+E0034,Employee 034,Male,29,Finance,Junior,Bogor,Contract,Master,2023-10-24,7003235,M031,Onsite
+E0035,Employee 035,Female,42,Customer Support,Mid,Surabaya,Permanent,Master,2019-12-02,10211044,M024,Hybrid
+E0036,Employee 036,Female,33,Human Resources,Junior,Surabaya,Permanent,Master,2021-08-14,6766278,M010,Onsite
+E0037,Employee 037,Female,28,Sales,Junior,Bogor,Permanent,Bachelor,2021-01-23,7078840,M026,Onsite
+E0038,Employee 038,Female,30,Sales,Mid,Bandung,Contract,Bachelor,2021-04-05,10391651,M021,Remote
+E0039,Employee 039,Male,42,Finance,Mid,Jakarta,Permanent,Bachelor,2022-01-27,9446953,M032,Hybrid
+E0040,Employee 040,Male,41,Sales,Senior,Jakarta,Permanent,Bachelor,2025-03-14,13067357,M025,Onsite
+E0041,Employee 041,Male,29,Customer Support,Mid,Bandung,Permanent,High School,2020-12-18,10325259,M005,Onsite
+E0042,Employee 042,Female,27,Sales,Senior,Yogyakarta,Permanent,High School,2022-03-13,15769128,M031,Onsite
+E0043,Employee 043,Male,36,Technology,Mid,Bogor,Permanent,Master,2023-03-23,9491754,M002,Onsite
+E0044,Employee 044,Male,33,Operations,Manager,Surabaya,Permanent,Master,2023-02-28,27650363,M004,Onsite
+E0045,Employee 045,Female,39,Technology,Mid,Bandung,Permanent,Bachelor,2020-12-14,11088628,M020,Onsite
+E0046,Employee 046,Female,25,Operations,Senior,Surabaya,Permanent,Master,2024-06-19,13063781,M006,Hybrid
+E0047,Employee 047,Male,29,Customer Support,Mid,Bandung,Permanent,High School,2019-07-22,11131059,M014,Onsite
+E0048,Employee 048,Male,30,Customer Support,Senior,Bogor,Intern,Master,2020-04-15,12122687,M012,Onsite
+E0049,Employee 049,Female,23,Sales,Junior,Surabaya,Intern,Bachelor,2020-06-23,5701846,M017,Onsite
+E0050,Employee 050,Female,40,Sales,Senior,Yogyakarta,Contract,Bachelor,2021-07-13,12552607,M005,Hybrid
+E0051,Employee 051,Female,30,Sales,Manager,Bandung,Permanent,Bachelor,2025-01-02,28693119,M022,Hybrid
+E0052,Employee 052,Female,29,Human Resources,Junior,Yogyakarta,Permanent,Master,2024-11-22,6468714,M017,Hybrid
+E0053,Employee 053,Female,40,Technology,Lead,Yogyakarta,Permanent,Diploma,2020-12-14,20652778,M013,Onsite
+E0054,Employee 054,Male,34,Customer Support,Senior,Bogor,Permanent,Bachelor,2024-09-12,13654997,M003,Hybrid
+E0055,Employee 055,Female,37,Customer Support,Mid,Yogyakarta,Permanent,Bachelor,2024-01-23,10036603,M034,Onsite
+E0056,Employee 056,Female,31,Human Resources,Mid,Jakarta,Contract,Bachelor,2020-03-22,10490270,M017,Remote
+E0057,Employee 057,Female,21,Operations,Lead,Bogor,Permanent,Bachelor,2019-03-10,21474205,M011,Onsite
+E0058,Employee 058,Male,30,Operations,Junior,Surabaya,Permanent,Bachelor,2024-11-12,6435683,M003,Hybrid
+E0059,Employee 059,Male,22,Finance,Manager,Yogyakarta,Permanent,Bachelor,2021-10-25,23298694,M005,Hybrid
+E0060,Employee 060,Female,34,Operations,Mid,Jakarta,Permanent,Bachelor,2022-01-06,9172580,M022,Onsite
+E0061,Employee 061,Female,30,Customer Support,Lead,Yogyakarta,Intern,Bachelor,2022-07-04,15832457,M022,Onsite
+E0062,Employee 062,Female,29,Technology,Mid,Bandung,Permanent,Master,2019-12-31,8282285,M018,Onsite
+E0063,Employee 063,Female,26,Finance,Junior,Bogor,Permanent,Diploma,2020-12-14,6808020,M013,Hybrid
+E0064,Employee 064,Male,22,Technology,Senior,Bogor,Permanent,Bachelor,2024-11-26,14249952,M019,Onsite
+E0065,Employee 065,Female,22,Sales,Lead,Jakarta,Permanent,High School,2025-06-20,21515046,M006,Onsite
+E0066,Employee 066,Female,34,Finance,Lead,Jakarta,Permanent,Bachelor,2025-07-25,16392253,M024,Onsite
+E0067,Employee 067,Female,32,Sales,Manager,Jakarta,Permanent,Bachelor,2023-06-18,21835455,M026,Onsite
+E0068,Employee 068,Male,32,Technology,Junior,Jakarta,Permanent,Bachelor,2022-02-15,7142416,M001,Hybrid
+E0069,Employee 069,Male,30,Sales,Senior,Bogor,Permanent,Bachelor,2024-07-19,14810027,M010,Remote
+E0070,Employee 070,Female,23,Sales,Lead,Jakarta,Permanent,Bachelor,2019-11-17,16174596,M035,Onsite
+E0071,Employee 071,Male,32,Customer Support,Lead,Surabaya,Contract,Diploma,2023-04-20,21136631,M014,Hybrid
+E0072,Employee 072,Male,31,Technology,Junior,Jakarta,Contract,Bachelor,2019-03-19,6714973,M008,Onsite
+E0073,Employee 073,Female,37,Sales,Mid,Jakarta,Permanent,Bachelor,2024-12-30,9995141,M006,Remote
+E0074,Employee 074,Female,25,Human Resources,Mid,Yogyakarta,Permanent,Bachelor,2023-01-11,8629379,M027,Hybrid
+E0075,Employee 075,Male,35,Operations,Mid,Bogor,Permanent,Bachelor,2022-07-01,8755110,M013,Onsite
+E0076,Employee 076,Female,25,Customer Support,Junior,Yogyakarta,Permanent,Bachelor,2024-08-24,7338846,M002,Onsite
+E0077,Employee 077,Male,35,Human Resources,Mid,Bogor,Contract,Diploma,2023-08-11,8678812,M013,Onsite
+E0078,Employee 078,Male,40,Operations,Mid,Surabaya,Permanent,Bachelor,2023-06-28,10974811,M008,Hybrid
+E0079,Employee 079,Female,27,Technology,Mid,Bandung,Permanent,Bachelor,2022-04-20,10859656,M009,Hybrid
+E0080,Employee 080,Male,28,Operations,Senior,Jakarta,Contract,Master,2021-07-25,12459909,M007,Onsite
+E0081,Employee 081,Female,29,Technology,Mid,Surabaya,Permanent,Master,2022-04-17,8900352,M029,Hybrid
+E0082,Employee 082,Female,21,Technology,Junior,Surabaya,Permanent,Bachelor,2023-02-01,6697020,M022,Onsite
+E0083,Employee 083,Male,26,Customer Support,Mid,Bandung,Permanent,Bachelor,2025-03-12,9494073,M029,Hybrid
+E0084,Employee 084,Male,31,Human Resources,Junior,Surabaya,Permanent,Bachelor,2022-10-26,6556232,M004,Onsite
+E0085,Employee 085,Female,22,Customer Support,Manager,Surabaya,Contract,Master,2024-03-16,24823259,M008,Onsite
+E0086,Employee 086,Male,26,Operations,Junior,Jakarta,Contract,Diploma,2023-11-26,5569841,M033,Hybrid
+E0087,Employee 087,Male,31,Technology,Lead,Yogyakarta,Permanent,Bachelor,2020-03-27,21249781,M018,Onsite
+E0088,Employee 088,Female,31,Operations,Junior,Surabaya,Permanent,Bachelor,2019-05-27,5804317,M001,Hybrid
+E0089,Employee 089,Female,38,Sales,Mid,Jakarta,Permanent,Bachelor,2020-01-31,10836926,M022,Hybrid
+E0090,Employee 090,Male,21,Operations,Mid,Jakarta,Permanent,Bachelor,2024-10-07,11049386,M009,Hybrid
+E0091,Employee 091,Female,32,Technology,Mid,Yogyakarta,Permanent,Bachelor,2024-08-13,8514818,M006,Remote
+E0092,Employee 092,Female,29,Operations,Senior,Bogor,Permanent,High School,2024-09-12,14615472,M022,Onsite
+E0093,Employee 093,Male,40,Customer Support,Lead,Yogyakarta,Contract,Bachelor,2024-08-02,18413925,M002,Onsite
+E0094,Employee 094,Female,40,Technology,Junior,Bandung,Permanent,Bachelor,2022-10-26,6083169,M035,Remote
+E0095,Employee 095,Male,30,Sales,Manager,Bandung,Permanent,High School,2023-11-21,20661938,M034,Hybrid
+E0096,Employee 096,Female,24,Finance,Mid,Yogyakarta,Permanent,Bachelor,2025-06-01,10496227,M035,Hybrid
+E0097,Employee 097,Female,34,Technology,Senior,Bandung,Intern,Bachelor,2025-05-11,13441523,M012,Hybrid
+E0098,Employee 098,Male,21,Customer Support,Senior,Jakarta,Contract,Bachelor,2023-10-17,15448106,M026,Onsite
+E0099,Employee 099,Female,23,Technology,Junior,Jakarta,Permanent,High School,2020-01-26,5602227,M023,Hybrid
+E0100,Employee 100,Female,46,Technology,Junior,Jakarta,Permanent,Bachelor,2020-02-06,6713538,M034,Hybrid
+E0101,Employee 101,Female,39,Finance,Mid,Bogor,Permanent,Bachelor,2022-10-04,10275003,M002,Onsite
+E0102,Employee 102,Male,21,Customer Support,Junior,Bandung,Permanent,High School,2021-01-28,5946950,M029,Hybrid
+E0103,Employee 103,Male,36,Sales,Mid,Jakarta,Permanent,Bachelor,2022-06-16,9399305,M001,Onsite
+E0104,Employee 104,Male,32,Operations,Mid,Yogyakarta,Permanent,High School,2024-07-26,9060224,M015,Onsite
+E0105,Employee 105,Male,36,Sales,Senior,Yogyakarta,Intern,Bachelor,2022-08-18,14843912,M004,Onsite
+E0106,Employee 106,Male,29,Customer Support,Senior,Bogor,Permanent,Bachelor,2021-06-03,15970148,M003,Hybrid
+E0107,Employee 107,Female,31,Technology,Senior,Bandung,Permanent,Bachelor,2021-11-09,16775048,M017,Onsite
+E0108,Employee 108,Female,22,Technology,Junior,Surabaya,Permanent,High School,2021-06-11,6746616,M003,Onsite
+E0109,Employee 109,Male,34,Finance,Junior,Surabaya,Permanent,Diploma,2022-11-19,5722894,M005,Onsite
+E0110,Employee 110,Female,29,Finance,Manager,Yogyakarta,Contract,Bachelor,2023-09-08,26139373,M032,Hybrid
+E0111,Employee 111,Male,34,Customer Support,Senior,Bandung,Contract,Diploma,2024-06-19,13208438,M013,Hybrid
+E0112,Employee 112,Male,43,Technology,Senior,Yogyakarta,Contract,Master,2019-07-10,15325054,M031,Hybrid
+E0113,Employee 113,Female,26,Operations,Mid,Bogor,Permanent,Bachelor,2020-08-11,9762330,M017,Onsite
+E0114,Employee 114,Female,33,Sales,Junior,Bogor,Permanent,Bachelor,2020-11-05,5817220,M028,Hybrid
+E0115,Employee 115,Male,32,Customer Support,Junior,Jakarta,Permanent,Bachelor,2022-06-19,7680102,M001,Onsite
+E0116,Employee 116,Male,33,Operations,Lead,Surabaya,Permanent,Bachelor,2020-12-04,19559129,M012,Onsite
+E0117,Employee 117,Male,40,Operations,Mid,Bogor,Intern,Bachelor,2020-07-23,8078423,M013,Hybrid
+E0118,Employee 118,Male,30,Finance,Lead,Surabaya,Permanent,Diploma,2022-01-03,16690848,M017,Remote
+E0119,Employee 119,Female,21,Operations,Senior,Bogor,Permanent,High School,2020-07-23,16281086,M025,Hybrid
+E0120,Employee 120,Female,27,Human Resources,Mid,Jakarta,Permanent,Diploma,2023-05-27,8604492,M027,Hybrid
+E0121,Employee 121,Male,32,Technology,Senior,Jakarta,Permanent,Diploma,2020-06-10,14259459,M009,Onsite
+E0122,Employee 122,Male,35,Finance,Junior,Bandung,Intern,Diploma,2021-10-10,6266480,M021,Onsite
+E0123,Employee 123,Male,21,Sales,Mid,Jakarta,Permanent,Bachelor,2022-08-17,10592222,M024,Onsite
+E0124,Employee 124,Male,35,Operations,Senior,Surabaya,Permanent,Bachelor,2020-08-14,14263546,M033,Hybrid
+E0125,Employee 125,Male,24,Operations,Mid,Bogor,Permanent,Bachelor,2019-03-31,10367471,M011,Onsite
+E0126,Employee 126,Male,29,Customer Support,Senior,Surabaya,Contract,Bachelor,2025-03-20,14552352,M020,Onsite
+E0127,Employee 127,Female,31,Technology,Junior,Jakarta,Permanent,Bachelor,2019-01-22,6554024,M018,Onsite
+E0128,Employee 128,Female,36,Operations,Junior,Surabaya,Permanent,Master,2022-08-17,6925813,M032,Hybrid
+E0129,Employee 129,Female,31,Human Resources,Senior,Yogyakarta,Permanent,Diploma,2023-10-04,13875980,M007,Hybrid
+E0130,Employee 130,Female,31,Customer Support,Senior,Surabaya,Permanent,Bachelor,2021-08-14,16046601,M024,Hybrid
+E0131,Employee 131,Male,30,Finance,Senior,Bogor,Intern,Bachelor,2025-07-10,16313439,M012,Onsite
+E0132,Employee 132,Male,28,Finance,Lead,Bogor,Permanent,Master,2021-03-04,19809697,M005,Onsite
+E0133,Employee 133,Male,40,Finance,Junior,Jakarta,Permanent,Master,2025-03-28,6342255,M002,Hybrid
+E0134,Employee 134,Female,21,Operations,Senior,Bandung,Contract,Bachelor,2020-04-04,12541280,M016,Hybrid
+E0135,Employee 135,Female,21,Sales,Lead,Surabaya,Permanent,Bachelor,2023-09-03,21276075,M012,Hybrid
+E0136,Employee 136,Male,28,Customer Support,Lead,Surabaya,Permanent,High School,2025-01-12,20744561,M014,Onsite
+E0137,Employee 137,Male,35,Finance,Manager,Surabaya,Permanent,Master,2022-03-30,24660772,M024,Hybrid
+E0138,Employee 138,Male,30,Operations,Mid,Bandung,Permanent,Bachelor,2022-04-23,10003873,M020,Onsite
+E0139,Employee 139,Female,31,Operations,Junior,Yogyakarta,Permanent,Master,2024-07-26,5953494,M022,Onsite
+E0140,Employee 140,Male,31,Technology,Manager,Jakarta,Contract,Master,2024-06-16,20547134,M012,Onsite
+E0141,Employee 141,Female,34,Technology,Lead,Jakarta,Permanent,Bachelor,2023-08-05,17781345,M006,Onsite
+E0142,Employee 142,Male,31,Customer Support,Manager,Yogyakarta,Permanent,Master,2020-05-03,21316520,M019,Hybrid
+E0143,Employee 143,Female,38,Technology,Senior,Jakarta,Permanent,Bachelor,2022-09-29,13354659,M007,Hybrid
+E0144,Employee 144,Female,29,Sales,Mid,Bandung,Permanent,High School,2022-12-11,8864834,M035,Onsite
+E0145,Employee 145,Male,49,Technology,Senior,Surabaya,Permanent,Bachelor,2025-07-03,14443500,M012,Onsite
+E0146,Employee 146,Male,31,Finance,Junior,Bogor,Permanent,Bachelor,2023-10-30,6907984,M021,Onsite
+E0147,Employee 147,Male,29,Operations,Senior,Yogyakarta,Permanent,Diploma,2020-12-15,13762365,M014,Hybrid
+E0148,Employee 148,Female,33,Sales,Mid,Bogor,Permanent,Bachelor,2023-08-20,10745061,M013,Onsite
+E0149,Employee 149,Male,25,Operations,Junior,Jakarta,Permanent,Diploma,2025-01-15,7138080,M020,Hybrid
+E0150,Employee 150,Female,34,Technology,Mid,Bandung,Permanent,Bachelor,2022-10-31,9825609,M021,Hybrid
+E0151,Employee 151,Male,22,Operations,Junior,Jakarta,Permanent,Bachelor,2023-07-19,7585902,M024,Hybrid
+E0152,Employee 152,Male,41,Sales,Senior,Jakarta,Permanent,Diploma,2019-05-26,15656615,M035,Hybrid
+E0153,Employee 153,Female,27,Finance,Mid,Bogor,Permanent,Bachelor,2021-09-14,8760568,M025,Remote
+E0154,Employee 154,Female,25,Operations,Senior,Jakarta,Permanent,Master,2023-04-27,13998178,M019,Hybrid
+E0155,Employee 155,Female,26,Sales,Lead,Jakarta,Permanent,Diploma,2023-10-31,20933402,M004,Onsite
+E0156,Employee 156,Male,36,Customer Support,Senior,Bogor,Permanent,Diploma,2019-06-09,14546058,M003,Onsite
+E0157,Employee 157,Male,21,Operations,Mid,Yogyakarta,Permanent,Bachelor,2020-10-23,9944636,M016,Onsite
+E0158,Employee 158,Male,27,Sales,Lead,Surabaya,Permanent,Bachelor,2020-10-18,17195374,M023,Onsite
+E0159,Employee 159,Male,31,Operations,Manager,Bogor,Contract,Master,2019-10-13,24776047,M016,Hybrid
+E0160,Employee 160,Female,35,Operations,Junior,Bogor,Permanent,Bachelor,2020-04-25,6042237,M009,Hybrid
+E0161,Employee 161,Female,33,Technology,Mid,Surabaya,Permanent,Master,2024-12-30,11373925,M018,Hybrid
+E0162,Employee 162,Female,27,Technology,Mid,Surabaya,Contract,Bachelor,2019-05-14,8544749,M035,Onsite
+E0163,Employee 163,Female,31,Technology,Mid,Jakarta,Contract,Bachelor,2023-04-10,9987418,M016,Hybrid
+E0164,Employee 164,Female,32,Operations,Mid,Yogyakarta,Permanent,Bachelor,2024-05-14,10818792,M004,Onsite
+E0165,Employee 165,Male,30,Customer Support,Mid,Yogyakarta,Permanent,Bachelor,2020-06-26,9757921,M029,Onsite
+E0166,Employee 166,Female,33,Human Resources,Mid,Bogor,Permanent,High School,2025-05-23,8278987,M011,Hybrid
+E0167,Employee 167,Male,23,Human Resources,Mid,Bandung,Permanent,Bachelor,2019-05-29,8478604,M033,Hybrid
+E0168,Employee 168,Female,29,Customer Support,Lead,Surabaya,Permanent,Bachelor,2022-10-14,16691056,M035,Onsite
+E0169,Employee 169,Male,36,Sales,Lead,Bandung,Permanent,Bachelor,2020-05-24,16866055,M021,Hybrid
+E0170,Employee 170,Male,35,Operations,Mid,Bogor,Permanent,Diploma,2024-10-13,9150638,M032,Hybrid
+E0171,Employee 171,Male,38,Operations,Mid,Surabaya,Contract,Diploma,2019-07-02,8571215,M018,Hybrid
+E0172,Employee 172,Female,30,Sales,Mid,Jakarta,Permanent,Bachelor,2024-08-30,11254438,M001,Hybrid
+E0173,Employee 173,Female,30,Operations,Mid,Bogor,Permanent,Bachelor,2025-03-29,9609412,M015,Hybrid
+E0174,Employee 174,Female,31,Finance,Lead,Yogyakarta,Permanent,High School,2022-12-10,21526134,M023,Hybrid
+E0175,Employee 175,Male,26,Operations,Junior,Bandung,Permanent,Diploma,2020-01-01,7780863,M005,Hybrid
+E0176,Employee 176,Male,38,Customer Support,Junior,Surabaya,Contract,Bachelor,2024-12-25,5572649,M025,Remote
+E0177,Employee 177,Male,25,Technology,Junior,Bogor,Permanent,Diploma,2023-06-29,6989882,M027,Remote
+E0178,Employee 178,Male,25,Human Resources,Senior,Surabaya,Permanent,High School,2025-07-26,14451763,M017,Remote
+E0179,Employee 179,Male,21,Operations,Mid,Bandung,Contract,Bachelor,2024-06-26,8478992,M035,Hybrid
+E0180,Employee 180,Male,21,Sales,Lead,Yogyakarta,Permanent,Bachelor,2021-02-18,21089237,M008,Hybrid
+E0181,Employee 181,Male,30,Human Resources,Junior,Surabaya,Permanent,Diploma,2020-10-23,7765123,M029,Hybrid
+E0182,Employee 182,Male,28,Operations,Manager,Surabaya,Permanent,Bachelor,2023-01-26,24649162,M033,Hybrid
+E0183,Employee 183,Female,35,Sales,Mid,Bogor,Permanent,Bachelor,2022-07-28,10605729,M005,Hybrid
+E0184,Employee 184,Female,33,Sales,Junior,Jakarta,Permanent,Bachelor,2024-01-30,7345161,M027,Onsite
+E0185,Employee 185,Female,30,Sales,Senior,Jakarta,Intern,Bachelor,2019-11-10,12073025,M011,Hybrid
+E0186,Employee 186,Female,31,Customer Support,Mid,Yogyakarta,Permanent,Bachelor,2022-01-29,8489674,M035,Onsite
+E0187,Employee 187,Female,28,Technology,Junior,Surabaya,Permanent,Bachelor,2021-07-29,5736553,M016,Onsite
+E0188,Employee 188,Female,28,Technology,Junior,Surabaya,Contract,Bachelor,2019-06-11,6888564,M019,Onsite
+E0189,Employee 189,Male,36,Sales,Senior,Jakarta,Permanent,High School,2024-08-28,14056975,M028,Hybrid
+E0190,Employee 190,Male,35,Customer Support,Manager,Surabaya,Permanent,Diploma,2024-01-11,21857232,M015,Onsite
+E0191,Employee 191,Male,42,Customer Support,Mid,Bogor,Permanent,Bachelor,2023-03-09,9955453,M030,Hybrid
+E0192,Employee 192,Female,40,Sales,Mid,Bogor,Contract,Diploma,2024-03-15,10677084,M005,Hybrid
+E0193,Employee 193,Female,23,Operations,Lead,Bogor,Contract,Bachelor,2023-06-14,15807789,M006,Onsite
+E0194,Employee 194,Male,21,Operations,Junior,Yogyakarta,Permanent,High School,2023-06-08,7019572,M030,Onsite
+E0195,Employee 195,Female,24,Sales,Mid,Yogyakarta,Contract,High School,2019-07-24,8966562,M018,Remote
+E0196,Employee 196,Female,21,Operations,Mid,Bogor,Permanent,Bachelor,2024-07-03,9229916,M024,Hybrid
+E0197,Employee 197,Female,21,Customer Support,Junior,Bogor,Permanent,Bachelor,2022-08-29,6649944,M024,Onsite
+E0198,Employee 198,Female,27,Sales,Manager,Jakarta,Permanent,Diploma,2024-04-15,23335853,M007,Hybrid
+E0199,Employee 199,Male,28,Finance,Manager,Jakarta,Permanent,High School,2024-09-21,20968414,M006,Hybrid
+E0200,Employee 200,Male,22,Sales,Junior,Bogor,Permanent,Bachelor,2024-08-31,7458693,M022,Onsite
+E0201,Employee 201,Male,31,Technology,Junior,Yogyakarta,Permanent,Bachelor,2025-04-09,7313782,M022,Onsite
+E0202,Employee 202,Female,30,Operations,Senior,Bogor,Permanent,Bachelor,2021-02-20,13070101,M002,Onsite
+E0203,Employee 203,Female,29,Finance,Lead,Jakarta,Permanent,High School,2021-02-12,17643175,M005,Remote
+E0204,Employee 204,Female,50,Operations,Mid,Yogyakarta,Permanent,Bachelor,2020-04-20,10593627,M015,Remote
+E0205,Employee 205,Female,36,Finance,Junior,Bandung,Permanent,Master,2021-04-27,7475082,M033,Hybrid
+E0206,Employee 206,Female,34,Operations,Mid,Surabaya,Contract,Master,2024-03-30,10802755,M019,Hybrid
+E0207,Employee 207,Male,30,Technology,Mid,Yogyakarta,Permanent,Master,2024-03-25,8482092,M031,Hybrid
+E0208,Employee 208,Female,33,Operations,Senior,Surabaya,Contract,High School,2024-12-18,14484258,M005,Remote
+E0209,Employee 209,Male,32,Sales,Mid,Surabaya,Permanent,Diploma,2022-06-03,10799023,M028,Hybrid
+E0210,Employee 210,Female,35,Operations,Junior,Bogor,Permanent,Bachelor,2023-09-12,7584693,M022,Hybrid
+E0211,Employee 211,Male,28,Technology,Lead,Jakarta,Permanent,Master,2020-04-27,19623861,M023,Onsite
+E0212,Employee 212,Female,32,Sales,Lead,Yogyakarta,Permanent,Bachelor,2024-01-13,17223457,M014,Remote
+E0213,Employee 213,Female,36,Operations,Lead,Bogor,Permanent,Bachelor,2025-03-16,18830775,M008,Onsite
+E0214,Employee 214,Female,33,Sales,Lead,Bogor,Intern,Diploma,2023-03-11,17962055,M019,Remote
+E0215,Employee 215,Male,37,Technology,Senior,Bandung,Contract,High School,2023-07-18,15964033,M017,Onsite
+E0216,Employee 216,Female,43,Operations,Mid,Bandung,Permanent,Bachelor,2024-11-06,10816578,M004,Onsite
+E0217,Employee 217,Female,23,Customer Support,Lead,Yogyakarta,Contract,Bachelor,2023-07-14,16467580,M012,Hybrid
+E0218,Employee 218,Male,23,Customer Support,Lead,Surabaya,Permanent,Bachelor,2023-11-26,19450597,M009,Remote
+E0219,Employee 219,Male,32,Technology,Lead,Surabaya,Permanent,Diploma,2019-12-09,18011692,M019,Hybrid
+E0220,Employee 220,Female,37,Finance,Senior,Bandung,Permanent,Bachelor,2023-04-23,14799316,M028,Onsite
+E0221,Employee 221,Female,25,Technology,Manager,Jakarta,Permanent,High School,2025-07-22,26646188,M006,Onsite
+E0222,Employee 222,Female,25,Operations,Mid,Bandung,Permanent,Bachelor,2020-03-16,9176728,M020,Onsite
+E0223,Employee 223,Male,37,Finance,Junior,Bandung,Permanent,Diploma,2024-05-22,6022109,M024,Onsite
+E0224,Employee 224,Female,27,Human Resources,Junior,Bandung,Permanent,Bachelor,2019-07-02,7513856,M001,Onsite
+E0225,Employee 225,Female,23,Technology,Lead,Surabaya,Contract,High School,2024-05-06,20489879,M027,Onsite
+E0226,Employee 226,Male,36,Technology,Lead,Bogor,Permanent,Bachelor,2023-09-07,20791065,M018,Onsite
+E0227,Employee 227,Female,29,Human Resources,Mid,Yogyakarta,Permanent,Bachelor,2024-09-19,11206237,M011,Hybrid
+E0228,Employee 228,Male,36,Finance,Junior,Bandung,Permanent,Bachelor,2023-04-13,5915955,M003,Hybrid
+E0229,Employee 229,Female,21,Operations,Junior,Bogor,Contract,Bachelor,2024-01-31,5716992,M031,Hybrid
+E0230,Employee 230,Male,27,Technology,Junior,Surabaya,Permanent,Diploma,2025-05-13,7100421,M030,Onsite
+E0231,Employee 231,Male,21,Technology,Lead,Surabaya,Permanent,Bachelor,2024-08-03,17631329,M034,Onsite
+E0232,Employee 232,Female,26,Finance,Junior,Surabaya,Permanent,Bachelor,2023-05-11,7258338,M018,Hybrid
+E0233,Employee 233,Male,21,Sales,Junior,Bogor,Contract,Bachelor,2024-01-04,7452242,M001,Onsite
+E0234,Employee 234,Female,26,Operations,Manager,Bandung,Permanent,High School,2022-10-31,28610597,M027,Onsite
+E0235,Employee 235,Male,21,Operations,Senior,Surabaya,Permanent,Master,2024-12-09,12469080,M004,Remote
+E0236,Employee 236,Male,28,Finance,Junior,Jakarta,Permanent,Bachelor,2019-02-28,7711583,M004,Remote
+E0237,Employee 237,Male,27,Finance,Mid,Bogor,Permanent,Diploma,2025-07-18,9539467,M021,Onsite
+E0238,Employee 238,Female,26,Sales,Manager,Surabaya,Permanent,Master,2019-12-25,24976552,M013,Hybrid
+E0239,Employee 239,Male,37,Finance,Mid,Surabaya,Contract,Bachelor,2019-06-14,10504969,M019,Onsite
+E0240,Employee 240,Male,42,Human Resources,Senior,Yogyakarta,Permanent,Bachelor,2024-01-20,14513594,M005,Hybrid
+E0241,Employee 241,Male,33,Sales,Lead,Bogor,Permanent,Bachelor,2023-11-07,20054113,M024,Onsite
+E0242,Employee 242,Female,30,Human Resources,Lead,Bogor,Permanent,Bachelor,2023-09-11,20935051,M004,Hybrid
+E0243,Employee 243,Male,22,Finance,Manager,Bandung,Permanent,Bachelor,2021-04-19,20924643,M031,Hybrid
+E0244,Employee 244,Male,36,Technology,Lead,Bogor,Permanent,Bachelor,2023-10-16,19853053,M016,Hybrid
+E0245,Employee 245,Male,39,Sales,Senior,Jakarta,Permanent,High School,2019-01-19,12883189,M003,Hybrid
+E0246,Employee 246,Male,31,Customer Support,Senior,Yogyakarta,Contract,Bachelor,2023-04-22,11927762,M001,Hybrid
+E0247,Employee 247,Female,26,Human Resources,Junior,Bandung,Permanent,Bachelor,2020-02-18,5580733,M013,Remote
+E0248,Employee 248,Male,30,Operations,Manager,Jakarta,Permanent,Bachelor,2022-02-20,27699131,M016,Hybrid
+E0249,Employee 249,Male,24,Operations,Senior,Bandung,Permanent,Bachelor,2022-08-06,13276922,M001,Hybrid
+E0250,Employee 250,Female,34,Operations,Junior,Jakarta,Permanent,Master,2021-12-12,6471676,M010,Hybrid
+E0251,Employee 251,Female,24,Human Resources,Junior,Surabaya,Permanent,Bachelor,2021-10-08,6214766,M018,Onsite
+E0252,Employee 252,Female,35,Operations,Lead,Surabaya,Permanent,High School,2019-12-20,19846845,M029,Onsite
+E0253,Employee 253,Female,25,Sales,Senior,Jakarta,Contract,Bachelor,2020-09-24,13665146,M018,Hybrid
+E0254,Employee 254,Female,37,Finance,Lead,Bogor,Permanent,Bachelor,2024-06-18,19553382,M027,Hybrid
+E0255,Employee 255,Male,34,Technology,Junior,Bandung,Intern,Bachelor,2022-01-29,7722758,M030,Onsite
+E0256,Employee 256,Female,28,Finance,Senior,Surabaya,Contract,Bachelor,2022-08-09,12136111,M018,Hybrid
+E0257,Employee 257,Male,29,Technology,Junior,Jakarta,Permanent,Bachelor,2020-02-01,6470939,M022,Onsite
+E0258,Employee 258,Male,32,Technology,Senior,Surabaya,Permanent,Bachelor,2019-06-11,13834198,M021,Hybrid
+E0259,Employee 259,Male,37,Finance,Senior,Yogyakarta,Permanent,Diploma,2024-10-02,14427723,M024,Hybrid
+E0260,Employee 260,Female,34,Technology,Manager,Jakarta,Contract,Diploma,2020-11-05,24540062,M029,Hybrid
+E0261,Employee 261,Male,23,Customer Support,Mid,Bandung,Permanent,High School,2024-11-21,8512298,M030,Onsite
+E0262,Employee 262,Female,37,Operations,Mid,Bogor,Permanent,Bachelor,2023-10-26,9050251,M012,Onsite
+E0263,Employee 263,Female,35,Sales,Senior,Surabaya,Contract,Bachelor,2023-01-19,12914765,M029,Onsite
+E0264,Employee 264,Male,35,Finance,Senior,Jakarta,Permanent,Bachelor,2022-05-26,14752822,M020,Hybrid
+E0265,Employee 265,Female,23,Customer Support,Junior,Yogyakarta,Permanent,Master,2019-01-26,7452367,M008,Hybrid
+E0266,Employee 266,Female,27,Sales,Senior,Surabaya,Permanent,Bachelor,2020-05-05,15868314,M031,Hybrid
+E0267,Employee 267,Male,24,Operations,Junior,Yogyakarta,Contract,Master,2024-04-30,7256475,M006,Onsite
+E0268,Employee 268,Male,30,Technology,Mid,Bandung,Permanent,Bachelor,2025-06-07,9514113,M033,Onsite
+E0269,Employee 269,Male,40,Customer Support,Mid,Bandung,Intern,Bachelor,2025-05-08,10191491,M011,Hybrid
+E0270,Employee 270,Male,24,Customer Support,Junior,Surabaya,Contract,Bachelor,2021-05-19,6940830,M034,Hybrid
+E0271,Employee 271,Male,30,Sales,Manager,Jakarta,Permanent,Bachelor,2019-01-08,26893947,M020,Hybrid
+E0272,Employee 272,Male,33,Technology,Mid,Yogyakarta,Permanent,Bachelor,2019-05-17,10852731,M021,Onsite
+E0273,Employee 273,Female,28,Sales,Lead,Yogyakarta,Permanent,Bachelor,2019-12-15,18329607,M027,Remote
+E0274,Employee 274,Male,32,Finance,Mid,Surabaya,Permanent,Master,2019-11-23,9310982,M027,Onsite
+E0275,Employee 275,Male,38,Human Resources,Manager,Jakarta,Permanent,Master,2022-01-10,25915701,M023,Hybrid
+E0276,Employee 276,Male,21,Operations,Junior,Bogor,Permanent,Diploma,2024-03-28,7700628,M004,Hybrid
+E0277,Employee 277,Female,40,Finance,Senior,Bogor,Contract,Bachelor,2022-02-06,13629946,M004,Hybrid
+E0278,Employee 278,Male,31,Customer Support,Mid,Bandung,Permanent,High School,2019-08-09,8923902,M027,Onsite
+E0279,Employee 279,Male,38,Customer Support,Mid,Bogor,Permanent,Bachelor,2019-02-09,8233407,M004,Onsite
+E0280,Employee 280,Female,28,Customer Support,Mid,Yogyakarta,Permanent,High School,2019-10-06,11170608,M006,Onsite
+E0281,Employee 281,Male,24,Customer Support,Junior,Surabaya,Intern,Diploma,2023-03-19,7533220,M005,Hybrid
+E0282,Employee 282,Female,24,Human Resources,Lead,Bandung,Permanent,Bachelor,2021-05-18,19789514,M016,Hybrid
+E0283,Employee 283,Male,27,Sales,Senior,Bandung,Permanent,Bachelor,2023-12-28,15593765,M017,Remote
+E0284,Employee 284,Female,32,Operations,Mid,Bandung,Permanent,High School,2023-05-03,9061061,M001,Hybrid
+E0285,Employee 285,Female,23,Operations,Manager,Bogor,Permanent,Master,2024-03-29,27149552,M017,Onsite
+E0286,Employee 286,Male,29,Operations,Junior,Yogyakarta,Contract,Bachelor,2020-08-04,6288513,M012,Hybrid
+E0287,Employee 287,Male,29,Finance,Mid,Bogor,Permanent,Bachelor,2023-04-17,9362563,M035,Onsite
+E0288,Employee 288,Male,21,Technology,Manager,Bandung,Permanent,Bachelor,2020-12-01,21219120,M033,Remote
+E0289,Employee 289,Male,35,Operations,Mid,Bandung,Intern,Diploma,2020-06-08,11272031,M010,Hybrid
+E0290,Employee 290,Female,33,Technology,Senior,Jakarta,Contract,Diploma,2023-03-18,16169928,M003,Hybrid
+E0291,Employee 291,Female,27,Customer Support,Senior,Bandung,Permanent,Bachelor,2019-04-23,11996998,M006,Onsite
+E0292,Employee 292,Female,28,Technology,Mid,Bogor,Permanent,Bachelor,2024-12-05,8896712,M005,Onsite
+E0293,Employee 293,Male,27,Operations,Mid,Yogyakarta,Permanent,Diploma,2025-03-12,9465960,M018,Remote
+E0294,Employee 294,Female,33,Customer Support,Junior,Bogor,Intern,High School,2023-05-17,6705044,M005,Onsite
+E0295,Employee 295,Female,26,Human Resources,Junior,Bogor,Permanent,Bachelor,2021-02-16,6700697,M022,Onsite
+E0296,Employee 296,Female,31,Human Resources,Junior,Jakarta,Permanent,Bachelor,2023-02-27,7689487,M020,Onsite
+E0297,Employee 297,Female,25,Human Resources,Senior,Jakarta,Permanent,Diploma,2022-07-30,15212528,M002,Hybrid
+E0298,Employee 298,Female,39,Customer Support,Junior,Bandung,Contract,Diploma,2025-05-02,6917887,M022,Hybrid
+E0299,Employee 299,Male,22,Sales,Junior,Bandung,Intern,Bachelor,2021-10-27,6100806,M032,Hybrid
+E0300,Employee 300,Male,40,Customer Support,Junior,Bandung,Contract,High School,2020-01-05,7214926,M025,Onsite
+E0301,Employee 301,Male,41,Sales,Mid,Yogyakarta,Permanent,Diploma,2021-11-30,8879723,M023,Onsite
+E0302,Employee 302,Female,39,Customer Support,Junior,Bogor,Permanent,Bachelor,2024-08-02,5560975,M003,Onsite
+E0303,Employee 303,Female,22,Human Resources,Senior,Surabaya,Contract,Bachelor,2022-09-23,15844942,M003,Hybrid
+E0304,Employee 304,Male,24,Technology,Senior,Jakarta,Contract,Bachelor,2023-12-05,12235447,M025,Onsite
+E0305,Employee 305,Male,28,Customer Support,Lead,Bogor,Permanent,Bachelor,2019-12-29,19319111,M015,Onsite
+E0306,Employee 306,Female,39,Technology,Mid,Surabaya,Permanent,Bachelor,2022-03-08,10066160,M024,Remote
+E0307,Employee 307,Male,41,Operations,Senior,Yogyakarta,Permanent,Diploma,2023-06-26,12681512,M021,Hybrid
+E0308,Employee 308,Female,24,Technology,Lead,Surabaya,Contract,Bachelor,2021-03-13,20376820,M023,Onsite
+E0309,Employee 309,Male,31,Technology,Junior,Yogyakarta,Permanent,Bachelor,2024-01-12,7603868,M016,Hybrid
+E0310,Employee 310,Male,31,Operations,Mid,Jakarta,Contract,Bachelor,2024-11-26,9747915,M017,Onsite
+E0311,Employee 311,Female,21,Finance,Mid,Jakarta,Permanent,Master,2020-05-09,9702176,M006,Hybrid
+E0312,Employee 312,Male,24,Sales,Mid,Bogor,Contract,Diploma,2020-12-21,9452218,M034,Hybrid
+E0313,Employee 313,Male,30,Human Resources,Junior,Surabaya,Permanent,Master,2019-05-27,6288657,M009,Onsite
+E0314,Employee 314,Male,27,Sales,Mid,Jakarta,Permanent,Bachelor,2025-07-05,9444450,M013,Hybrid
+E0315,Employee 315,Female,32,Technology,Mid,Bogor,Permanent,High School,2021-04-11,11177648,M026,Hybrid
+E0316,Employee 316,Male,25,Operations,Mid,Jakarta,Contract,Bachelor,2021-03-31,10656826,M003,Hybrid
+E0317,Employee 317,Female,32,Human Resources,Senior,Bandung,Permanent,Bachelor,2020-05-19,16183436,M007,Hybrid
+E0318,Employee 318,Female,41,Operations,Lead,Yogyakarta,Permanent,Bachelor,2020-03-04,18351369,M018,Remote
+E0319,Employee 319,Female,29,Operations,Junior,Surabaya,Permanent,Master,2025-02-10,7215510,M018,Onsite
+E0320,Employee 320,Male,36,Technology,Mid,Yogyakarta,Permanent,High School,2024-06-06,11208965,M014,Onsite
+E0321,Employee 321,Female,41,Operations,Mid,Bogor,Permanent,Bachelor,2024-11-13,8102809,M028,Hybrid
+E0322,Employee 322,Male,29,Operations,Junior,Jakarta,Permanent,Bachelor,2021-12-07,5676204,M032,Hybrid
+E0323,Employee 323,Female,39,Operations,Senior,Surabaya,Permanent,Diploma,2020-08-05,15146171,M016,Hybrid
+E0324,Employee 324,Female,35,Human Resources,Senior,Bogor,Permanent,Bachelor,2021-03-14,16077666,M011,Onsite
+E0325,Employee 325,Male,26,Operations,Mid,Surabaya,Permanent,Bachelor,2023-06-18,10963226,M026,Hybrid
+E0326,Employee 326,Female,26,Sales,Lead,Jakarta,Permanent,Master,2020-10-19,21338536,M030,Onsite
+E0327,Employee 327,Male,21,Finance,Lead,Bogor,Permanent,Bachelor,2021-07-11,19050410,M004,Hybrid
+E0328,Employee 328,Male,29,Customer Support,Senior,Jakarta,Permanent,Diploma,2025-07-15,13704901,M021,Hybrid
+E0329,Employee 329,Female,33,Technology,Senior,Yogyakarta,Permanent,Bachelor,2022-05-25,16299804,M018,Hybrid
+E0330,Employee 330,Male,33,Operations,Senior,Surabaya,Permanent,Bachelor,2023-04-23,12365097,M032,Hybrid
+E0331,Employee 331,Female,21,Operations,Mid,Bandung,Contract,Bachelor,2024-03-19,11270855,M030,Onsite
+E0332,Employee 332,Male,34,Technology,Junior,Bogor,Permanent,Bachelor,2019-06-15,5564015,M015,Hybrid
+E0333,Employee 333,Female,21,Operations,Manager,Yogyakarta,Permanent,Bachelor,2019-12-05,25279983,M010,Onsite
+E0334,Employee 334,Male,21,Human Resources,Mid,Surabaya,Permanent,Diploma,2024-04-27,9335599,M021,Remote
+E0335,Employee 335,Female,35,Technology,Lead,Bogor,Permanent,Master,2023-10-05,21279964,M023,Remote
+E0336,Employee 336,Female,40,Technology,Junior,Bogor,Permanent,Bachelor,2020-07-24,7110983,M007,Hybrid
+E0337,Employee 337,Male,42,Operations,Senior,Surabaya,Permanent,High School,2019-04-03,16548847,M015,Hybrid
+E0338,Employee 338,Female,27,Technology,Manager,Bogor,Permanent,Diploma,2019-03-31,23775852,M026,Hybrid
+E0339,Employee 339,Male,28,Operations,Senior,Surabaya,Permanent,Bachelor,2021-07-14,16386793,M007,Hybrid
+E0340,Employee 340,Male,32,Customer Support,Senior,Jakarta,Intern,High School,2025-01-11,15513387,M017,Hybrid
+E0341,Employee 341,Female,27,Customer Support,Mid,Bogor,Contract,High School,2023-07-13,9391572,M011,Hybrid
+E0342,Employee 342,Male,29,Sales,Junior,Bogor,Permanent,Bachelor,2021-02-01,6592218,M020,Remote
+E0343,Employee 343,Male,21,Technology,Manager,Yogyakarta,Permanent,Diploma,2019-12-26,22141093,M028,Onsite
+E0344,Employee 344,Male,28,Technology,Junior,Bogor,Permanent,Master,2024-11-18,5912012,M023,Onsite
+E0345,Employee 345,Male,24,Technology,Senior,Bandung,Permanent,Diploma,2025-02-17,14745425,M023,Onsite
+E0346,Employee 346,Female,33,Finance,Mid,Bogor,Permanent,Bachelor,2021-04-04,10452994,M018,Hybrid
+E0347,Employee 347,Male,33,Technology,Lead,Jakarta,Contract,High School,2020-11-09,18844097,M021,Hybrid
+E0348,Employee 348,Female,21,Technology,Mid,Bandung,Contract,Diploma,2022-05-19,10263124,M004,Onsite
+E0349,Employee 349,Female,41,Finance,Lead,Surabaya,Intern,Master,2025-02-13,18384634,M013,Hybrid
+E0350,Employee 350,Female,31,Operations,Senior,Surabaya,Permanent,Bachelor,2019-08-08,12709981,M016,Onsite
+E0351,Employee 351,Male,24,Customer Support,Manager,Bandung,Contract,Bachelor,2022-05-14,22523506,M031,Hybrid
+E0352,Employee 352,Male,32,Sales,Manager,Yogyakarta,Contract,Diploma,2022-02-24,22252235,M022,Hybrid
+E0353,Employee 353,Female,30,Human Resources,Senior,Jakarta,Permanent,High School,2019-12-03,12645037,M008,Remote
+E0354,Employee 354,Female,27,Operations,Mid,Bandung,Permanent,High School,2023-12-05,11149037,M028,Hybrid
+E0355,Employee 355,Male,42,Operations,Mid,Yogyakarta,Permanent,Bachelor,2021-05-20,11184447,M021,Hybrid
+E0356,Employee 356,Female,22,Operations,Senior,Surabaya,Permanent,Bachelor,2023-01-30,14914132,M023,Hybrid
+E0357,Employee 357,Male,34,Sales,Lead,Jakarta,Permanent,Master,2022-07-12,17416844,M008,Onsite
+E0358,Employee 358,Female,35,Operations,Mid,Jakarta,Permanent,Bachelor,2021-06-01,10571309,M021,Hybrid
+E0359,Employee 359,Female,31,Customer Support,Mid,Bandung,Permanent,Bachelor,2022-06-10,9015313,M002,Hybrid
+E0360,Employee 360,Male,38,Customer Support,Mid,Surabaya,Contract,Master,2019-09-30,10247500,M004,Onsite
+E0361,Employee 361,Female,42,Customer Support,Mid,Surabaya,Intern,Bachelor,2021-09-03,10423268,M035,Onsite
+E0362,Employee 362,Male,28,Sales,Lead,Jakarta,Contract,Diploma,2024-05-15,17463336,M016,Hybrid
+E0363,Employee 363,Female,35,Operations,Junior,Bogor,Permanent,High School,2022-10-30,7727373,M009,Hybrid
+E0364,Employee 364,Male,25,Technology,Senior,Bandung,Permanent,High School,2019-06-01,15905298,M012,Hybrid
+E0365,Employee 365,Female,28,Operations,Senior,Jakarta,Permanent,Bachelor,2019-05-20,16354958,M003,Onsite
+E0366,Employee 366,Female,36,Sales,Lead,Surabaya,Permanent,Bachelor,2023-02-01,19930032,M015,Onsite
+E0367,Employee 367,Female,36,Operations,Junior,Bogor,Permanent,Master,2022-08-19,5559527,M023,Hybrid
+E0368,Employee 368,Female,31,Sales,Mid,Yogyakarta,Permanent,High School,2021-10-05,8350090,M029,Onsite
+E0369,Employee 369,Male,36,Customer Support,Senior,Bogor,Contract,Bachelor,2023-12-08,14508230,M028,Remote
+E0370,Employee 370,Male,40,Sales,Manager,Surabaya,Permanent,Bachelor,2024-06-27,22416594,M022,Onsite
+E0371,Employee 371,Male,21,Human Resources,Mid,Bandung,Permanent,Bachelor,2020-02-09,10552721,M017,Onsite
+E0372,Employee 372,Female,37,Operations,Junior,Bandung,Permanent,Bachelor,2021-04-28,6340211,M015,Hybrid
+E0373,Employee 373,Male,33,Sales,Mid,Jakarta,Permanent,Bachelor,2019-01-06,10333337,M005,Onsite
+E0374,Employee 374,Female,29,Operations,Senior,Jakarta,Permanent,High School,2021-01-23,16658639,M015,Hybrid
+E0375,Employee 375,Male,29,Customer Support,Senior,Surabaya,Contract,Bachelor,2023-06-24,15238629,M017,Hybrid
+E0376,Employee 376,Male,27,Customer Support,Mid,Surabaya,Permanent,High School,2022-02-25,10263381,M016,Onsite
+E0377,Employee 377,Female,31,Sales,Junior,Bandung,Permanent,Bachelor,2021-01-27,6247755,M002,Hybrid
+E0378,Employee 378,Male,37,Customer Support,Lead,Bandung,Permanent,Bachelor,2021-09-28,17294496,M005,Hybrid
+E0379,Employee 379,Male,32,Sales,Mid,Yogyakarta,Permanent,Bachelor,2025-07-25,9871485,M023,Hybrid
+E0380,Employee 380,Female,35,Finance,Junior,Bogor,Permanent,Bachelor,2024-03-28,6694567,M003,Hybrid
+E0381,Employee 381,Male,24,Technology,Senior,Bandung,Contract,Bachelor,2021-09-05,13594449,M011,Hybrid
+E0382,Employee 382,Female,26,Technology,Manager,Bogor,Permanent,Master,2024-10-24,25939850,M023,Onsite
+E0383,Employee 383,Female,36,Customer Support,Mid,Jakarta,Contract,Bachelor,2025-05-17,8607750,M030,Onsite
+E0384,Employee 384,Male,30,Operations,Senior,Bandung,Permanent,Bachelor,2019-04-26,13544554,M022,Remote
+E0385,Employee 385,Female,27,Operations,Junior,Bogor,Contract,Bachelor,2022-09-16,6480509,M016,Onsite
+E0386,Employee 386,Male,30,Technology,Mid,Yogyakarta,Permanent,High School,2025-06-09,10394906,M026,Onsite
+E0387,Employee 387,Male,29,Technology,Mid,Yogyakarta,Contract,Bachelor,2020-07-28,8243155,M017,Onsite
+E0388,Employee 388,Male,35,Technology,Manager,Yogyakarta,Permanent,Bachelor,2020-12-20,22023295,M023,Onsite
+E0389,Employee 389,Female,21,Technology,Junior,Surabaya,Permanent,Bachelor,2019-07-14,6626989,M027,Remote
+E0390,Employee 390,Male,28,Finance,Senior,Bogor,Permanent,High School,2021-04-10,13669266,M019,Hybrid
+E0391,Employee 391,Female,34,Operations,Senior,Bandung,Permanent,Diploma,2022-10-22,13356707,M015,Hybrid
+E0392,Employee 392,Female,29,Technology,Lead,Bandung,Permanent,Bachelor,2024-02-17,15585356,M029,Remote
+E0393,Employee 393,Male,24,Operations,Mid,Bandung,Permanent,Master,2020-05-04,10714445,M019,Remote
+E0394,Employee 394,Male,31,Technology,Mid,Jakarta,Permanent,Bachelor,2022-03-07,9496392,M031,Hybrid
+E0395,Employee 395,Male,25,Technology,Mid,Surabaya,Permanent,Bachelor,2022-11-10,10078212,M011,Hybrid
+E0396,Employee 396,Male,26,Sales,Senior,Bogor,Permanent,Bachelor,2025-02-07,14855435,M028,Hybrid
+E0397,Employee 397,Female,34,Operations,Senior,Yogyakarta,Permanent,Diploma,2022-10-16,15095953,M020,Hybrid
+E0398,Employee 398,Male,23,Operations,Manager,Jakarta,Permanent,High School,2023-02-06,25390791,M032,Hybrid
+E0399,Employee 399,Female,35,Customer Support,Mid,Jakarta,Intern,High School,2024-07-30,9058973,M012,Hybrid
+E0400,Employee 400,Male,37,Operations,Junior,Bogor,Contract,Bachelor,2024-03-07,6892074,M006,Hybrid
+E0401,Employee 401,Male,34,Sales,Mid,Surabaya,Contract,Bachelor,2022-01-24,10323900,M032,Hybrid
+E0402,Employee 402,Female,32,Operations,Lead,Surabaya,Permanent,Bachelor,2023-11-14,19038806,M014,Onsite
+E0403,Employee 403,Female,30,Operations,Lead,Bandung,Permanent,Bachelor,2020-07-09,19393664,M014,Onsite
+E0404,Employee 404,Male,35,Operations,Senior,Yogyakarta,Intern,Bachelor,2021-02-23,14616347,M009,Hybrid
+E0405,Employee 405,Female,27,Technology,Mid,Bandung,Contract,Master,2020-10-02,9122103,M011,Hybrid
+E0406,Employee 406,Female,22,Customer Support,Manager,Bogor,Permanent,Bachelor,2023-05-01,24296039,M002,Hybrid
+E0407,Employee 407,Male,33,Technology,Mid,Surabaya,Permanent,Diploma,2023-08-26,10291501,M004,Onsite
+E0408,Employee 408,Male,25,Customer Support,Junior,Jakarta,Permanent,Bachelor,2019-06-20,5949605,M022,Onsite
+E0409,Employee 409,Female,21,Operations,Mid,Surabaya,Permanent,Bachelor,2019-10-26,8998835,M012,Hybrid
+E0410,Employee 410,Male,32,Operations,Junior,Bogor,Permanent,Bachelor,2021-12-01,7390653,M028,Hybrid
+E0411,Employee 411,Male,26,Technology,Senior,Jakarta,Permanent,Bachelor,2019-09-24,16347903,M012,Onsite
+E0412,Employee 412,Female,39,Customer Support,Junior,Jakarta,Contract,Bachelor,2020-08-22,7627345,M004,Onsite
+E0413,Employee 413,Female,35,Technology,Mid,Jakarta,Permanent,High School,2021-03-01,9132291,M019,Onsite
+E0414,Employee 414,Male,30,Operations,Junior,Surabaya,Permanent,High School,2019-12-14,7794879,M025,Onsite
+E0415,Employee 415,Female,42,Sales,Senior,Bogor,Permanent,Diploma,2020-02-26,14131377,M010,Hybrid
+E0416,Employee 416,Female,26,Human Resources,Senior,Jakarta,Permanent,Bachelor,2021-01-11,16154029,M004,Hybrid
+E0417,Employee 417,Male,43,Operations,Junior,Yogyakarta,Permanent,Bachelor,2020-04-01,5749301,M027,Hybrid
+E0418,Employee 418,Female,38,Operations,Junior,Bandung,Permanent,Bachelor,2022-12-07,5851393,M017,Hybrid
+E0419,Employee 419,Male,22,Sales,Mid,Surabaya,Contract,Bachelor,2022-07-25,9660489,M007,Hybrid
+E0420,Employee 420,Male,31,Sales,Manager,Surabaya,Permanent,Bachelor,2022-01-18,21888089,M018,Hybrid
